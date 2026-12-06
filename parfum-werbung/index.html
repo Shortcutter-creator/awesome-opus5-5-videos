@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="de" data-type="product" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kammerlicht: Eau de Parfum in fünf Düften</title>
+<meta name="description" content="Fünf Eaux de Parfum von Kammerlicht, je 50 ml: Bergamotte, Iris, Rose, Adlerholz und Sandelholz. Fordern Sie das Probenset mit fünf Proben an.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kammerlicht: Eau de Parfum in fünf Düften">
+<meta property="og:description" content="Fünf Düfte zu je 50 ml, als Probenset mit 5 × 2 ml zum Testen.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141113">
+<!-- <link rel="canonical" href="https://[Domain des Kunden]/"> folgt, sobald die Domain feststeht -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..700&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #141113; --p-surface: #1d191b; --p-ink: #efe6da; --p-muted: #a99e92;
+  --p-accent: #e2b46c; --p-accent-ink: #141113; --p-action: #e2b46c; --p-action-ink: #141113;
+  --p-inv-bg: #efe6da; --p-inv-surface: #ddd5ca; --p-inv-ink: #141113; --p-inv-muted: #5e5856;
+  --p-inv-accent: #141113; --p-inv-accent-ink: #efe6da; --p-inv-action: #141113; --p-inv-action-ink: #efe6da;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+  --display-stretch: 96%;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<!-- page CSS: only what sits inside a visual (the niche wall and its flakons), the develop frame and the strip -->
+<style>
+  /* the head row of the product hero, as layout.css sets it for a stage that holds the product */
+  @media (min-width: 1024px) {
+    .hero--product .hero__head { grid-template-rows: auto auto; row-gap: var(--s-5); }
+    .hero--product .hero__head > :first-child { display: contents; }
+    .hero--product .hero__head h1 { grid-column: 1 / span 7; grid-row: 1 / span 2; align-self: end; margin: 0; }
+    .hero--product .hero__head .hero__lead { grid-column: 9 / -1; grid-row: 1; align-self: end; margin: 0; max-width: none; min-height: 5lh; }
+    .hero--product .hero__head > .btn-row { grid-column: 9 / -1; grid-row: 2; justify-content: flex-start; }
+  }
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    .hero--product .hero__head h1 { grid-column: 1 / span 6; }
+    .hero--product .hero__head .hero__lead, .hero--product .hero__head > .btn-row { grid-column: 7 / -1; }
+  }
+
+  /* the stage: the dark wall itself, edge to edge, the niches on the wrap's lines */
+  .hero--product .hero__stage.wall-stage {
+    margin-top: var(--s-6); border-radius: var(--r-lg); overflow: hidden; container-type: size;
+    background:
+      radial-gradient(120% 70% at 50% 0%, rgb(255 236 205 / .05), transparent 60%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .95 0 0 0 0 .9 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),
+      linear-gradient(to bottom, #1c1719, #18141580 70%, #100d0e);
+    background-color: #1a1517;
+  }
+  .wall {
+    --gap: clamp(8px, 3.2cqw, 56px);
+    --nw: min(calc((100cqw - 2 * var(--gap) - 4 * var(--gap)) / 5), 34cqh);
+    position: absolute; inset: 0; display: flex; justify-content: center; align-items: center; gap: var(--gap);
+    margin: 0; padding: 0; list-style: none;
+  }
+  .wall > li { display: contents; }
+  .niche {
+    position: relative; width: var(--nw); aspect-ratio: 0.46; padding: 0; border: 0; cursor: pointer;
+    border-radius: 999px 999px 6px 6px; color: inherit; font: inherit;
+    background: radial-gradient(90% 60% at 50% 30%, #161213, #0b0909 80%);
+    box-shadow:
+      inset 0 22px 34px rgb(0 0 0 / .78), inset 10px 0 22px rgb(0 0 0 / .45), inset -10px 0 22px rgb(0 0 0 / .45),
+      inset 0 -1px 0 rgb(255 240 220 / .06), 0 1px 0 rgb(255 240 220 / .05);
+    transition: box-shadow .5s cubic-bezier(.2,.7,.2,1), background-color .5s;
+  }
+  /* the sill under each niche */
+  .niche::after {
+    content: ""; position: absolute; left: -6%; right: -6%; bottom: -10px; height: 10px; border-radius: 0 0 3px 3px;
+    background: linear-gradient(#2a2325, #151112); box-shadow: 0 8px 14px rgb(0 0 0 / .5);
+  }
+  /* the light behind the flakon, off until the niche is chosen */
+  .niche__light {
+    position: absolute; inset: 0; border-radius: inherit; overflow: hidden; opacity: 0;
+    background:
+      radial-gradient(85% 60% at 50% 64%, #fffdf6 0%, #fdeccd 30%, rgb(240 204 146 / .7) 58%, rgb(226 180 108 / .18) 85%, transparent),
+      linear-gradient(#2a211b, #3a2c22);
+    transition: opacity .55s cubic-bezier(.2,.7,.2,1);
+  }
+  .niche__bottle {
+    position: absolute; left: 50%; bottom: 0; width: 64%; transform: translateX(-50%);
+    filter: brightness(.5) saturate(.75); transition: filter .55s cubic-bezier(.2,.7,.2,1), transform .55s cubic-bezier(.2,.7,.2,1);
+  }
+  .niche__bottle svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .niche:hover .niche__bottle { filter: brightness(.72) saturate(.9); }
+  .niche[aria-pressed="true"] {
+    box-shadow:
+      inset 0 22px 34px rgb(0 0 0 / .25), inset 0 -1px 0 rgb(255 240 220 / .2),
+      0 0 0 1px rgb(251 230 194 / .18), 0 0 70px 6px rgb(236 196 132 / .22), 0 40px 90px rgb(236 196 132 / .12);
+  }
+  .niche[aria-pressed="true"] .niche__light { opacity: 1; }
+  .niche[aria-pressed="true"] .niche__bottle { filter: brightness(1.04) saturate(1.05) drop-shadow(0 6px 10px rgb(60 35 10 / .55)); transform: translateX(-50%) translateY(-2px); }
+  .niche[aria-pressed="true"]::after { background: linear-gradient(#5a4636, #2a2018); }
+  @media (prefers-reduced-motion: reduce) { .niche, .niche__light, .niche__bottle { transition: none; } }
+  @media (max-width: 639px) {
+    .hero--product .hero__stage.wall-stage { flex: 1 1 auto; aspect-ratio: auto; min-height: 240px; }
+    .wall { --gap: 8px; --nw: min(calc((100cqw - 6 * 8px) / 5), 40cqh); }
+    .niche::after { bottom: -6px; height: 6px; }
+  }
+
+  /* the develop frame beside the rows */
+  .develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit, 560px)); }
+  .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+  .close__word { font-size: clamp(32px, 15vw, 216px); }
+  @media (max-width: 639px) { .close__word { font-size: 11vw; line-height: 1; } }
+  @media (max-width: 359px) { .nav__actions .btn { padding-inline: var(--s-3); } }
+  .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-body); }
+
+  #probenset .form { align-content: start; align-self: start; }
+  /* photographs in a split column: the frame clips, the photograph fills it */
+  .shot { border-radius: var(--r-lg); overflow: hidden; margin: 0; }
+  .shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .shot--wide { aspect-ratio: 16 / 10; }
+  .shot--tall { height: min(620px, var(--ly-fit, 620px)); }
+  @media (max-width: 1023px) { .shot--tall { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+</style>
+</head>
+<body>
+<!-- type: product (Parfüm, site-kind other)
+     deal: hero product (die Nischenwand auf der Bühne), nav nav-split, close close-word, footer footer-dark,
+     rhythm brand-band (#probenset), buttons pill, mark dots, grounds none; Palette: eigene Kundenfarben
+     (start.mjs brand), dunkel auf Wunsch des Kunden; Schrift bricolage (Bricolage Grotesque / Figtree)
+     moments: picture-develops auf dem Adlerholz-Foto in #duefte -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Zum Inhalt</a>
+    <nav class="nav__links" aria-label="Hauptmenü">
+      <div class="nav__item"><a class="nav__link" href="#duefte">Düfte</a></div>
+      <div class="nav__item"><a class="nav__link" href="#rohstoffe">Rohstoffe</a></div>
+      <div class="nav__item"><a class="nav__link" href="#probenset">Probenset</a></div>
+    </nav>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Kammerlicht</a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#probenset">Proben bestellen</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--product" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__head">
+        <div>
+          <h1 id="hero-h">Eau de Parfum in fünf Düften</h1>
+          <p class="hero__lead" id="wall-lead" aria-live="polite" data-default="Fünf Eaux de Parfum zu je 50 ml, jedes in seiner Nische. Wählen Sie einen Flakon: Das Licht dahinter geht an, und hier stehen seine Noten.">Fünf Eaux de Parfum zu je <span data-assumed>50 ml</span>, jedes in seiner Nische. Wählen Sie einen Flakon: Das Licht dahinter geht an, und hier stehen seine Noten.</p>
+        </div>
+        <div class="btn-row"><a class="btn btn--primary" href="#probenset">Probenset anfordern<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#duefte">Düfte vergleichen</a></div>
+      </div>
+      <div class="hero__stage wall-stage">
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="g-sheen" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".12" stop-color="#fff" stop-opacity=".28"/>
+              <stop offset=".2" stop-color="#fff" stop-opacity=".04"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/>
+              <stop offset=".86" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity=".5"/>
+            </linearGradient>
+            <linearGradient id="g-gold" x1="0" x2="1"><stop offset="0" stop-color="#7a5a24"/><stop offset=".35" stop-color="#f1d08a"/><stop offset=".55" stop-color="#c79a4a"/><stop offset="1" stop-color="#5e4318"/></linearGradient>
+            <linearGradient id="g-silver" x1="0" x2="1"><stop offset="0" stop-color="#55595c"/><stop offset=".35" stop-color="#e4e6e6"/><stop offset=".6" stop-color="#9da2a4"/><stop offset="1" stop-color="#3c3f41"/></linearGradient>
+            <linearGradient id="g-black" x1="0" x2="1"><stop offset="0" stop-color="#050404"/><stop offset=".4" stop-color="#3a3434"/><stop offset=".6" stop-color="#161313"/><stop offset="1" stop-color="#030303"/></linearGradient>
+            <linearGradient id="g-wood" x1="0" x2="1"><stop offset="0" stop-color="#3b2414"/><stop offset=".4" stop-color="#a06b3e"/><stop offset=".65" stop-color="#6e4526"/><stop offset="1" stop-color="#2a180c"/></linearGradient>
+            <linearGradient id="j-berg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4e7a2" stop-opacity=".75"/><stop offset="1" stop-color="#d9b84a" stop-opacity=".95"/></linearGradient>
+            <linearGradient id="j-iris" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d6e2" stop-opacity=".6"/><stop offset="1" stop-color="#7f97ad" stop-opacity=".95"/></linearGradient>
+            <linearGradient id="j-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3b8b8" stop-opacity=".7"/><stop offset="1" stop-color="#c25a63" stop-opacity=".95"/></linearGradient>
+            <linearGradient id="j-oud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3a30" stop-opacity=".9"/><stop offset="1" stop-color="#1b1411"/></linearGradient>
+            <linearGradient id="j-santal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c27e" stop-opacity=".8"/><stop offset="1" stop-color="#b8692a" stop-opacity=".98"/></linearGradient>
+            <linearGradient id="g-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+          </defs>
+        </svg>
+        <ul class="wall" aria-label="Die fünf Düfte">
+          <li><button class="niche" type="button" aria-pressed="false" data-scent="Nº 1 Bergamotte: Bergamotte, Neroli und grüner Tee. Hell und frisch, 50 ml Eau de Parfum.">
+            <span class="niche__light" aria-hidden="true"></span>
+            <span class="niche__bottle" aria-hidden="true"><svg viewBox="0 0 120 220">
+              <rect x="40" y="38" width="40" height="44" rx="3" fill="url(#g-gold)"/>
+              <rect x="49" y="80" width="22" height="16" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/>
+              <rect x="14" y="94" width="92" height="124" rx="9" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".3"/>
+              <rect x="20" y="116" width="80" height="96" rx="5" fill="url(#j-berg)"/>
+              <rect x="14" y="94" width="92" height="124" rx="9" fill="url(#g-sheen)"/>
+              <rect x="22" y="100" width="5" height="108" rx="2.5" fill="#fff" opacity=".35"/>
+            </svg></span>
+            <span class="sr-only">Nº 1 Bergamotte</span>
+          </button></li>
+          <li><button class="niche" type="button" aria-pressed="false" data-scent="Nº 2 Iris: Iriswurzel, weißer Pfeffer und Moschus. Pudrig und kühl, 50 ml Eau de Parfum.">
+            <span class="niche__light" aria-hidden="true"></span>
+            <span class="niche__bottle" aria-hidden="true"><svg viewBox="0 0 120 220">
+              <rect x="44" y="6" width="32" height="44" rx="4" fill="url(#g-silver)"/>
+              <rect x="51" y="48" width="18" height="14" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/>
+              <rect x="30" y="60" width="60" height="158" rx="16" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".3"/>
+              <rect x="35" y="82" width="50" height="130" rx="12" fill="url(#j-iris)"/>
+              <rect x="30" y="60" width="60" height="158" rx="16" fill="url(#g-sheen)"/>
+              <rect x="37" y="70" width="4" height="138" rx="2" fill="#fff" opacity=".38"/>
+            </svg></span>
+            <span class="sr-only">Nº 2 Iris</span>
+          </button></li>
+          <li><button class="niche" type="button" aria-pressed="false" data-scent="Nº 3 Rose: Damaszener Rose, Litschi und Zedernholz. Voll und warm, 50 ml Eau de Parfum.">
+            <span class="niche__light" aria-hidden="true"></span>
+            <span class="niche__bottle" aria-hidden="true"><svg viewBox="0 0 120 220">
+              <circle cx="60" cy="74" r="17" fill="url(#g-black)"/>
+              <rect x="51" y="88" width="18" height="16" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/>
+              <ellipse cx="60" cy="161" rx="52" ry="57" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".3"/>
+              <ellipse cx="60" cy="168" rx="45" ry="47" fill="url(#j-rose)"/>
+              <ellipse cx="60" cy="161" rx="52" ry="57" fill="url(#g-sheen)"/>
+              <path d="M24 140 Q22 165 30 190" stroke="#fff" stroke-opacity=".4" stroke-width="4" fill="none" stroke-linecap="round"/>
+            </svg></span>
+            <span class="sr-only">Nº 3 Rose</span>
+          </button></li>
+          <li><button class="niche" type="button" aria-pressed="false" data-scent="Nº 4 Adlerholz: Adlerholz, Leder und Weihrauch. Dunkel und rauchig, 50 ml Eau de Parfum.">
+            <span class="niche__light" aria-hidden="true"></span>
+            <span class="niche__bottle" aria-hidden="true"><svg viewBox="0 0 120 220">
+              <rect x="32" y="52" width="56" height="50" rx="2" fill="url(#g-wood)"/>
+              <rect x="50" y="100" width="20" height="14" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/>
+              <rect x="8" y="112" width="104" height="106" rx="4" fill="#120e0d" fill-opacity=".85" stroke="#fff" stroke-opacity=".22"/>
+              <rect x="14" y="124" width="92" height="88" rx="2" fill="url(#j-oud)"/>
+              <rect x="8" y="112" width="104" height="106" rx="4" fill="url(#g-sheen)"/>
+              <rect x="15" y="118" width="5" height="94" rx="2.5" fill="#fff" opacity=".22"/>
+            </svg></span>
+            <span class="sr-only">Nº 4 Adlerholz</span>
+          </button></li>
+          <li><button class="niche" type="button" aria-pressed="false" data-scent="Nº 5 Sandelholz: Sandelholz, Kardamom und Tonkabohne. Weich und cremig, 50 ml Eau de Parfum.">
+            <span class="niche__light" aria-hidden="true"></span>
+            <span class="niche__bottle" aria-hidden="true"><svg viewBox="0 0 120 220">
+              <rect x="43" y="40" width="34" height="40" rx="17" fill="url(#g-wood)"/>
+              <rect x="50" y="78" width="20" height="16" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/>
+              <path d="M50 92 L70 92 Q104 104 104 140 L104 206 Q104 218 92 218 L28 218 Q16 218 16 206 L16 140 Q16 104 50 92 Z" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".3"/>
+              <path d="M24 136 Q26 112 52 104 L68 104 Q94 112 96 136 L96 204 Q96 212 88 212 L32 212 Q24 212 24 204 Z" fill="url(#j-santal)"/>
+              <path d="M50 92 L70 92 Q104 104 104 140 L104 206 Q104 218 92 218 L28 218 Q16 218 16 206 L16 140 Q16 104 50 92 Z" fill="url(#g-sheen)"/>
+              <rect x="23" y="128" width="5" height="80" rx="2.5" fill="#fff" opacity=".35"/>
+            </svg></span>
+            <span class="sr-only">Nº 5 Sandelholz</span>
+          </button></li>
+        </ul>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="duefte" style="--hm: 2" aria-labelledby="duefte-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-6 stack-6">
+          <div class="section-head">
+            <h2 id="duefte-h">Die fünf Düfte und ihre Noten. <span class="muted">Alle als Eau de Parfum.</span></h2>
+          </div>
+          <ul class="rows">
+            <li><span class="rows__name">Nº 1 Bergamotte<small>Bergamotte, Neroli, grüner Tee</small></span><span class="rows__value" data-assumed>50 ml</span></li>
+            <li><span class="rows__name">Nº 2 Iris<small>Iriswurzel, weißer Pfeffer, Moschus</small></span><span class="rows__value" data-assumed>50 ml</span></li>
+            <li><span class="rows__name">Nº 3 Rose<small>Damaszener Rose, Litschi, Zedernholz</small></span><span class="rows__value" data-assumed>50 ml</span></li>
+            <li><span class="rows__name">Nº 4 Adlerholz<small>Adlerholz, Leder, Weihrauch</small></span><span class="rows__value" data-assumed>50 ml</span></li>
+            <li><span class="rows__name">Nº 5 Sandelholz<small>Sandelholz, Kardamom, Tonkabohne</small></span><span class="rows__value" data-assumed>50 ml</span></li>
+          </ul>
+        </div>
+        <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/img/photo-f174771851.webp" srcset="assets/img/photo-f174771851-500.webp 500w, assets/img/photo-f174771851-960.webp 960w, assets/img/photo-f174771851.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="785" alt="Ein Stück dunkles Adlerholz mit fein gemaserter Oberfläche auf grauem Grund" loading="lazy" decoding="async" data-source="stand-in" data-subject="Adlerholz"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rohstoffe" style="--hm: 2" aria-labelledby="rohstoffe-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-6 stack-6">
+          <div class="section-head">
+            <h2 id="rohstoffe-h">Die Rohstoffe hinter den Düften</h2>
+            <p>Bergamotte trägt Nº 1, die Wurzel der Iris trägt Nº 2. Beide stehen am Anfang des Dufts, bevor die Hölzer übernehmen.</p>
+          </div>
+          <figure class="shot shot--wide"><img src="assets/img/photo-f20237445-960.webp" srcset="assets/img/photo-f20237445-500.webp 500w, assets/img/photo-f20237445-960.webp 960w" sizes="(max-width: 1023px) 100vw, 50vw" width="960" height="720" alt="Eine gelbgrüne Bergamotte am Zweig" decoding="async" data-source="stand-in" data-subject="Bergamotte" fetchpriority="low"></figure>
+        </div>
+        <figure class="shot shot--tall span-6 start-7"><img src="assets/img/photo-f131856907-960.webp" srcset="assets/img/photo-f131856907-500.webp 500w, assets/img/photo-f131856907-960.webp 960w" sizes="(max-width: 1023px) 100vw, 50vw" width="960" height="1200" alt="Eine hellblaue Bartiris in Nahaufnahme" loading="lazy" decoding="async" data-source="stand-in" data-subject="Iris"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-brand" id="probenset" style="--hm: 2" aria-labelledby="probenset-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-6 stack-6">
+          <div class="section-head">
+            <h2 id="probenset-h">Probenset mit fünf Düften. <span class="muted">Zum Testen auf der Haut.</span></h2>
+            <p>Fünf kleine Flakons zu je <span data-assumed>2 ml</span>, einer von jedem Duft, <span data-assumed>per Post</span>. Tragen Sie jeden einen Tag lang, bevor Sie sich für 50 ml entscheiden.</p>
+          </div>
+          <figure class="shot shot--wide"><img src="assets/img/photo-f2131245-960.webp" srcset="assets/img/photo-f2131245-500.webp 500w, assets/img/photo-f2131245-960.webp 960w" sizes="(max-width: 1023px) 100vw, 50vw" width="960" height="720" alt="Eine offene dunkelrosa Rosenblüte von oben" decoding="async" data-source="stand-in" data-subject="Rose"></figure>
+        </div>
+        <form class="form span-6 start-7" action="mailto:proben@kammerlicht.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Ihre Anfrage für das Probenset ist bei uns. Wir schreiben Ihnen, sobald es verschickt ist." novalidate>
+          <div class="field"><label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err" hidden>Schreiben Sie den Namen, an den das Set gehen soll.</p></div>
+          <div class="field"><label for="f-email">E-Mail</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+            <p class="field__error" id="f-email-err" hidden>Schreiben Sie eine E-Mail-Adresse mit @, etwa name@beispiel.de.</p></div>
+          <div class="field" style="grid-column: 1 / -1"><label for="f-address">Lieferadresse</label>
+            <input id="f-address" name="address" type="text" autocomplete="street-address" required aria-describedby="f-address-err">
+            <p class="field__error" id="f-address-err" hidden>Schreiben Sie Straße, Postleitzahl und Ort für den Versand.</p></div>
+          <div class="btn-row"><button class="btn btn--primary" type="submit">Probenset anfordern</button></div>
+          <p class="form__status" role="status" data-form-status></p>
+          <p>Wir schreiben Ihnen per E-Mail, sobald das Set verschickt ist.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Alle fünf Düfte zum Testen</h2><p class="t-lead">Fünf Proben zu je 2 ml, bevor Sie einen Flakon wählen.</p></div>
+        <a class="btn btn--primary" href="#probenset">Probenset anfordern<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Kammerlicht</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Kammerlicht</a>
+          <p class="footer__lede">Eau de Parfum in fünf Düften, als Flakon zu 50 ml und als Probenset.</p>
+        </div>
+        <div class="span-2 start-9 footer__col"><h3>Düfte</h3><ul><li><a href="#duefte">Noten</a></li><li><a href="#rohstoffe">Rohstoffe</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Probenset</h3><ul><li><a href="#probenset">Bestellen</a></li><li><a href="mailto:hallo@kammerlicht.example">E-Mail schreiben</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Kammerlicht</span>
+        <div class="socials"></div>
+        <a class="credits" href="credits.html">Fotos via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* the niche wall: one flakon lit at a time; its notes take the place of the hero's lead line */
+  (() => {
+    const lead = document.getElementById('wall-lead');
+    const niches = [...document.querySelectorAll('.niche')];
+    const base = lead.innerHTML;
+    niches.forEach((n) => n.addEventListener('click', () => {
+      const on = n.getAttribute('aria-pressed') !== 'true';
+      niches.forEach((o) => o.setAttribute('aria-pressed', 'false'));
+      n.setAttribute('aria-pressed', String(on));
+      lead.innerHTML = on ? n.dataset.scent : base;
+    }));
+  })();
+</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>

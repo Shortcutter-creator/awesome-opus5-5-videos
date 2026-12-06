@@ -1,0 +1,506 @@
+{
+ "start": "2026-12-06T18:08:06.580Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-06T18:15:59.153Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 45,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-06T18:16:01.475Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 45,
+   "round": 1,
+   "reused": true,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-06T18:18:17.299Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 15,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-06T18:20:17.166Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 6,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "product",
+  "category": "Parfüm",
+  "primary": "Probenset anfordern",
+  "rounds": 3,
+  "start": "2026-12-06T18:08:06.580Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "2718cc77c060747c:cd0d4cc3",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "2718cc77c060747c",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "empty-visual",
+    "where": "div.grid.grid--top > div.span-6.stack-6 > figure.frame.frame--wide > img \"photo-f20237445-960.webp\"",
+    "msg": "the picture shows nothing here: 97% of it is one colour (#1d191a); its image photo-f20237445-960.webp did not load (and 1 more like it: \"photo-f131856907-960.web\")",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.grid.grid--top > div.span-6.stack-6 > figure.frame.frame--wide > img \"photo-f20237445-960.webp\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.grid.grid--top > div.span-6.stack-6 > figure.frame.frame--wide > img \"photo-f2131245-960.webp\"",
+    "msg": "the picture shows nothing here: 86% of it is one colour (#c69e61); its image photo-f2131245-960.webp did not load",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "div.grid.grid--top > div.span-6.stack-6 > figure.frame.frame--wide > img \"photo-f2131245-960.webp\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#probenset \"Probenset mit fünf Düften. Zum Testen au\"",
+    "msg": "pictures, effects and mocks cover 10% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#probenset \"Probenset mit fünf Düften. Zum Testen au\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--product / section#duefte",
+    "msg": "118px between these sections, -66% against the median 349px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "main#top > section.hero.hero--product / section#duefte"
+    ]
+   },
+   {
+    "check": "empty-area",
+    "where": "section#rohstoffe \"Die Rohstoffe hinter den Düften\"",
+    "msg": "52% of the section is empty: 416px of empty rows between its content, 384px under its last (figure.frame.frame--tall), in its 1544px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-area"
+    ],
+    "wheres": [
+     "section#rohstoffe \"Die Rohstoffe hinter den Düften\""
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle",
+    "msg": "at 320px wide it runs 33px past the screen's right edge (cut there: the page clips what runs past it)",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle"
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "empty-visual",
+    "where": "div.wrap > div.grid.grid--top > figure.develop.span-6 > img \"photo-f174771851-960.webp\"",
+    "msg": "the picture shows nothing here: 99% of it is one colour (#131112); its image photo-f174771851-960.webp did not load (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#duefte > div.wrap > div.grid.grid--top > figure.develop.span-6",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#probenset \"Probenset mit fünf Düften. Zum Testen au\"",
+    "msg": "pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Proben bestellen\"",
+    "msg": "\"Proben bestellen\" does not start with a verb (book, buy, try, start, get, see...) (and 2 more like it: \"Probenset anfordern\", \"Düfte vergleichen\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Proben bestellen\"",
+    "msg": "2 labels for one target /index.html#probenset: \"Proben bestellen\", \"Probenset anfordern\"",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--product / section#duefte",
+    "msg": "181px between these sections, -35% against the median 277px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.closing__links > div.footer__legal > a.credits \"Fotos via Wikimedia Commons\"",
+    "msg": "\"Fotos via Wikimedia Commons\" goes to credits.html, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo \"Kammerlicht\"",
+    "msg": "\"Kammerlicht\" opens a section headed \"Eau de Parfum in fünf Düften\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "label-centre",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Proben bestellen\"",
+    "msg": "its label sits 18px off-centre (25px of room at the left, 43px at the right) (and 1 more like it: \"Probenset anfordern\")",
+    "fix": "centre the label in its button, or fill the empty side with an icon",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav.nav--split",
+    "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-contrast",
+    "where": "div.hero-text.hero__in > div.hero__head > div.btn-row > a.btn.btn--secondary \"Düfte vergleichen\"",
+    "msg": "the button \"Düfte vergleichen\" (#221f20) stands only 1.15:1 off the ground around it: it reads as part of the ground, or as switched off",
+    "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "product-shown",
+    "where": "(the page)",
+    "msg": "no picture on this product page shows the parfum: its 4 pictures are \"Ein Stück dunkles Adlerholz mit fein gem\", \"Eine gelbgrüne Bergamotte am Zweig\", \"Eine hellblaue Bartiris in Nahaufnahme\", ...",
+    "fix": "show the parfum itself: the client's photographs, a render or a print object of it (assets/objects), never mood stock in its place",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "assumed",
+    "where": "p#wall-lead > span \"50 ml\"",
+    "msg": "8 facts marked as assumed, for the report: \"50 ml\", \"50 ml\", \"50 ml\", \"50 ml\", \"50 ml\", \"50 ml\", \"2 ml\", \"per Post\"",
+    "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "form-send",
+    "where": "section#probenset > div.wrap > div.grid.grid--top > form.form.span-6 \"mailto:proben@kammerlicht.example\"",
+    "msg": "the form opens a mail to proben@kammerlicht.example: a stand-in until the client gives its form address; list it in the report",
+    "fix": "send the form to the client's address (data-endpoint) and show the confirmation only after it answers; list a mailto stand-in in the report",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-visual",
+    "where": "div.wrap > div.grid.grid--top > figure.develop.span-6 > img \"photo-f174771851-500.webp\"",
+    "msg": "the picture shows nothing here: 93% of it is one colour (#131112); its image photo-f174771851-500.webp did not load (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#duefte \"Die fünf Düfte und ihre Noten. Alle als \"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#rohstoffe \"Die Rohstoffe hinter den Düften\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#duefte / section#rohstoffe",
+    "msg": "492px between these sections, +41% against the median 349px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#rohstoffe / section#probenset",
+    "msg": "551px between these sections, +58% against the median 349px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#probenset / footer#contact",
+    "msg": "205px between these sections, -41% against the median 349px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "unit-break",
+    "where": "div.grid.grid--top > div.span-6.stack-6 > div.section-head > p \"Fünf kleine Flakons zu je 2 ml, einer vo\"",
+    "msg": "\"50 ml\" breaks across two lines: the number ends one line and its unit starts the next",
+    "fix": "keep a number with its unit: a no-break space (&nbsp;) between them",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#duefte \"Die fünf Düfte und ihre Noten. Alle als \"",
+    "msg": "44% of the section is empty: 352px of empty rows between its content, 336px under its last (figure.develop.span-6), in its 1544px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 81,
+   "layout": 4
+  }
+ },
+ "open": [
+  {
+   "check": "empty-visual",
+   "where": "div.grid.grid--top > div.span-6.stack-6 > figure.frame.frame--wide > img \"photo-f20237445-960.webp\"",
+   "msg": "the picture shows nothing here: 97% of it is one colour (#1d191a); its image photo-f20237445-960.webp did not load (and 1 more like it: \"photo-f131856907-960.web\")",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.grid.grid--top > div.span-6.stack-6 > figure.frame.frame--wide > img \"photo-f20237445-960.webp\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "div.grid.grid--top > div.span-6.stack-6 > figure.frame.frame--wide > img \"photo-f2131245-960.webp\"",
+   "msg": "the picture shows nothing here: 86% of it is one colour (#c69e61); its image photo-f2131245-960.webp did not load",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "div.grid.grid--top > div.span-6.stack-6 > figure.frame.frame--wide > img \"photo-f2131245-960.webp\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#probenset \"Probenset mit fünf Düften. Zum Testen au\"",
+   "msg": "pictures, effects and mocks cover 10% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#probenset \"Probenset mit fünf Düften. Zum Testen au\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "main#top > section.hero.hero--product / section#duefte",
+   "msg": "118px between these sections, -66% against the median 349px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "main#top > section.hero.hero--product / section#duefte"
+   ]
+  },
+  {
+   "check": "empty-area",
+   "where": "section#rohstoffe \"Die Rohstoffe hinter den Düften\"",
+   "msg": "52% of the section is empty: 416px of empty rows between its content, 384px under its last (figure.frame.frame--tall), in its 1544px of rows (WARN over 35%, FAIL over 50%)",
+   "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-area"
+   ],
+   "wheres": [
+    "section#rohstoffe \"Die Rohstoffe hinter den Düften\""
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle",
+   "msg": "at 320px wide it runs 33px past the screen's right edge (cut there: the page clips what runs past it)",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle"
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 23,
+ "at": "2026-12-06T18:20:17.167Z",
+ "openTold": true
+}
