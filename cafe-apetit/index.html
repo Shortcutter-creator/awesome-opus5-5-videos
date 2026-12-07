@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Café a'petit Wiesbaden</title>
+<meta name="description" content="Café a'petit in der Wiesbadener Altstadt: hausgemachte Kuchen, Kaffee, Wein und Prosecco in der Grabenstraße 22.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Café a'petit","telephone":"+4917683425182",
+"address":{"@type":"PostalAddress","streetAddress":"Grabenstraße 22","postalCode":"65183","addressLocality":"Wiesbaden","addressCountry":"DE"},
+"openingHoursSpecification":[
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"11:00","closes":"19:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"20:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"21:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"12:00","closes":"20:00"}],
+"servesCuisine":["Kaffee","Kuchen","Wein"],"paymentAccepted":"Cash"}
+</script>
+<style>
+/* VOICE occasion: herzlich, klein, gemütlich
+   IDEA ein Cappuccino entsteht, während man scrollt: der Gast schaut über den Tresen
+   PICTURE das Latte-Art-Video, an den Scrollfortschritt gekoppelt, mit vier Textfeldern
+   COLOUR Creme #F5EFE6, Espresso #3E2723, Terrakotta #C8643B, Salbei #8A9A7B
+   TYPE Fraunces + Inter
+   LAYOUT Video bildschirmfüllend und sticky, Text unten links; danach Bänder in Creme und Espresso */
+:root{color-scheme:light dark;--bg:light-dark(#F5EFE6,#1c1513);--surface:light-dark(#fffaf3,#271d1a);--ink:light-dark(#3E2723,#f1e6da);--muted:light-dark(#6d5650,#bba99f);--accent:light-dark(#b4542c,#e08a62);--sage:light-dark(#5f6f52,#a9b89a);--line:light-dark(#e3d6c6,#3d2f2a);--deep:#2a1a16;--foam:#f5efe6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0 0 .4em}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 12px;z-index:99;border-radius:6px}
+.skip:focus{left:16px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--accent);color:#fff;font:600 15px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px);background:color-mix(in srgb,var(--accent) 85%,#000)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+header{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0px);transition:background .3s,color .3s;color:var(--foam)}
+header.solid{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1340px;margin:0 auto}
+.logo{font:600 22px Fraunces,serif;text-decoration:none;margin-right:auto;white-space:nowrap}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:15px;opacity:.85}
+.nav ul a:hover,.nav ul a.active{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+.menu-btn{display:none;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+@media(max-width:860px){.nav ul{position:fixed;inset:64px 0 auto;flex-direction:column;gap:0;background:var(--bg);color:var(--ink);padding:8px 16px 16px;box-shadow:0 10px 30px #0003;display:none}.nav ul.open{display:flex}.nav ul a{display:block;padding:12px 4px;font-size:18px}.menu-btn{display:block}.nav .btn{display:none}}
+#story{position:relative;height:520vh;background:var(--deep)}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1a0f0ccc 0%,#1a0f0c66 45%,#1a0f0c00 75%),linear-gradient(0deg,#1a0f0c99,#1a0f0c00 40%);pointer-events:none}
+.beat{position:absolute;z-index:2;left:max(5vw,16px,env(safe-area-inset-left,0px));bottom:clamp(64px,12vh,140px);width:min(560px,calc(100% - 32px));color:var(--foam);opacity:0;transform:translateY(24px);transition:opacity .5s,transform .5s;pointer-events:none}
+.beat.on{opacity:1;transform:none;pointer-events:auto}
+.beat h1{font-size:clamp(44px,7vw,84px);margin-bottom:.25em}
+.beat h2{font-size:clamp(32px,4.6vw,54px)}
+.beat p{font-size:clamp(17px,1.6vw,20px);max-width:46ch;color:#efe4d8}
+.beat .card{background:#2a1a16b3;backdrop-filter:blur(8px);border:1px solid #ffffff22;border-radius:14px;padding:22px 24px}
+.step{display:inline-block;font:600 14px Inter,sans-serif;color:#f3b08f;margin-bottom:8px}
+.beat .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:15px;margin-bottom:18px;color:#efe4d8}
+.status i{width:9px;height:9px;border-radius:50%;background:#9fd08a;box-shadow:0 0 0 4px #9fd08a33}
+.status.closed i{background:#e7a07d;box-shadow:0 0 0 4px #e7a07d33}
+.progress{position:absolute;z-index:3;left:0;right:0;bottom:0;height:4px;background:#ffffff1f}
+.progress span{display:block;height:100%;background:#f3b08f;transform-origin:left;transform:scaleX(0)}
+.hint{position:absolute;z-index:3;right:max(5vw,16px);bottom:28px;color:#efe4d8;font-size:14px;display:flex;align-items:center;gap:8px;transition:opacity .4s}
+.hint svg{animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(5px)}}
+.split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block}
+.lead{font-size:19px;color:var(--muted)}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.value{border-top:2px solid var(--accent);padding-top:14px}
+.value h3{font-size:19px;margin-bottom:4px}
+.value p{font-size:15px;color:var(--muted);margin:0}
+.rating{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.rating div{display:grid}
+.rating b{font:600 30px Fraunces,serif;white-space:nowrap}
+.rating span{font-size:14px;color:var(--muted)}
+#karte{background:var(--surface)}
+.menu-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 32px;margin-bottom:24px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;list-style:none;padding:0;margin:0}
+.items li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:18px 0;border-bottom:1px dashed var(--line)}
+.items b{font:600 19px Fraunces,serif}
+.items .price{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.items p{grid-column:1/-1;margin:0;font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font:600 12.5px Inter,sans-serif;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:3px;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
+.note{font-size:14px;color:var(--muted);margin-top:20px}
+#abend{background:var(--deep);color:var(--foam)}
+#abend .split img{aspect-ratio:16/11}
+#abend .lead{color:#d9c9bb}
+.facts{display:grid;grid-template-columns:repeat(3,auto);gap:8px 36px;margin:20px 0 28px;justify-content:start}
+.facts dt{font-size:14px;color:#c9b6a7}
+.facts dd{margin:0;font:600 26px Fraunces,serif;white-space:nowrap}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.gallery button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;transition:transform .4s}
+.gallery button:hover img{transform:scale(1.04)}
+.lightbox{position:fixed;inset:0;z-index:50;background:#120a08ee;display:grid;place-items:center;padding:24px}
+.lightbox img{max-width:min(1100px,100%);max-height:82vh;border-radius:10px}
+.lightbox button{position:absolute;background:#ffffff1a;color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
+.lb-x{top:20px;right:20px}.lb-p{left:16px;top:50%}.lb-n{right:16px;top:50%}
+#reservieren{background:var(--surface)}
+.res{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.f{display:grid;gap:6px;align-content:start}
+.f.full{grid-column:1/-1}
+label{font-weight:500;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.err{color:#c0392b;font-size:14px}
+[aria-invalid=true]{border-color:#c0392b}
+.ok{grid-column:1/-1;background:color-mix(in srgb,var(--sage) 18%,transparent);border:1.5px solid var(--sage);border-radius:12px;padding:16px 18px}
+.hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin-bottom:24px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;white-space:nowrap}
+.hours tr.today td{font-weight:600;color:var(--accent)}
+address{font-style:normal;line-height:1.8;margin-bottom:16px}
+.services{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 20px}
+.services li{font-size:14px;padding:4px 12px;border-radius:999px;border:1.5px solid var(--line)}
+footer{background:var(--deep);color:#d9c9bb}
+.foot{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+footer h3{color:var(--foam);font-size:20px}
+footer ul{list-style:none;padding:0;margin:0;line-height:2}
+.small{font-size:13.5px;color:#a8948a;margin-top:40px;border-top:1px solid #ffffff1a;padding-top:20px}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.split,.res{grid-template-columns:minmax(0,1fr)}.split img{aspect-ratio:16/10}.items{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.foot{grid-template-columns:minmax(0,1fr)}#abend .split>img{order:-1}}
+@media(max-width:600px){.values{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.facts{gap:6px 20px}.facts dd{font-size:21px}.stage::after{background:linear-gradient(0deg,#1a0f0ce6 0%,#1a0f0c80 50%,#1a0f0c33 100%)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#ueber">Zum Inhalt springen</a>
+<header id="top">
+  <nav class="nav" aria-label="Hauptnavigation">
+    <a class="logo" href="#story">Café a'petit</a>
+    <ul id="navlist">
+      <li><a href="#ueber">Über uns</a></li>
+      <li><a href="#karte">Karte</a></li>
+      <li><a href="#abend">Wein am Abend</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a class="btn" href="#reservieren">Tisch reservieren</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navlist"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </nav>
+</header>
+
+<section id="story" aria-label="Ein Cappuccino entsteht">
+  <div class="stage">
+    <video id="vid" muted playsinline preload="auto" poster="assets/poster.jpg" aria-hidden="true"></video>
+    <div class="beat on" data-from="0" data-to=".22">
+      <div class="status" id="status"><i></i><span>Öffnungszeiten werden geprüft …</span></div>
+      <h1>Klein, herzlich, mitten in Wiesbaden.</h1>
+      <p>Kaffee, hausgemachter Kuchen und ein Glas Wein in der Grabenstraße. Scroll langsam weiter und schau zu, wie dein Cappuccino entsteht.</p>
+    </div>
+    <div class="beat" data-from=".26" data-to=".48"><div class="card">
+      <span class="step">Schritt 1 · Der Espresso</span>
+      <h2>Ein kleiner Moment Pause.</h2>
+      <p>Frisch gemahlen und mit Ruhe zubereitet. So fängt bei uns jeder Cappuccino an, ob zum Mitnehmen oder für eine Stunde am Fenster.</p>
+    </div></div>
+    <div class="beat" data-from=".5" data-to=".74"><div class="card">
+      <span class="step">Schritt 2 · Die Milch</span>
+      <h2>Mit Herz gegossen.</h2>
+      <p>Fein aufgeschäumte Milch, von Hand eingegossen. Dazu passt ein Stück hausgemachter Walnusskuchen.</p>
+    </div></div>
+    <div class="beat" data-from=".78" data-to="1.01">
+      <span class="step">Schritt 3 · Für dich</span>
+      <h2>Setz dich zu uns.</h2>
+      <p>Drinnen im gemütlichen kleinen Café oder draußen in der Grabenstraße, mitten in der Altstadt.</p>
+      <div class="row"><a class="btn" href="#karte">Karte ansehen</a><a class="btn ghost" href="#kontakt">So findest du uns</a></div>
+    </div>
+    <div class="hint" id="hint"><span>Scrollen</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v16M5 13l7 7 7-7"/></svg></div>
+    <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+  </div>
+</section>
+
+<main>
+<section id="ueber" class="band">
+  <div class="wrap split">
+    <img class="reveal" src="assets/giessen.jpg" alt="Aufgeschäumte Milch wird in eine Keramiktasse auf einem Holztresen gegossen" width="1280" height="720" loading="lazy">
+    <div class="reveal">
+      <h2>Ein kleines Café mit großem Herz.</h2>
+      <p class="lead">Das Café a'petit ist ein familiengeführtes Café in der Wiesbadener Altstadt: ein paar Tische, ein freundlicher Gastgeber und Kuchen, die nach Zuhause schmecken.</p>
+      <p>Unsere Gäste kommen für den Cappuccino am Nachmittag, bleiben für ein Glas Wein und kommen wieder wegen der kleinen Bacon-Muffins. Neben Klassikern backen wir Spezialitäten aus Georgien, Armenien und der Ukraine.</p>
+      <div class="values">
+        <div class="value"><h3>Hausgemacht</h3><p>Kuchen und Gebäck aus der eigenen Küche.</p></div>
+        <div class="value"><h3>Wein &amp; Prosecco</h3><p>Ausgewählte Weine, auch aus dem Rheingau.</p></div>
+        <div class="value"><h3>Familiär</h3><p>Hier wird man persönlich begrüßt.</p></div>
+      </div>
+      <div class="rating">
+        <div><b>4,7 von 5</b><span>bei Google, 137 Bewertungen</span></div>
+        <div><b>4,6 von 5</b><span>bei Tripadvisor, 13 Bewertungen</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="karte" class="band">
+  <div class="wrap">
+    <div class="menu-head">
+      <div><h2>Unsere Karte</h2><p class="lead" style="margin:0">Eine Auswahl. Was es heute an Kuchen gibt, steht an der Theke.</p></div>
+      <div class="tabs" role="tablist" id="tabs"></div>
+    </div>
+    <ul class="items" id="items" role="tabpanel" aria-live="polite"></ul>
+    <p class="note">Beispielkarte: Speisen und Preise bitte mit dem Café abstimmen. Informationen zu Allergenen gibt es an der Theke. Alle Preise in Euro inkl. MwSt.</p>
+  </div>
+</section>
+
+<section id="abend" class="band">
+  <div class="wrap split">
+    <div class="reveal">
+      <h2>Wein am Abend</h2>
+      <p class="lead">Wenn es in der Altstadt ruhiger wird, gibt es bei uns ein Glas Wein oder Prosecco und dazu eine kleine Tapas-Platte. Am Samstag haben wir bis 21 Uhr geöffnet.</p>
+      <dl class="facts">
+        <div><dt>Di bis Fr</dt><dd>bis 20 Uhr</dd></div>
+        <div><dt>Samstag</dt><dd>bis 21 Uhr</dd></div>
+        <div><dt>Sonntag</dt><dd>bis 20 Uhr</dd></div>
+      </dl>
+      <a class="btn" href="#reservieren" data-evening>Tisch für den Abend reservieren</a>
+    </div>
+    <img class="reveal" src="assets/fertig.jpg" alt="Fertiger Cappuccino mit Latte-Art-Blatt in einer Steinguttasse" width="1280" height="720" loading="lazy">
+  </div>
+</section>
+
+<section id="galerie" class="band">
+  <div class="wrap">
+    <h2>Ein Blick über den Tresen</h2>
+    <p class="lead">Vom ersten Tropfen Milch bis zur fertigen Tasse.</p>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<section id="reservieren" class="band">
+  <div class="wrap res">
+    <div>
+      <h2>Tisch reservieren</h2>
+      <p class="lead">Das Café ist klein, eine Reservierung lohnt sich vor allem am Wochenende. Am schnellsten geht es telefonisch: 0176 834 251 82.</p>
+      <form id="resForm" novalidate>
+        <div class="f"><label for="r-name">Name *</label><input id="r-name" name="name" autocomplete="name"><span class="err" id="e-name"></span></div>
+        <div class="f"><label for="r-mail">E-Mail *</label><input id="r-mail" name="mail" type="email" autocomplete="email"><span class="err" id="e-mail"></span></div>
+        <div class="f"><label for="r-tel">Telefon</label><input id="r-tel" name="tel" type="tel" autocomplete="tel"></div>
+        <div class="f"><label for="r-pers">Personen *</label><select id="r-pers" name="pers"></select></div>
+        <div class="f"><label for="r-date">Datum *</label><input id="r-date" name="date" type="date"><span class="err" id="e-date"></span></div>
+        <div class="f"><label for="r-time">Uhrzeit *</label><select id="r-time" name="time"><option value="">Erst Datum wählen</option></select><span class="err" id="e-time"></span></div>
+        <div class="f full"><label for="r-note">Anmerkung</label><textarea id="r-note" name="note" placeholder="z. B. Platz draußen, Geburtstag, Kuchen vorbestellen"></textarea></div>
+        <div class="f full"><button class="btn" type="submit" style="justify-self:start">Reservierung anfragen</button></div>
+        <div class="ok" id="ok" hidden role="status" tabindex="-1"></div>
+      </form>
+    </div>
+    <div id="kontakt">
+      <h2>Besuch uns</h2>
+      <address>
+        Café a'petit<br>
+        Grabenstraße 22, 65183 Wiesbaden<br>
+        Telefon: 0176 834 251 82
+      </address>
+      <ul class="services">
+        <li>Plätze draußen</li><li>Zum Mitnehmen</li><li>Raucherbereich</li><li>Barzahlung</li>
+      </ul>
+      <table class="hours" aria-label="Öffnungszeiten"><tbody id="hours"></tbody></table>
+      <p style="color:var(--muted);font-size:15px">Mitten in der Wiesbadener Altstadt, wenige Gehminuten vom Marktplatz.</p>
+      <a class="btn ghost" href="https://www.openstreetmap.org/search?query=Grabenstra%C3%9Fe%2022%2C%2065183%20Wiesbaden">Route auf OpenStreetMap</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="foot">
+      <div><h3>Café a'petit</h3><p>Kaffee, hausgemachte Kuchen, Wein und Prosecco in der Wiesbadener Altstadt.</p></div>
+      <div><h3>Kontakt</h3><p>Grabenstraße 22<br>65183 Wiesbaden<br>0176 834 251 82</p></div>
+      <div><h3>Infos</h3><ul><li><a href="#kontakt">Öffnungszeiten &amp; Anfahrt</a></li><li><a href="#top">Impressum</a></li><li><a href="#top">Datenschutz</a></li></ul></div>
+    </div>
+    <p class="small">© <span id="year"></span> Café a'petit · Entwurf: Adresse, Telefon, Öffnungszeiten und Bewertungen nach öffentlichen Angaben (Stand Dezember 2026), Karte und Preise sind Beispiele. Fotos aus einem Beispielvideo.</p>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const pad=n=>String(n).padStart(2,'0');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---- Öffnungszeiten (0 = Sonntag), Stunden als Dezimalzahl – hier anpassen ---- */
+const HOURS={1:[11,19],2:[11,20],3:[11,20],4:[11,20],5:[11,20],6:[10,21],0:[12,20]};
+const DAYS=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+const fmt=h=>`${pad(Math.floor(h))}:${pad(Math.round(h%1*60))}`;
+const now=new Date(),today=now.getDay(),hNow=now.getHours()+now.getMinutes()/60;
+$('#hours').innerHTML=[1,2,3,4,5,6,0].map(d=>`<tr class="${d===today?'today':''}"><td>${DAYS[d]}${d===today?' (heute)':''}</td><td>${fmt(HOURS[d][0])} – ${fmt(HOURS[d][1])}</td></tr>`).join('');
+const st=$('#status'),[o,c]=HOURS[today];
+if(hNow>=o&&hNow<c){st.querySelector('span').textContent=`Jetzt geöffnet bis ${fmt(c)} Uhr`}
+else{st.classList.add('closed');const nd=hNow<o?today:(today+1)%7;st.querySelector('span').textContent=`Geschlossen · öffnet ${hNow<o?'heute':'morgen'} um ${fmt(HOURS[nd][0])} Uhr`}
+$('#year').textContent=now.getFullYear();
+
+/* ---- Scroll-gesteuertes Video ---- */
+const vid=$('#vid'),story=$('#story'),bar=$('#bar'),hint=$('#hint'),beats=[...document.querySelectorAll('.beat')],header=$('header');
+vid.src=innerWidth<700?'assets/latte-scroll-mobile.mp4':'assets/latte-scroll.mp4';
+vid.load();
+const unlock=()=>{const p=vid.play();if(p)p.then(()=>vid.pause()).catch(()=>{});removeEventListener('touchstart',unlock)};
+addEventListener('touchstart',unlock,{passive:true});
+let cur=0;
+function tick(){
+  const r=story.getBoundingClientRect(),total=story.offsetHeight-innerHeight;
+  const p=Math.min(1,Math.max(0,-r.top/total));
+  bar.style.transform=`scaleX(${p})`;
+  hint.style.opacity=p>.03?0:1;
+  beats.forEach(b=>b.classList.toggle('on',p>=+b.dataset.from&&p<+b.dataset.to));
+  header.classList.toggle('solid',r.bottom<70);
+  if(vid.duration){
+    cur+=(p*(vid.duration-.05)-cur)*.18;
+    if(Math.abs(vid.currentTime-cur)>.015&&!vid.seeking)vid.currentTime=cur;
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+
+/* ---- Navigation ---- */
+const nav=$('#navlist'),mb=$('#menuBtn');
+mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+nav.onclick=e=>{if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}};
+const links=[...nav.querySelectorAll('a')];
+const secObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['ueber','karte','abend','galerie','kontakt'].forEach(id=>secObs.observe(document.getElementById(id)));
+const revObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');revObs.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
+
+/* ---- Karte – BEISPIELE, bitte mit dem Café abstimmen: [Name, Beschreibung, Preis, Hinweis] ---- */
+const MENU={
+ 'Kaffee & Tee':[['Espresso','Klein und kräftig',2.5,''],['Cappuccino','Mit fein aufgeschäumter Milch',3.6,''],['Latte Macchiato','Viel Milch, ein Schuss Espresso',3.9,''],['Heiße Schokolade','Mit Sahne auf Wunsch',3.8,''],['Tee','Verschiedene Sorten',3.0,'']],
+ 'Kuchen & Süßes':[['Walnusskuchen','Hausgemacht, saftig, mit Walnüssen',4.2,'Gästeliebling'],['Kuchen des Tages','Fragt an der Theke, was es heute gibt',3.9,''],['Gata','Armenisches Hefegebäck mit Butterfüllung',3.5,'Spezialität'],['Medovik','Honigkuchen in vielen dünnen Schichten',4.5,'Spezialität'],['Käsekuchen','Klassisch, hausgemacht',4.0,'']],
+ 'Herzhaftes':[['Mini-Bacon-Muffins','Klein, warm und schnell weg',3.2,'Gästeliebling'],['Khachapuri','Georgisches Käsebrot aus dem Ofen',7.5,'Spezialität'],['Tapas-Platte','Käse, Oliven, Brot und kleine Häppchen',9.8,''],['Belegtes Baguette','Täglich wechselnd belegt',5.5,'']],
+ 'Wein & Prosecco':[['Riesling aus dem Rheingau','0,2 l, trocken',5.9,''],['Rotwein des Hauses','0,2 l',5.9,''],['Prosecco','0,1 l',4.9,''],['Aperol Spritz','Mit Prosecco und Orange',7.0,''],['Hauslimonade','Ohne Alkohol, 0,4 l',3.9,'']]
+};
+const cats=Object.keys(MENU);let active=cats[0];
+const tabs=$('#tabs'),items=$('#items');
+tabs.innerHTML=cats.map(c=>`<button role="tab" aria-selected="${c===active}">${esc(c)}</button>`).join('');
+function renderMenu(){
+  items.innerHTML=MENU[active].map(([n,d,p,t])=>`<li><b>${esc(n)}${t?`<span class="tag">${esc(t)}</span>`:''}</b><span class="price">${p.toFixed(2).replace('.',',')} €</span><p>${esc(d)}</p></li>`).join('');
+}
+tabs.onclick=e=>{const b=e.target.closest('button');if(!b)return;active=b.textContent;[...tabs.children].forEach(x=>x.setAttribute('aria-selected',x===b));renderMenu()};
+renderMenu();
+
+/* ---- Galerie mit Lightbox ---- */
+const PICS=[['poster.jpg','Eine Tasse Espresso wird bereitgehalten'],['giessen.jpg','Milch fließt in den Espresso'],['rosetta.jpg','Das Latte-Art-Blatt entsteht'],['fertig.jpg','Der fertige Cappuccino']];
+$('#gallery').innerHTML=PICS.map(([f,a],i)=>`<button data-i="${i}" aria-label="Bild vergrößern: ${a}"><img src="assets/${f}" alt="${a}" loading="lazy" width="1280" height="720"></button>`).join('');
+let lb=null,li=0;
+function openLb(i){li=(i+PICS.length)%PICS.length;if(!lb){lb=document.createElement('div');lb.className='lightbox';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.innerHTML='<img><button class="lb-x" aria-label="Schließen">✕</button><button class="lb-p" aria-label="Vorheriges Bild">‹</button><button class="lb-n" aria-label="Nächstes Bild">›</button>';lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('lb-x'))closeLb();if(e.target.classList.contains('lb-p'))openLb(li-1);if(e.target.classList.contains('lb-n'))openLb(li+1)};document.body.append(lb)}
+  const im=lb.querySelector('img');im.src='assets/'+PICS[li][0];im.alt=PICS[li][1];lb.hidden=false;lb.querySelector('.lb-x').focus()}
+function closeLb(){if(lb){lb.hidden=true;$('#gallery').children[li].focus()}}
+$('#gallery').onclick=e=>{const b=e.target.closest('button');if(b)openLb(+b.dataset.i)};
+addEventListener('keydown',e=>{if(!lb||lb.hidden)return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')openLb(li-1);if(e.key==='ArrowRight')openLb(li+1)});
+
+/* ---- Reservierung ---- */
+const f=$('#resForm'),dateIn=$('#r-date'),timeSel=$('#r-time');
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+dateIn.min=iso(now);
+$('#r-pers').innerHTML=Array.from({length:8},(_,i)=>`<option${i===1?' selected':''}>${i+1}</option>`).join('');
+const parseDate=v=>{const[y,m,d]=v.split('-').map(Number);return new Date(y,m-1,d)};
+function fillTimes(){
+  if(!dateIn.value){timeSel.innerHTML='<option value="">Erst Datum wählen</option>';return}
+  const d=parseDate(dateIn.value),[a,b]=HOURS[d.getDay()],isToday=dateIn.value===iso(new Date());
+  const t=new Date(),nowH=t.getHours()+t.getMinutes()/60+.5,opts=[];
+  for(let h=a;h<=b-1;h+=.5)if(!isToday||h>=nowH)opts.push(fmt(h));
+  timeSel.innerHTML=opts.length?'<option value="">Bitte wählen</option>'+opts.map(x=>`<option>${x}</option>`).join(''):'<option value="">Heute keine Zeiten mehr frei</option>';
+}
+dateIn.onchange=fillTimes;
+document.querySelector('[data-evening]').onclick=()=>{const d=new Date();d.setDate(d.getDate()+((6-d.getDay()+7)%7||7));dateIn.value=iso(d);fillTimes();timeSel.value='19:00';$('#r-note').value='Wein am Abend'};
+function setErr(id,msg){$('#e-'+id).textContent=msg;$('#r-'+id).setAttribute('aria-invalid',!!msg);return !msg}
+f.onsubmit=e=>{
+  e.preventDefault();
+  const ok=[setErr('name',$('#r-name').value.trim().length<2?'Bitte gib deinen Namen an.':''),
+    setErr('mail',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('#r-mail').value.trim())?'':'Bitte gib eine gültige E-Mail-Adresse an.'),
+    setErr('date',!dateIn.value?'Bitte wähle ein Datum.':dateIn.value<iso(new Date())?'Das Datum liegt in der Vergangenheit.':''),
+    setErr('time',timeSel.value?'':'Bitte wähle eine Uhrzeit.')].every(Boolean);
+  if(!ok){f.querySelector('[aria-invalid=true]').focus();return}
+  /* Hier würde die Anfrage an einen echten Reservierungsdienst oder per E-Mail an das Café gesendet. */
+  const d=parseDate(dateIn.value),box=$('#ok');
+  box.hidden=false;
+  box.textContent=`Danke, ${$('#r-name').value.trim()}! Deine Anfrage für ${$('#r-pers').value} Personen am ${DAYS[d.getDay()]}, ${d.toLocaleDateString('de-DE')} um ${timeSel.value} Uhr ist vorgemerkt. (Entwurf: es wurde nichts verschickt.)`;
+  f.reset();fillTimes();box.focus();
+};
+}
+</script>
+</body>
+</html>
