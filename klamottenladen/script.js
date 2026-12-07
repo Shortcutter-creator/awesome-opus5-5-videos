@@ -66,7 +66,7 @@ const COLOR_NAMES = {
   "#2F4A35": "Waldgrün", "#5B3FD9": "Violett", "#C9B8F0": "Flieder", "#3A5A8C": "Indigo",
   "#D9CFC0": "Stein", "#5A5A3C": "Oliv",
 };
-const colorName = (hex) => COLOR_NAMES[hex] || hex;
+const colorName = (hex) => COLOR_NAMES[hex] || "Sonderfarbe";
 
 /* ---------- Sterne als SVG ---------- */
 const STAR_PATH = "M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z";
@@ -79,6 +79,8 @@ const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 const fmt = (n) => n.toLocaleString("de-DE", { style: "currency", currency: "EUR" });
 const FREE_SHIPPING = 80;
 const SHIPPING_COST = 4.95;
+const MAX_QTY = 99;
+const badgeText = (n) => (n > 99 ? "99+" : String(n));
 
 const storage = {
   get(key, fallback) {
@@ -126,11 +128,11 @@ function productCard(p, index) {
   const isWished = state.wishlist.includes(p.id);
   const badges = [
     p.oldPrice ? `<span class="tag tag--sale">-${Math.round((1 - p.price / p.oldPrice) * 100)} %</span>` : "",
-    p.badge ? `<span class="tag ${p.badge === "Neu" ? "tag--new" : ""}">${p.badge}</span>` : "",
+    p.badge ? `<span class="tag ${p.badge === "Neu" ? "tag--new" : ""}" title="${p.badge}">${p.badge}</span>` : "",
   ].join("");
 
   return `
-    <article class="product" style="animation-delay:${index * 50}ms">
+    <article class="product" style="animation-delay:${Math.min(index * 35, 240)}ms">
       <div class="product__media" style="--pbg:${p.bg}" data-quickview="${p.id}" tabindex="0" aria-label="${p.name} ansehen">
         <div class="product__badges">${badges}</div>
         <button class="product__wish ${isWished ? "is-active" : ""}" data-wish="${p.id}" aria-label="Zur Wunschliste" aria-pressed="${isWished}">
@@ -211,7 +213,7 @@ function addToCart(id, size, color, qty = 1) {
   const product = PRODUCTS.find((p) => p.id === id);
   color = color || product.colors[0];
   const existing = state.cart.find((i) => i.id === id && i.size === size && i.color === color);
-  if (existing) existing.qty += qty;
+  if (existing) existing.qty = Math.min(existing.qty + qty, MAX_QTY);
   else state.cart.push({ id, size, color, qty });
 
   saveCart();
@@ -220,7 +222,7 @@ function addToCart(id, size, color, qty = 1) {
 }
 
 function updateQty(index, delta) {
-  state.cart[index].qty += delta;
+  state.cart[index].qty = Math.min(state.cart[index].qty + delta, MAX_QTY);
   if (state.cart[index].qty <= 0) state.cart.splice(index, 1);
   saveCart();
 }
@@ -237,7 +239,7 @@ function renderCart() {
 
   // Badge
   const badge = $("#cartCount");
-  badge.textContent = count;
+  badge.textContent = badgeText(count);
   badge.classList.toggle("is-visible", count > 0);
   $("#cartCountLabel").textContent = `(${count})`;
 
@@ -249,11 +251,11 @@ function renderCart() {
         <div class="cart-item__img" style="--pbg:${p.bg}">${garmentSVG(p.shape, item.color)}</div>
         <div>
           <h4>${p.name}</h4>
-          <small>Größe ${item.size} · <span class="color-dot" style="background:${item.color}"></span>${colorName(item.color)}</small>
+          <small><span class="nowrap">Größe ${item.size}</span> · <span class="color-dot" style="background:${item.color}"></span>${colorName(item.color)}</small>
           <div class="qty">
             <button data-qty="${index}" data-delta="-1" aria-label="Menge verringern">−</button>
             <span>${item.qty}</span>
-            <button data-qty="${index}" data-delta="1" aria-label="Menge erhöhen">+</button>
+            <button data-qty="${index}" data-delta="1" aria-label="Menge erhöhen" ${item.qty >= MAX_QTY ? "disabled" : ""}>+</button>
           </div>
         </div>
         <div class="cart-item__right">
@@ -286,7 +288,7 @@ function renderCart() {
 function openCart() {
   $("#cartDrawer").classList.add("is-open");
   $("#cartDrawer").setAttribute("aria-hidden", "false");
-  $("#overlay").hidden = false;
+  $("#overlay").classList.add("is-open");
   document.body.classList.add("no-scroll");
   $("#cartClose").focus();
 }
@@ -294,11 +296,49 @@ function openCart() {
 function closeCart() {
   $("#cartDrawer").classList.remove("is-open");
   $("#cartDrawer").setAttribute("aria-hidden", "true");
-  $("#overlay").hidden = true;
+  $("#overlay").classList.remove("is-open");
   document.body.classList.remove("no-scroll");
 }
 
 $("#cartBtn").addEventListener("click", openCart);
+
+/* Warenkorb nach rechts wegwischen: Distanz ODER schnelles Schnippen schließt */
+(function swipeToClose() {
+  const drawer = $("#cartDrawer");
+  let startX = 0, startY = 0, startT = 0, dx = 0, tracking = false, decided = false;
+
+  drawer.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "mouse" || tracking) return; // nur Touch/Stift, ein Finger
+    tracking = true; decided = false; dx = 0;
+    startX = e.clientX; startY = e.clientY; startT = performance.now();
+  });
+
+  drawer.addEventListener("pointermove", (e) => {
+    if (!tracking) return;
+    const mx = e.clientX - startX, my = e.clientY - startY;
+    if (!decided) {
+      if (Math.abs(mx) < 8 && Math.abs(my) < 8) return;
+      decided = true;
+      if (Math.abs(my) > Math.abs(mx)) { tracking = false; return; } // vertikal = scrollen
+      drawer.setPointerCapture(e.pointerId);
+      drawer.classList.add("is-dragging");
+    }
+    // nach links gedämpft (Widerstand), nach rechts 1:1
+    dx = mx > 0 ? mx : mx * 0.15;
+    drawer.style.transform = `translateX(${dx}px)`;
+  });
+
+  const end = () => {
+    if (!tracking) return;
+    tracking = false;
+    drawer.classList.remove("is-dragging");
+    drawer.style.transform = "";
+    const velocity = dx / Math.max(performance.now() - startT, 1);
+    if (decided && (dx > drawer.offsetWidth * 0.35 || (dx > 24 && velocity > 0.11))) closeCart();
+  };
+  drawer.addEventListener("pointerup", end);
+  drawer.addEventListener("pointercancel", end);
+})();
 $("#cartClose").addEventListener("click", closeCart);
 $("#overlay").addEventListener("click", closeCart);
 $("#cartShopLink").addEventListener("click", closeCart);
@@ -331,12 +371,16 @@ function toggleWish(id) {
   }
   storage.set("nova-wishlist", state.wishlist);
   renderWishCount();
-  renderProducts();
+  const active = state.wishlist.includes(id);
+  $$(`[data-wish="${id}"]`).forEach((btn) => {
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-pressed", active);
+  });
 }
 
 function renderWishCount() {
   const badge = $("#wishCount");
-  badge.textContent = state.wishlist.length;
+  badge.textContent = badgeText(state.wishlist.length);
   badge.classList.toggle("is-visible", state.wishlist.length > 0);
 }
 
