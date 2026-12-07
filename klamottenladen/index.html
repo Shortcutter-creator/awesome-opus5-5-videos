@@ -16,7 +16,7 @@
 
   <!-- ============ ANKÜNDIGUNGSLEISTE ============ -->
   <div class="announcement" role="region" aria-label="Ankündigung">
-    <p>✦ Kostenloser Versand ab 80 € &nbsp;·&nbsp; 30 Tage Rückgaberecht &nbsp;·&nbsp; Code <strong>NOVA15</strong> für 15 % auf deine erste Bestellung</p>
+    <p>Kostenloser Versand ab 80 € &nbsp;·&nbsp; 30 Tage Rückgaberecht &nbsp;·&nbsp; Code <strong>NOVA15</strong> für 15 % auf deine erste Bestellung</p>
   </div>
 
   <!-- ============ HEADER ============ -->
@@ -78,24 +78,23 @@
     <!-- ============ HERO ============ -->
     <section class="hero" id="neu">
       <div class="container hero__inner">
-        <div class="hero__text reveal">
-          <span class="eyebrow">Neue Kollektion · Winter 2026</span>
+        <div class="hero__text">
           <h1>Mode, die sich <em>gut</em> anfühlt.</h1>
-          <p class="hero__lead">Zeitlose Basics und mutige Statement-Pieces – fair produziert, aus Bio-Baumwolle und recycelten Materialien. Designed in Berlin.</p>
+          <p class="hero__lead">Die Winterkollektion 2026 ist da: zeitlose Basics und mutige Statement-Pieces – fair produziert, aus Bio-Baumwolle und recycelten Materialien. Designed in Berlin.</p>
           <div class="hero__cta">
             <a href="#shop" class="btn btn--primary">Jetzt shoppen
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
             <a href="#lookbook" class="btn btn--ghost">Lookbook ansehen</a>
           </div>
-          <dl class="hero__stats">
-            <div><dt>120k+</dt><dd>glückliche Kund:innen</dd></div>
-            <div><dt>4,9★</dt><dd>Durchschnittsbewertung</dd></div>
-            <div><dt>100 %</dt><dd>klimaneutraler Versand</dd></div>
-          </dl>
+          <ul class="hero__trust">
+            <li><span class="stars" data-stars="5" role="img" aria-label="Durchschnitt 4,9 von 5 Sternen"></span><strong>4,9</strong> von 5</li>
+            <li><strong>120.000+</strong> Kund:innen</li>
+            <li><strong>Klimaneutraler</strong> Versand</li>
+          </ul>
         </div>
 
-        <div class="hero__visual reveal">
+        <div class="hero__visual">
           <div class="hero__card hero__card--main">
             <div class="blob blob--1"></div>
             <div class="blob blob--2"></div>
@@ -126,28 +125,27 @@
     <!-- ============ KATEGORIEN ============ -->
     <section class="section" id="kategorien">
       <div class="container">
-        <div class="section__head reveal">
+        <div class="section__head">
           <div>
-            <span class="eyebrow">Kategorien</span>
             <h2>Finde deinen Style</h2>
           </div>
           <a href="#shop" class="link-arrow">Alle Produkte →</a>
         </div>
 
         <div class="categories">
-          <a href="#shop" class="category category--lilac reveal" data-filter-link="damen">
+          <a href="#shop" class="category category--lilac" data-filter-link="damen">
             <div class="category__img" data-shape="dress" data-color="#5B3FD9"></div>
             <div class="category__info"><h3>Damen</h3><span>86 Artikel</span></div>
           </a>
-          <a href="#shop" class="category category--sage reveal" data-filter-link="herren">
+          <a href="#shop" class="category category--sage" data-filter-link="herren">
             <div class="category__img" data-shape="hoodie" data-color="#2F4A35"></div>
             <div class="category__info"><h3>Herren</h3><span>74 Artikel</span></div>
           </a>
-          <a href="#shop" class="category category--coral reveal" data-filter-link="accessoires">
+          <a href="#shop" class="category category--coral" data-filter-link="accessoires">
             <div class="category__img" data-shape="bag" data-color="#16151A"></div>
             <div class="category__info"><h3>Accessoires</h3><span>42 Artikel</span></div>
           </a>
-          <a href="#shop" class="category category--sand reveal" data-filter-link="schuhe">
+          <a href="#shop" class="category category--sand" data-filter-link="schuhe">
             <div class="category__img" data-shape="sneaker" data-color="#FF6B4A"></div>
             <div class="category__info"><h3>Schuhe</h3><span>31 Artikel</span></div>
           </a>
@@ -158,9 +156,8 @@
     <!-- ============ SHOP / PRODUKTE ============ -->
     <section class="section section--alt" id="shop">
       <div class="container">
-        <div class="section__head reveal">
+        <div class="section__head">
           <div>
-            <span class="eyebrow">Bestseller</span>
             <h2>Unsere Lieblingsstücke</h2>
           </div>
           <div class="toolbar">
@@ -174,13 +171,13 @@
           </div>
         </div>
 
-        <div class="filters" role="tablist" aria-label="Produktfilter">
-          <button class="chip is-active" data-filter="alle" role="tab" aria-selected="true">Alle</button>
-          <button class="chip" data-filter="damen" role="tab" aria-selected="false">Damen</button>
-          <button class="chip" data-filter="herren" role="tab" aria-selected="false">Herren</button>
-          <button class="chip" data-filter="accessoires" role="tab" aria-selected="false">Accessoires</button>
-          <button class="chip" data-filter="schuhe" role="tab" aria-selected="false">Schuhe</button>
-          <button class="chip" data-filter="sale" role="tab" aria-selected="false">Sale %</button>
+        <div class="filters" role="group" aria-label="Produktfilter">
+          <button class="chip is-active" data-filter="alle" aria-pressed="true">Alle</button>
+          <button class="chip" data-filter="damen" aria-pressed="false">Damen</button>
+          <button class="chip" data-filter="herren" aria-pressed="false">Herren</button>
+          <button class="chip" data-filter="accessoires" aria-pressed="false">Accessoires</button>
+          <button class="chip" data-filter="schuhe" aria-pressed="false">Schuhe</button>
+          <button class="chip" data-filter="sale" aria-pressed="false">Sale %</button>
         </div>
 
         <div class="products" id="productGrid" aria-live="polite"></div>
@@ -191,28 +188,27 @@
     <!-- ============ PROMO-BANNER ============ -->
     <section class="section" id="nachhaltigkeit">
       <div class="container">
-        <div class="promo reveal">
+        <div class="promo">
           <div class="promo__text">
-            <span class="eyebrow eyebrow--light">Unser Versprechen</span>
             <h2>Gut aussehen. Gut fühlen. Gutes tun.</h2>
             <p>Jedes Teil wird in zertifizierten Partnerbetrieben in Portugal und der Türkei gefertigt. Für jede Bestellung pflanzen wir einen Baum.</p>
             <a href="#shop" class="btn btn--light">Mehr erfahren</a>
           </div>
           <ul class="promo__features">
             <li>
-              <span class="feature-icon">🌱</span>
+              <svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11"/><path d="M12 11C12 6 8 4 4 4c0 4 2 8 8 7z"/><path d="M12 13c0-4 3-6 8-6 0 4-3 7-8 6z"/></svg>
               <div><strong>Bio-Materialien</strong><p>GOTS-zertifizierte Baumwolle & recycelte Fasern</p></div>
             </li>
             <li>
-              <span class="feature-icon">🤝</span>
+              <svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12l4-4 4 3 3-3 7 5"/><path d="M7 14l3 3 2-1 2 2 3-3"/><path d="M3 12v3l3 3"/></svg>
               <div><strong>Faire Löhne</strong><p>Transparente Lieferkette, Fair-Wear-Mitglied</p></div>
             </li>
             <li>
-              <span class="feature-icon">📦</span>
+              <svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg>
               <div><strong>Plastikfrei</strong><p>Versand in recycelbaren Kartons</p></div>
             </li>
             <li>
-              <span class="feature-icon">♻️</span>
+              <svg class="feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg>
               <div><strong>Second Life</strong><p>Gib getragene Teile zurück & erhalte Gutschrift</p></div>
             </li>
           </ul>
@@ -223,26 +219,25 @@
     <!-- ============ LOOKBOOK ============ -->
     <section class="section" id="lookbook">
       <div class="container">
-        <div class="section__head reveal">
+        <div class="section__head">
           <div>
-            <span class="eyebrow">Lookbook</span>
             <h2>Styled by NOVA</h2>
           </div>
         </div>
         <div class="lookbook">
-          <article class="look look--tall reveal" style="--look-bg: var(--lilac)">
+          <article class="look look--tall" style="--look-bg: var(--lilac)">
             <div class="look__img" data-shape="dress" data-color="#16151A"></div>
             <div class="look__caption"><span>Look 01</span><h3>City Minimal</h3></div>
           </article>
-          <article class="look reveal" style="--look-bg: var(--coral)">
+          <article class="look" style="--look-bg: var(--coral)">
             <div class="look__img" data-shape="tshirt" data-color="#F5F1EA"></div>
             <div class="look__caption"><span>Look 02</span><h3>Weekend Ease</h3></div>
           </article>
-          <article class="look reveal" style="--look-bg: var(--sage)">
+          <article class="look" style="--look-bg: var(--sage)">
             <div class="look__img" data-shape="pants" data-color="#16151A"></div>
             <div class="look__caption"><span>Look 03</span><h3>Studio Utility</h3></div>
           </article>
-          <article class="look look--wide reveal" style="--look-bg: var(--ink)">
+          <article class="look look--wide" style="--look-bg: var(--ink)">
             <div class="look__img" data-shape="hoodie" data-color="#C9B8F0"></div>
             <div class="look__caption look__caption--light"><span>Look 04</span><h3>Night Layers</h3></div>
           </article>
@@ -253,25 +248,24 @@
     <!-- ============ BEWERTUNGEN ============ -->
     <section class="section section--alt">
       <div class="container">
-        <div class="section__head reveal">
+        <div class="section__head">
           <div>
-            <span class="eyebrow">Bewertungen</span>
             <h2>Das sagen unsere Kund:innen</h2>
           </div>
         </div>
         <div class="reviews">
-          <figure class="review reveal">
-            <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+          <figure class="review">
+            <div class="stars" data-stars="5" role="img" aria-label="5 von 5 Sternen"></div>
             <blockquote>„Der Hoodie ist unglaublich weich und die Passform sitzt perfekt. Endlich eine Marke, bei der Qualität und Nachhaltigkeit zusammenpassen.“</blockquote>
             <figcaption><span class="avatar" style="--c: var(--lilac)">LM</span><div><strong>Lena M.</strong><small>Hamburg · Verifizierter Kauf</small></div></figcaption>
           </figure>
-          <figure class="review reveal">
-            <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+          <figure class="review">
+            <div class="stars" data-stars="5" role="img" aria-label="5 von 5 Sternen"></div>
             <blockquote>„Superschneller Versand, schöne Verpackung ohne Plastik. Die Jacke trage ich seit Wochen jeden Tag.“</blockquote>
             <figcaption><span class="avatar" style="--c: var(--sage)">JK</span><div><strong>Jonas K.</strong><small>München · Verifizierter Kauf</small></div></figcaption>
           </figure>
-          <figure class="review reveal">
-            <div class="stars" aria-label="4 von 5 Sternen">★★★★☆</div>
+          <figure class="review">
+            <div class="stars" data-stars="4" role="img" aria-label="4 von 5 Sternen"></div>
             <blockquote>„Tolle Farben, moderne Schnitte. Rückgabe war super einfach, als ich eine Nummer größer brauchte.“</blockquote>
             <figcaption><span class="avatar" style="--c: var(--coral)">SA</span><div><strong>Sara A.</strong><small>Köln · Verifizierter Kauf</small></div></figcaption>
           </figure>
@@ -282,7 +276,7 @@
     <!-- ============ NEWSLETTER ============ -->
     <section class="section">
       <div class="container">
-        <div class="newsletter reveal">
+        <div class="newsletter">
           <div>
             <h2>15 % auf deine erste Bestellung</h2>
             <p>Melde dich für unseren Newsletter an und erfahre als Erste:r von Drops, Sales und Events.</p>
@@ -367,8 +361,9 @@
     <div class="modal__grid">
       <div class="modal__img" id="qvImg"></div>
       <div class="modal__body">
-        <span class="eyebrow" id="qvCat"></span>
+        
         <h3 id="qvTitle"></h3>
+        <p class="modal__meta" id="qvCat"></p>
         <div class="rating" id="qvRating"></div>
         <p class="price" id="qvPrice"></p>
         <p class="muted" id="qvDesc"></p>

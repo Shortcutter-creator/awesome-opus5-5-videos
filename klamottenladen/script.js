@@ -60,6 +60,19 @@ const PRODUCTS = [
   { id: 12, name: "Chunky Runner",       category: "schuhe",      shape: "sneaker", price: 139, oldPrice: null, rating: 4.5, reviews: 41,  bg: "#A8D4F0", colors: ["#16151A", "#C9B8F0"], badge: "Neu", sizes: ["37","38","39","40","41","42","43"], desc: "Chunky Silhouette mit Mesh-Obermaterial aus recycelten PET-Flaschen. Superleicht und gedämpft." },
 ];
 
+/* ---------- Farbnamen (für Screenreader & Tooltips) ---------- */
+const COLOR_NAMES = {
+  "#16151A": "Schwarz", "#F5F1EA": "Creme", "#FF6B4A": "Koralle", "#A8D4F0": "Himmelblau",
+  "#2F4A35": "Waldgrün", "#5B3FD9": "Violett", "#C9B8F0": "Flieder", "#3A5A8C": "Indigo",
+  "#D9CFC0": "Stein", "#5A5A3C": "Oliv",
+};
+const colorName = (hex) => COLOR_NAMES[hex] || hex;
+
+/* ---------- Sterne als SVG ---------- */
+const STAR_PATH = "M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z";
+const starIcon = (off = false) => `<svg class="star${off ? " star--off" : ""}" viewBox="0 0 24 24" aria-hidden="true"><path d="${STAR_PATH}"/></svg>`;
+const stars = (n, max = 5) => Array.from({ length: max }, (_, i) => starIcon(i >= n)).join("");
+
 /* ---------- Hilfsfunktionen ---------- */
 const $  = (sel, ctx = document) => ctx.querySelector(sel);
 const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
@@ -125,19 +138,21 @@ function productCard(p, index) {
         </button>
         <div class="product__art">${garmentSVG(p.shape, p.colors[0])}</div>
         <div class="product__quick">
-          ${p.sizes.slice(0, 5).map((s) => `<button class="size-btn" data-add="${p.id}" data-size="${s}" aria-label="${p.name} in Größe ${s} hinzufügen">${s === "One Size" ? "+ Add" : s}</button>`).join("")}
+          ${p.sizes.slice(0, 5).map((s) => s === "One Size"
+            ? `<button class="size-btn size-btn--wide" data-add="${p.id}" data-size="${s}" aria-label="${p.name} in den Warenkorb legen">In den Warenkorb</button>`
+            : `<button class="size-btn" data-add="${p.id}" data-size="${s}" aria-label="${p.name} in Größe ${s} in den Warenkorb legen">${s}</button>`).join("")}
         </div>
       </div>
       <div class="product__info">
         <div>
           <h3 class="product__name">${p.name}</h3>
-          <span class="product__cat">${capitalize(p.category)} · ★ ${p.rating.toFixed(1).replace(".", ",")}</span>
+          <span class="product__cat">${capitalize(p.category)} · ${starIcon()} ${p.rating.toFixed(1).replace(".", ",")}</span>
         </div>
         <div class="product__price">
           ${p.oldPrice ? `<span class="sale">${fmt(p.price)}</span><s>${fmt(p.oldPrice)}</s>` : fmt(p.price)}
         </div>
       </div>
-      <div class="product__colors">${p.colors.map((c) => `<span style="background:${c}" title="${c}"></span>`).join("")}</div>
+      <div class="product__colors" aria-label="Farben: ${p.colors.map(colorName).join(", ")}">${p.colors.map((c) => `<span style="background:${c}" title="${colorName(c)}"></span>`).join("")}</div>
     </article>`;
 }
 
@@ -157,7 +172,7 @@ function setFilter(filter) {
   $$(".chip").forEach((c) => {
     const active = c.dataset.filter === filter;
     c.classList.toggle("is-active", active);
-    c.setAttribute("aria-selected", active);
+    c.setAttribute("aria-pressed", active);
   });
   renderProducts();
 }
@@ -200,7 +215,7 @@ function addToCart(id, size, color, qty = 1) {
   else state.cart.push({ id, size, color, qty });
 
   saveCart();
-  toast(`✓ ${product.name} (${size}) wurde hinzugefügt`);
+  toast(`${product.name} (${size}) liegt im Warenkorb`);
   bump($("#cartCount"));
 }
 
@@ -234,7 +249,7 @@ function renderCart() {
         <div class="cart-item__img" style="--pbg:${p.bg}">${garmentSVG(p.shape, item.color)}</div>
         <div>
           <h4>${p.name}</h4>
-          <small>Größe ${item.size} · <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${item.color};vertical-align:middle"></span></small>
+          <small>Größe ${item.size} · <span class="color-dot" style="background:${item.color}"></span>${colorName(item.color)}</small>
           <div class="qty">
             <button data-qty="${index}" data-delta="-1" aria-label="Menge verringern">−</button>
             <span>${item.qty}</span>
@@ -264,7 +279,7 @@ function renderCart() {
   const remaining = Math.max(FREE_SHIPPING - subtotal, 0);
   $("#shippingText").innerHTML = remaining > 0
     ? `Noch <strong>${fmt(remaining)}</strong> bis zum kostenlosen Versand`
-    : `🎉 Du erhältst <strong>kostenlosen Versand</strong>!`;
+    : `Du erhältst <strong>kostenlosen Versand</strong>.`;
   $("#shippingBar").style.width = `${Math.min((subtotal / FREE_SHIPPING) * 100, 100)}%`;
 }
 
@@ -297,7 +312,7 @@ $("#cartItems").addEventListener("click", (e) => {
 });
 
 $("#checkoutBtn").addEventListener("click", () => {
-  toast("🔒 Weiterleitung zur sicheren Kasse … (Demo)");
+  toast("Weiterleitung zur sicheren Kasse … (Demo)");
 });
 
 /* =========================================================
@@ -311,7 +326,7 @@ function toggleWish(id) {
     toast(`${product.name} von der Wunschliste entfernt`);
   } else {
     state.wishlist.push(id);
-    toast(`♥ ${product.name} auf die Wunschliste gesetzt`);
+    toast(`${product.name} steht auf deiner Wunschliste`);
     bump($("#wishCount"));
   }
   storage.set("nova-wishlist", state.wishlist);
@@ -328,7 +343,7 @@ function renderWishCount() {
 $("#wishlistBtn").addEventListener("click", () => {
   if (!state.wishlist.length) return toast("Deine Wunschliste ist noch leer");
   const names = state.wishlist.map((id) => PRODUCTS.find((p) => p.id === id).name).join(", ");
-  toast(`♥ Wunschliste: ${names}`);
+  toast(`Wunschliste: ${names}`);
 });
 
 /* =========================================================
@@ -361,14 +376,14 @@ function openQuickView(id) {
 
   $("#qvImg").style.setProperty("--pbg", p.bg);
   $("#qvImg").innerHTML = garmentSVG(p.shape, qv.color);
-  $("#qvCat").textContent = capitalize(p.category);
+  $("#qvCat").textContent = `${capitalize(p.category)} · ${p.colors.length} Farben · ${p.sizes.length > 1 ? p.sizes.length + " Größen" : "Einheitsgröße"}`;
   $("#qvTitle").textContent = p.name;
-  $("#qvRating").innerHTML = `${"★".repeat(Math.round(p.rating))}${"☆".repeat(5 - Math.round(p.rating))}<span>${p.rating.toFixed(1).replace(".", ",")} (${p.reviews} Bewertungen)</span>`;
+  $("#qvRating").innerHTML = `<span class="stars" role="img" aria-label="${p.rating.toFixed(1).replace(".", ",")} von 5 Sternen">${stars(Math.round(p.rating))}</span><span>${p.rating.toFixed(1).replace(".", ",")} (${p.reviews} Bewertungen)</span>`;
   $("#qvPrice").innerHTML = p.oldPrice ? `${fmt(p.price)}<s>${fmt(p.oldPrice)}</s>` : fmt(p.price);
   $("#qvDesc").textContent = p.desc;
 
   $("#qvColors").innerHTML = p.colors.map((c, i) =>
-    `<button class="swatch ${i === 0 ? "is-active" : ""}" style="background:${c}" data-color="${c}" aria-label="Farbe ${c}"></button>`
+    `<button class="swatch ${i === 0 ? "is-active" : ""}" style="background:${c}" data-color="${c}" aria-label="Farbe ${colorName(c)}" title="${colorName(c)}"></button>`
   ).join("");
 
   $("#qvSizes").innerHTML = p.sizes.map((s) =>
@@ -451,7 +466,7 @@ $("#newsletterForm").addEventListener("submit", (e) => {
     input.focus();
     return;
   }
-  msg.textContent = "🎉 Danke! Dein 15 %-Code ist unterwegs: NOVA15";
+  msg.textContent = "Danke! Dein Code für 15 % ist unterwegs: NOVA15";
   input.value = "";
 });
 
@@ -474,18 +489,6 @@ function bump(el) {
 }
 
 /* =========================================================
-   SCROLL-REVEAL
-   ========================================================= */
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("is-visible");
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-
-/* =========================================================
    INITIALISIERUNG
    ========================================================= */
 function init() {
@@ -496,7 +499,7 @@ function init() {
   renderCart();
   renderWishCount();
 
-  $$(".reveal").forEach((el) => observer.observe(el));
+  $$("[data-stars]").forEach((el) => { el.innerHTML = stars(+el.dataset.stars); });
   $("#year").textContent = new Date().getFullYear();
 }
 
