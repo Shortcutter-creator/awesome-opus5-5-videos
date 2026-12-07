@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glossé Nail Studio – Nagelstudio in Berlin-Mitte | Gel, Shellac & Nail Art</title>
+<meta name="description" content="Nagelstudio in Berlin-Mitte: Maniküre, Shellac, Gel und Nail Art. Sterile Instrumente, HEMA-freie Produkte, Termine bis 19 Uhr.">
+<meta name="theme-color" content="#E1D8C7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Glossé Nail Studio – Nagelstudio in Berlin-Mitte">
+<meta property="og:description" content="Maniküre, Shellac, Gel und Nail Art in Berlin-Mitte.">
+<meta property="og:image" content="share.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='20' y='4' width='24' height='26' rx='5' fill='%23CF9587'/%3E%3Crect x='10' y='28' width='44' height='32' rx='9' fill='%23C55848'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/poster.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NailSalon",
+  "name": "Glossé Nail Studio",
+  "image": "share.jpg",
+  "address": { "@type": "PostalAddress", "streetAddress": "Musterstraße", "addressLocality": "Berlin", "addressRegion": "Berlin-Mitte", "addressCountry": "DE" },
+  "email": "hallo@glosse.example",
+  "priceRange": "€€",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<header class="header" id="header">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Glossé Nail Studio – zum Seitenanfang">Gloss<i>é</i></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#farben">Farben</a>
+      <a href="#arbeiten">Arbeiten</a>
+      <a href="#studio">Studio</a>
+      <a href="#fragen">Fragen</a>
+    </nav>
+    <a href="#termin" class="btn">Termin anfragen</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menü öffnen"><span></span></button>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobiles Menü">
+  <a href="#leistungen">Leistungen & Preise</a>
+  <a href="#farben">Farben</a>
+  <a href="#arbeiten">Arbeiten</a>
+  <a href="#studio">Studio</a>
+  <a href="#fragen">Fragen</a>
+  <a href="#besuch">Anfahrt & Zeiten</a>
+  <a href="#termin" class="btn">Termin anfragen</a>
+</nav>
+
+<main id="inhalt">
+  <!-- Hero: das Video ist an die Scroll-Position gekoppelt (script.js). Video-Datei: media/lack-flow.mp4 / .webm -->
+  <section class="pour" id="top" aria-label="Willkommen">
+    <div class="stage" id="stage">
+      <img class="poster" id="poster" src="img/poster.webp" alt="" aria-hidden="true" width="1280" height="720">
+      <video id="flow" muted playsinline preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+
+      <div class="hero-top" id="heroTop" data-enter>
+        <h1><small>Nagelstudio in Berlin-Mitte</small>Nägel, die man <em>ansieht</em>.</h1>
+      </div>
+      <div class="hero-bottom wrap" id="heroBottom" data-enter>
+        <p>Maniküre, Shellac, Gel & Nail Art · <b>Shellac ab <span data-assumed>45 €</span></b></p>
+        <div class="ctas">
+          <a href="#termin" class="btn">Termin anfragen <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="#leistungen" class="btn btn-light">Preise ansehen</a>
+        </div>
+      </div>
+      <div class="scroll-hint faded" id="hint" aria-hidden="true">Die Farbe läuft weiter <i></i></div>
+      <div class="progress" aria-hidden="true"><b id="bar"></b></div>
+    </div>
+  </section>
+
+  <section class="block sand" id="besuch" aria-labelledby="besuch-h">
+    <!-- Lack-Streifen: setzen das Ende des Videos fort, wachsen beim Scrollen -->
+    <div class="drips" id="drips" aria-hidden="true">
+      <span style="--f:120; --c:var(--rose);  --h:42vh"></span>
+      <span style="--f:136; --c:var(--lav);   --h:30vh"></span>
+      <span style="--f:137; --c:var(--nude);  --h:52vh"></span>
+      <span style="--f:63;  --c:var(--coral); --h:36vh"></span>
+      <span style="--f:27;  --c:var(--sage);  --h:22vh"></span>
+    </div>
+    <div class="wrap visit">
+      <div>
+        <h2 class="kicker" id="besuch-h">Besuch & Öffnungszeiten</h2>
+        <p class="addr">Musterstraße,<br><em>Berlin-Mitte</em></p>
+        <p class="lead">Fünf Plätze, Tageslicht, guter Kaffee. Komm mit Wunschbild oder ganz ohne Idee – wir beraten dich vor dem ersten Feilenstrich.</p>
+        <div class="ctas">
+          <a href="#termin" class="btn">Termin anfragen</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Musterstra%C3%9Fe%2C%20Berlin-Mitte" class="btn btn-light" target="_blank" rel="noopener">Route planen</a>
+        </div>
+      </div>
+      <div class="visit-card">
+        <h3>Öffnungszeiten</h3>
+        <table class="hours" data-assumed>
+          <tr><th scope="row">Dienstag – Freitag</th><td>10 – 19 Uhr</td></tr>
+          <tr><th scope="row">Samstag</th><td>10 – 16 Uhr</td></tr>
+          <tr class="closed"><th scope="row">Sonntag & Montag</th><td>geschlossen</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="leistungen" aria-labelledby="leistungen-h">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="kicker">Leistungen & Preise</span><h2 id="leistungen-h">Sieben Behandlungen, <em>klare</em> Preise.</h2></div>
+        <p class="lead">Jede Behandlung beginnt mit Nagelpflege und endet mit Öl und Handcreme. Was auf der Karte steht, zahlst du.</p>
+      </div>
+      <div class="services">
+        <div>
+          <ul class="menu" data-assumed>
+            <li style="--c:var(--rose)"><b>Klassische Maniküre</b><span class="price">35 €</span><small>Formen, Nagelhaut, Pflege und Lack deiner Wahl · 45 Min</small></li>
+            <li style="--c:var(--coral)"><b>Shellac / Gel-Lack</b><span class="price">45 €</span><small>Glanz, der drei Wochen hält, ohne abzusplittern · 60 Min</small></li>
+            <li style="--c:var(--nude)"><b>Neumodellage Gel</b><span class="price">75 €</span><small>Verlängerung in deiner Wunschform, natürlich oder dramatisch · 120 Min</small></li>
+            <li style="--c:var(--sage)"><b>Auffüllen</b><span class="price">55 €</span><small>Nachwuchs ausgleichen, Form korrigieren, neue Farbe · 90 Min</small></li>
+            <li style="--c:var(--lav)"><b>Nail Art</b><span class="price">ab 3 €</span><small>French, Chrome, Aura, Linien – pro Nagel</small></li>
+            <li style="--c:var(--rose)"><b>Pediküre mit Lack</b><span class="price">49 €</span><small>Fußbad, Hornhaut, Nagelpflege und Farbe · 60 Min</small></li>
+            <li style="--c:var(--nude)"><b>Ablösen & Pflege</b><span class="price">20 €</span><small>Schonendes Entfernen, Aufbaupflege für den Naturnagel · 30 Min</small></li>
+          </ul>
+          <p class="note">Alle Preise inklusive Mehrwertsteuer. Nail Art berechnen wir nach Aufwand.</p>
+        </div>
+        <div class="frame"><img src="img/kappen-ab.webp" width="900" height="600" alt="Fünf geöffnete Nagellackflaschen in Rosé, Lavendel, Nude, Koralle und Salbei schweben unter ihren Kappen" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="farben" aria-labelledby="farben-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="kicker">Farben der Saison</span><h2 id="farben-h">Fünf Lacke, die <em>wir</em> gerade lieben.</h2></div>
+        <p class="lead">Alle fünf sind vegan und HEMA-frei, als Shellac und als klassischer Lack zu haben.</p>
+      </div>
+      <div class="colours">
+        <a class="colour" href="#termin" data-colour="Rosé Sorbet"><div class="frame"><img src="img/farbe-rose.webp" width="230" height="430" alt="Nagellackflasche in Rosé" loading="lazy"></div><b>Rosé Sorbet</b><small>zart, fast nude</small></a>
+        <a class="colour" href="#termin" data-colour="Lavendel Milch"><div class="frame"><img src="img/farbe-lavendel.webp" width="230" height="430" alt="Nagellackflasche in Lavendel" loading="lazy"></div><b>Lavendel Milch</b><small>kühl und cremig</small></a>
+        <a class="colour" href="#termin" data-colour="Latte Nude"><div class="frame"><img src="img/farbe-nude.webp" width="230" height="430" alt="Nagellackflasche in Nude" loading="lazy"></div><b>Latte Nude</b><small>der Klassiker fürs Büro</small></a>
+        <a class="colour" href="#termin" data-colour="Koralle"><div class="frame"><img src="img/farbe-koralle.webp" width="230" height="430" alt="Nagellackflasche in Koralle" loading="lazy"></div><b>Koralle</b><small>warm, leuchtend</small></a>
+        <a class="colour" href="#termin" data-colour="Salbei"><div class="frame"><img src="img/farbe-salbei.webp" width="230" height="430" alt="Nagellackflasche in Salbeigrün" loading="lazy"></div><b>Salbei</b><small>gedeckt, modern</small></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Arbeiten: Platzhalter-Fotos (Wikimedia Commons). Bitte durch eigene Fotos aus dem Studio ersetzen. -->
+  <section class="block" id="arbeiten" aria-labelledby="arbeiten-h">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="kicker">Arbeiten</span><h2 id="arbeiten-h">Von matt bis <em>Strass</em>.</h2></div>
+        <p class="lead">Eine Auswahl aus dem Studio. Jeden Tag neue Designs auf Instagram.</p>
+      </div>
+      <div class="gallery">
+        <div class="frame g1"><img src="img/photo-f116003010.webp" srcset="img/photo-f116003010-500.webp 500w, img/photo-f116003010-960.webp 960w, img/photo-f116003010.webp 1280w" sizes="(max-width: 860px) 100vw, 42vw" width="1280" height="1123" alt="Matter Gel-Lack in Pflaume auf kurzen, eckigen Nägeln" loading="lazy" decoding="async"></div>
+        <div class="frame g2"><img src="img/photo-f86359295.webp" srcset="img/photo-f86359295-500.webp 500w, img/photo-f86359295-960.webp 960w, img/photo-f86359295.webp 1280w" sizes="(max-width: 860px) 50vw, 33vw" width="1280" height="1730" alt="Anthrazit-Gel mit Halbmond-French und kleinen Strasssteinen" loading="lazy" decoding="async"></div>
+        <div class="frame g3"><img src="img/photo-f25119210.webp" srcset="img/photo-f25119210-500.webp 500w, img/photo-f25119210-960.webp 960w, img/photo-f25119210.webp 1280w" sizes="(max-width: 860px) 50vw, 25vw" width="1280" height="962" alt="Goldener Metallic-Lack mit einem schwarzen Akzentnagel" loading="lazy" decoding="async"></div>
+        <div class="frame g4"><img src="img/photo-f102508151.webp" srcset="img/photo-f102508151-500.webp 500w, img/photo-f102508151-960.webp 960w, img/photo-f102508151.webp 1280w" sizes="(max-width: 860px) 50vw, 25vw" width="1280" height="1707" alt="Lavendelfarbene Nägel mit gemalter Blüte auf dem Ringfinger" loading="lazy" decoding="async" style="object-position:50% 35%"></div>
+        <div class="frame g5"><img src="img/photo-f78564686.webp" srcset="img/photo-f78564686-500.webp 500w, img/photo-f78564686-960.webp 960w, img/photo-f78564686.webp 1280w" sizes="(max-width: 860px) 50vw, 50vw" width="1280" height="1422" alt="Blaue Nägel mit roten Blumen und Punkten" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
+        <div class="frame g6"><img src="img/photo-f77442411.webp" srcset="img/photo-f77442411-500.webp 500w, img/photo-f77442411-960.webp 960w, img/photo-f77442411.webp 1280w" sizes="(max-width: 860px) 100vw, 50vw" width="1280" height="719" alt="Glitzer-Gel mit gemalter blauer Blüte, Nahaufnahme" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="studio" aria-labelledby="studio-h">
+    <div class="wrap studio">
+      <div class="frame"><img src="img/lack-fliesst.webp" width="720" height="720" alt="Nagellack in Rosé, Lavendel, Nude, Koralle und Salbei fließt aus fünf gekippten Flaschen" loading="lazy" decoding="async"></div>
+      <div>
+        <span class="kicker">Studio & Hygiene</span>
+        <h2 id="studio-h">Ruhig, hell und <em>pingelig</em> sauber.</h2>
+        <p class="lead" style="margin-top:20px">Bei uns gibt es keine Fließband-Maniküre. Wir nehmen uns Zeit, beraten ehrlich und arbeiten mit Produkten, die deine Naturnägel schonen.</p>
+        <ul class="checks">
+          <li><span><b>Sterile Instrumente</b>Nach jeder Kundin in den Sterilisator, verpackt bis zum nächsten Einsatz.</span></li>
+          <li><span><b>Einwegfeilen</b>Jede Feile gehört dir und geht danach mit dir nach Hause.</span></li>
+          <li><span><b>Absaugung an jedem Platz</b>Kein Staub, kein Geruch, frische Luft im ganzen Raum.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="voucher" id="gutschein" aria-labelledby="gutschein-h">
+    <img src="img/lack-pfuetze.webp" width="1280" height="720" alt="Fünf Lackfarben fließen zu einem gestreiften Strom zusammen" loading="lazy" decoding="async">
+    <div class="wrap">
+      <div class="voucher-card">
+        <span class="kicker">Gutscheine</span>
+        <h2 id="gutschein-h">Verschenk <em>Farbe</em>.</h2>
+        <p class="lead">Als Wertgutschein oder für eine bestimmte Behandlung – im Studio zum Mitnehmen oder als PDF per E-Mail.</p>
+        <a href="#termin" class="btn" data-topic="Gutschein">Gutschein anfragen</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="fragen" aria-labelledby="fragen-h">
+    <div class="wrap faq">
+      <div>
+        <span class="kicker">Häufige Fragen</span>
+        <h2 id="fragen-h">Gut zu wissen vor dem <em>Termin</em>.</h2>
+      </div>
+      <div>
+        <details><summary>Wie lange hält Shellac oder Gel?</summary><p>Shellac hält zwei bis drei Wochen, Gel-Modellage drei bis vier Wochen. Danach füllen wir auf oder lösen schonend ab.</p></details>
+        <details><summary>Kann ich mit Naturnägeln kommen?</summary><p>Unbedingt. Eine Maniküre oder Shellac auf dem Naturnagel ist unsere häufigste Behandlung.</p></details>
+        <details><summary>Was, wenn ein Nagel abbricht?</summary><p>Innerhalb von sieben Tagen reparieren wir einen Nagel kostenlos. Melde dich einfach kurz per E-Mail.</p></details>
+        <details><summary>Wie sage ich einen Termin ab?</summary><p>Bitte bis 24 Stunden vorher per E-Mail. Bei späterer Absage berechnen wir die Hälfte der gebuchten Behandlung.</p></details>
+        <details><summary>Ab welchem Alter darf ich kommen?</summary><p>Ab 16 Jahren allein, jüngere Kundinnen gern in Begleitung eines Elternteils.</p></details>
+        <details><summary>Kann ich mit Karte zahlen?</summary><p>Ja: Girocard, Kreditkarte, Apple Pay, Google Pay und bar.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block sand" id="termin" aria-labelledby="termin-h" style="background:var(--sand)">
+    <div class="wrap booking">
+      <div>
+        <span class="kicker">Termin</span>
+        <h2 id="termin-h">Termin <em>anfragen</em>.</h2>
+        <p class="lead" style="margin-top:20px">Schick uns deinen Wunsch, wir melden uns innerhalb eines Werktags mit einem passenden Termin.</p>
+        <ul class="contact-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg><a class="link" href="mailto:hallo@glosse.example">hallo@glosse.example</a></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Musterstraße, Berlin-Mitte</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><a class="link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+
+      <!-- Das Formular öffnet das E-Mail-Programm mit der fertigen Anfrage.
+           Für den Versand direkt von der Seite: action auf Formspree/Netlify Forms o. ä. umstellen. -->
+      <form class="form" id="form" action="mailto:hallo@glosse.example" method="post" enctype="text/plain" novalidate>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="Name" autocomplete="name" required><span class="err" aria-live="polite"></span></div>
+        <div class="field"><label for="f-mail">E-Mail</label><input id="f-mail" name="E-Mail" type="email" autocomplete="email" required><span class="err" aria-live="polite"></span></div>
+        <div class="field"><label for="f-service">Behandlung</label>
+          <select id="f-service" name="Behandlung" required>
+            <option value="">Bitte wählen</option>
+            <option>Klassische Maniküre</option><option>Shellac / Gel-Lack</option><option>Neumodellage Gel</option><option>Auffüllen</option><option>Nail Art</option><option>Pediküre mit Lack</option><option>Ablösen & Pflege</option><option>Gutschein</option>
+          </select><span class="err" aria-live="polite"></span></div>
+        <div class="field"><label for="f-date">Wunschtag</label><input id="f-date" name="Wunschtag" type="date"><span class="err" aria-live="polite"></span></div>
+        <div class="field full"><label for="f-msg">Nachricht</label><textarea id="f-msg" name="Nachricht" placeholder="Wunschfarbe, Uhrzeit, Inspiration …"></textarea></div>
+        <label class="consent"><input type="checkbox" id="f-ok" name="Einwilligung" value="ja" required><span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage genutzt werden. Mehr in der <a class="link" href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
+        <span class="err hint" id="ok-err" aria-live="polite"></span>
+        <button class="btn" type="submit">Anfrage senden <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a href="#top" class="logo">Gloss<i>é</i></a>
+        <p style="margin-top:14px; max-width:34ch">Nagelstudio für Maniküre, Shellac, Gel und Nail Art in Berlin-Mitte.</p>
+      </div>
+      <div>
+        <h3>Studio</h3>
+        <ul><li>Musterstraße, Berlin-Mitte</li><li><a href="mailto:hallo@glosse.example">hallo@glosse.example</a></li><li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li></ul>
+      </div>
+      <div>
+        <h3>Rechtliches</h3>
+        <ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="#fragen">Stornobedingungen</a></li></ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Glossé Nail Studio</span>
+      <span>Fotos „Arbeiten“: MicroPani, Maëlyne.Nagel, Ajls1111, Köttbulleledaren, Lupus in Saxonia (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>), Stefany (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>) via Wikimedia Commons</span>
+    </div>
+  </div>
+</footer>
+
+<div class="bar" id="bar-mobile">
+  <a href="#besuch" class="btn btn-light">Anfahrt</a>
+  <a href="#termin" class="btn">Termin anfragen</a>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
