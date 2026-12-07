@@ -12,3 +12,16 @@
 | [`video/render.js`](video/render.js) | Rendert die Animation zu MP4 (`node render.js 1920 1080 ../assets/lack-hero-1920x1080`) |
 
 **Wichtig beim Hosten:** Der Webserver muss Range-Requests unterstützen (jeder normale Hoster tut das), sonst kann das Video beim Scrollen nicht springen. Lokal testen z. B. mit `npx serve .` – nicht per Doppelklick auf die Datei.
+
+## Fertige Website mit deinem Video (`site/`)
+
+| Datei | Inhalt |
+|---|---|
+| `site/index.html` | Komplette One-Page-Website „Glossé Nail Studio“ |
+| `site/styles.css`, `site/script.js` | Design und Logik (Scroll-Video, Lack-Tropfen, Menü, Formular) |
+| `site/media/lack-flow.mp4` / `.webm` | Dein Video, ohne Ton, mit dichten Keyframes fürs Scrollen neu kodiert |
+| `site/img/` | Standbilder aus deinem Video + 6 Platzhalter-Fotos (Wikimedia Commons, Credits im Footer) |
+| `site/fonts/` | Fraunces + Manrope lokal (DSGVO, kein Google-Fonts-Aufruf) |
+| `site/impressum.html`, `site/datenschutz.html` | Rechtsseiten – markierte Stellen ausfüllen |
+
+Lokal ansehen: `npx serve site` und http://localhost:3000 öffnen.
