@@ -98,17 +98,22 @@ header.solid{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-fi
 .tag{display:inline-block;font:600 12.5px Inter,sans-serif;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:3px;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent)}
 .note{font-size:14px;color:var(--muted);margin-top:20px}
 #abend{background:var(--deep);color:var(--foam)}
-#abend .split img{aspect-ratio:16/11}
+.duo{display:flex;justify-content:center;align-items:flex-start;gap:clamp(16px,3vw,32px)}
+.duo figure{margin:0;width:min(250px,46%);background:#fffaf3;padding:10px 10px 12px;border-radius:4px;box-shadow:0 14px 30px #0006}
+.duo figure:first-child{transform:rotate(-2.5deg);margin-top:36px}
+.duo figure:last-child{transform:rotate(2deg)}
+.duo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.duo figcaption{font-size:13.5px;color:#5a4640;padding-top:8px;text-align:center}
 #abend .lead{color:#d9c9bb}
 .facts{display:grid;grid-template-columns:repeat(3,auto);gap:8px 36px;margin:20px 0 28px;justify-content:start}
 .facts dt{font-size:14px;color:#c9b6a7}
 .facts dd{margin:0;font:600 26px Fraunces,serif;white-space:nowrap}
-.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px;max-width:1080px}
 .gallery button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden}
-.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;transition:transform .4s}
+.gallery img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block;transition:transform .4s}
 .gallery button:hover img{transform:scale(1.04)}
 .lightbox{position:fixed;inset:0;z-index:50;background:#120a08ee;display:grid;place-items:center;padding:24px}
-.lightbox img{max-width:min(1100px,100%);max-height:82vh;border-radius:10px}
+.lightbox img{height:min(70vh,640px);width:auto;max-width:100%;object-fit:contain;border-radius:10px}
 .lightbox button{position:absolute;background:#ffffff1a;color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
 .lb-x{top:20px;right:20px}.lb-p{left:16px;top:50%}.lb-n{right:16px;top:50%}
 #reservieren{background:var(--surface)}
@@ -137,7 +142,7 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
 .small{font-size:13.5px;color:#a8948a;margin-top:40px;border-top:1px solid #ffffff1a;padding-top:20px}
 .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:900px){.split,.res{grid-template-columns:minmax(0,1fr)}.split img{aspect-ratio:16/10}.items{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.foot{grid-template-columns:minmax(0,1fr)}#abend .split>img{order:-1}}
+@media(max-width:900px){.split,.res{grid-template-columns:minmax(0,1fr)}.split img{aspect-ratio:16/10}.items{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.foot{grid-template-columns:minmax(0,1fr)}#abend .duo{order:-1}}
 @media(max-width:600px){.values{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.facts{gap:6px 20px}.facts dd{font-size:21px}.stage::after{background:linear-gradient(0deg,#1a0f0ce6 0%,#1a0f0c80 50%,#1a0f0c33 100%)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 </style>
@@ -191,7 +196,7 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
 <main>
 <section id="ueber" class="band">
   <div class="wrap split">
-    <img class="reveal" src="assets/giessen.jpg" alt="Aufgeschäumte Milch wird in eine Keramiktasse auf einem Holztresen gegossen" width="1280" height="720" loading="lazy">
+    <img class="reveal" src="assets/aussen.jpg" alt="Außenansicht des Café a'petit, Grabenstraße 22: Schaufenster mit Schriftzug, davor weiße Tische und Stühle mit Fellen" width="762" height="929" loading="lazy">
     <div class="reveal">
       <h2>Ein kleines Café mit großem Herz.</h2>
       <p class="lead">Das Café a'petit ist ein familiengeführtes Café in der Wiesbadener Altstadt: ein paar Tische, ein freundlicher Gastgeber und eine Karte, die nicht lang sein muss, um gut zu sein.</p>
@@ -232,14 +237,17 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
       </dl>
       <a class="btn" href="#reservieren" data-evening>Tisch für den Abend reservieren</a>
     </div>
-    <img class="reveal" src="assets/fertig.jpg" alt="Fertiger Cappuccino mit Latte-Art-Blatt in einer Steinguttasse" width="1280" height="720" loading="lazy">
+    <div class="duo reveal">
+      <figure><img src="assets/spritz.jpg" alt="Ein Glas Aperol Spritz am Fenster, draußen sitzen Gäste in der Sonne" width="224" height="281" loading="lazy"><figcaption>Aperol Spritz am Fenster</figcaption></figure>
+      <figure><img src="assets/waffeln.jpg" alt="Latte Macchiato und Waffeln mit Blaubeeren auf einem Tisch draußen" width="229" height="383" loading="lazy"><figcaption>Latte Macchiato und Waffeln</figcaption></figure>
+    </div>
   </div>
 </section>
 
 <section id="galerie" class="band">
   <div class="wrap">
-    <h2>Ein Blick über den Tresen</h2>
-    <p class="lead">Vom ersten Tropfen Milch bis zur fertigen Tasse.</p>
+    <h2>So sieht es bei uns aus</h2>
+    <p class="lead">Vor der Tür, am Fenster und an der Tafel. Klick auf ein Bild, um es zu vergrößern.</p>
     <div class="gallery" id="gallery"></div>
   </div>
 </section>
@@ -286,7 +294,7 @@ footer ul{list-style:none;padding:0;margin:0;line-height:2}
       <div><h3>Kontakt</h3><p>Grabenstraße 22<br>65183 Wiesbaden<br>0176 834 251 82</p></div>
       <div><h3>Infos</h3><ul><li><a href="#kontakt">Öffnungszeiten &amp; Anfahrt</a></li><li><a href="#top">Impressum</a></li><li><a href="#top">Datenschutz</a></li></ul></div>
     </div>
-    <p class="small">© <span id="year"></span> Café a'petit · Entwurf: Adresse, Telefon, Öffnungszeiten und Bewertungen nach öffentlichen Angaben (Stand Dezember 2026), Karte und Preise laut Speisekarte des Cafés. Fotos aus einem Beispielvideo.</p>
+    <p class="small">© <span id="year"></span> Café a'petit · Entwurf: Adresse, Telefon, Öffnungszeiten und Bewertungen nach öffentlichen Angaben (Stand Dezember 2026), Karte und Preise laut Speisekarte des Cafés. Fotos vom Café a'petit, das Scroll-Video ist ein Beispielvideo.</p>
   </div>
 </footer>
 
@@ -357,8 +365,8 @@ tabs.onclick=e=>{const b=e.target.closest('button');if(!b)return;active=b.textCo
 renderMenu();
 
 /* ---- Galerie mit Lightbox ---- */
-const PICS=[['poster.jpg','Eine Tasse Espresso wird bereitgehalten'],['giessen.jpg','Milch fließt in den Espresso'],['rosetta.jpg','Das Latte-Art-Blatt entsteht'],['fertig.jpg','Der fertige Cappuccino']];
-$('#gallery').innerHTML=PICS.map(([f,a],i)=>`<button data-i="${i}" aria-label="Bild vergrößern: ${a}"><img src="assets/${f}" alt="${a}" loading="lazy" width="1280" height="720"></button>`).join('');
+const PICS=[['aussen.jpg','Außenansicht des Cafés mit Tischen vor dem Schaufenster',762,929],['waffeln.jpg','Latte Macchiato und Waffeln mit Blaubeeren draußen in der Sonne',229,383],['spritz.jpg','Aperol Spritz am Fenster mit Blick auf die Gäste draußen',224,281],['tafel.jpg','Kreidetafel mit Angeboten vor dem Schaufenster',244,204]];
+$('#gallery').innerHTML=PICS.map(([f,a,w,h],i)=>`<button data-i="${i}" aria-label="Bild vergrößern: ${a}"><img src="assets/${f}" alt="${a}" loading="lazy" width="${w}" height="${h}"></button>`).join('');
 let lb=null,li=0;
 function openLb(i){li=(i+PICS.length)%PICS.length;if(!lb){lb=document.createElement('div');lb.className='lightbox';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.innerHTML='<img><button class="lb-x" aria-label="Schließen">✕</button><button class="lb-p" aria-label="Vorheriges Bild">‹</button><button class="lb-n" aria-label="Nächstes Bild">›</button>';lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('lb-x'))closeLb();if(e.target.classList.contains('lb-p'))openLb(li-1);if(e.target.classList.contains('lb-n'))openLb(li+1)};document.body.append(lb)}
   const im=lb.querySelector('img');im.src='assets/'+PICS[li][0];im.alt=PICS[li][1];lb.hidden=false;lb.querySelector('.lb-x').focus()}
