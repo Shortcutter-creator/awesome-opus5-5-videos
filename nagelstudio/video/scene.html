@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lack-Szene</title>
+<style>
+  html, body { margin: 0; background: #FBF6F2; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+/*
+  Nagellack-Szene: schwebende Flaschen -> Kappen drehen sich ab -> Flaschen kippen ->
+  Lack fließt nach unten aus dem Bild.
+  Deterministisch: window.renderFrame(i) zeichnet Frame i (FPS = 30).
+  URL-Parameter: ?w=1920&h=1080  (Hochformat: ?w=1080&h=1920), ?play=1 für Live-Vorschau.
+*/
+const params = new URLSearchParams(location.search);
+const W = +params.get('w') || 1920;
+const H = +params.get('h') || 1080;
+const FPS = 30;
+const DURATION = 8;                 // Sekunden
+const FRAMES = FPS * DURATION;
+const SUB = 4;                      // Physik-Substeps pro Frame
+const portrait = H > W;
+const S = Math.min(W, H);           // Basismaß
+
+const cv = document.getElementById('c');
+cv.width = W; cv.height = H;
+let ctx = cv.getContext('2d');
+const layer = document.createElement('canvas'); layer.width = W; layer.height = H;
+const lctx = layer.getContext('2d');
+
+// ---------- Farben ----------
+const BG_A = '#FFFDFB', BG_B = '#F7ECE6';
+const POLISH = [
+  { base: '#F2A3B3', dark: '#C9677E', light: '#FFD6DE' },   // Blush
+  { base: '#B7A4F0', dark: '#7E68C9', light: '#E4DBFF' },   // Lavendel
+  { base: '#E9BFA2', dark: '#B9876A', light: '#FFE6D3' },   // Milky Nude
+  { base: '#FF8E7E', dark: '#D9594A', light: '#FFD0C8' },   // Koralle
+  { base: '#9FD4C0', dark: '#5E9E87', light: '#D6F2E7' },   // Salbei/Mint
+];
+const CAPS = [
+  ['#F3D9C9', '#C9A08A', '#FFF4EC'],  // Roségold
+  ['#FFFFFF', '#D9D2CF', '#FFFFFF'],  // Weiß glänzend
+  ['#EBDCC0', '#B79E74', '#FFF8E8'],  // Champagner
+];
+
+// ---------- Hilfen ----------
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const prog = (t, a, b) => clamp((t - a) / (b - a), 0, 1);
+const easeInOut = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const easeOutBack = t => { const c1 = 1.4, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+const easeIn = t => t * t * t;
+function rng(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+function rrect(c, x, y, w, h, r) {
+  r = Math.min(r, w / 2, h / 2);
+  c.beginPath();
+  c.moveTo(x + r, y); c.lineTo(x + w - r, y); c.quadraticCurveTo(x + w, y, x + w, y + r);
+  c.lineTo(x + w, y + h - r); c.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  c.lineTo(x + r, y + h); c.quadraticCurveTo(x, y + h, x, y + h - r);
+  c.lineTo(x, y + r); c.quadraticCurveTo(x, y, x + r, y); c.closePath();
+}
+
+// ---------- Flaschen-Layout ----------
+// x,y in Anteilen von W/H, size in Anteilen von S, depth 0 = vorne, 1 = hinten (unscharf)
+const LAYOUT_LAND = [
+  { x: .52, y: .17, size: .24, depth: 1,  tilt: 160,  col: 4, cap: 1 },
+  { x: .14, y: .46, size: .42, depth: 0,  tilt: 128,  col: 0, cap: 0 },
+  { x: .33, y: .26, size: .30, depth: .5, tilt: -140, col: 2, cap: 2 },
+  { x: .69, y: .30, size: .33, depth: .35, tilt: 138, col: 1, cap: 1 },
+  { x: .87, y: .52, size: .40, depth: 0,  tilt: -126, col: 3, cap: 0 },
+];
+const LAYOUT_PORT = [
+  { x: .50, y: .12, size: .30, depth: 1,  tilt: 160,  col: 4, cap: 1 },
+  { x: .25, y: .28, size: .50, depth: 0,  tilt: 130,  col: 0, cap: 0 },
+  { x: .78, y: .23, size: .40, depth: .5, tilt: -142, col: 2, cap: 2 },
+  { x: .19, y: .51, size: .34, depth: .4, tilt: -136, col: 1, cap: 1 },
+  { x: .74, y: .51, size: .44, depth: 0,  tilt: 128,  col: 3, cap: 0 },
+];
+const order = [0, 2, 3, 1, 4]; // Kipp-Reihenfolge (Stagger)
+
+const bottles = (portrait ? LAYOUT_PORT : LAYOUT_LAND).map((b, i) => {
+  const s = b.size * S;
+  return {
+    ...b, i, s,
+    bw: .5 * s, bh: .52 * s, br: .13 * s,
+    nw: .17 * s, nh: .055 * s,
+    cw: .25 * s, ch: .40 * s,
+    phase: i * 1.37,
+    delay: order.indexOf(i) * .2,
+    fill: 1,
+    polish: POLISH[b.col],
+    capCol: CAPS[b.cap],
+    streamId: 0, emitting: false,
+  };
+});
+
+// ---------- Zustand ----------
+let particles = [];
+let frame = -1;
+let sparkles = [];
+(() => { const r = rng(7); for (let k = 0; k < 34; k++) sparkles.push({ x: r(), y: r(), s: .004 + r() * .008, ph: r() * 6.28, sp: .5 + r() * 1.2 }); })();
+
+function bottlePose(b, t) {
+  const d = b.delay;
+  // Schweben
+  const bob = Math.sin(t * 1.6 + b.phase) * .018 * S * (1 - b.depth * .4);
+  const sway = Math.sin(t * 1.1 + b.phase * 1.7) * 6;
+  // Eingangs-"Aufploppen"
+  const intro = 1;
+  // Kippen
+  const tp = easeInOut(prog(t, 2.75 + d, 3.95 + d));
+  const ang = lerp(sway, b.tilt + sway * .3, tp);
+  // leichtes Anheben beim Kippen + Ausschwenken
+  const lift = -tp * .05 * S;
+  // Am Ende nach oben aus dem Bild schweben
+  const exit = easeIn(prog(t, 6.2 + d * .4, 8.0)) * (b.y * H + b.s * 1.2 + .05 * S);
+  return {
+    x: b.x * W + Math.sin(t * .7 + b.phase) * .01 * S,
+    y: b.y * H + bob + lift - exit,
+    a: ang * Math.PI / 180,
+    scale: lerp(.6, 1, intro),
+    alpha: clamp(intro * 1.4, 0, 1),
+  };
+}
+
+// Mündung der Flasche (lokal), oben am Hals
+function mouthWorld(b, p) {
+  const ly = -b.bh / 2 - b.nh;
+  const s = p.scale;
+  return {
+    x: p.x - Math.sin(p.a) * ly * s,
+    y: p.y + Math.cos(p.a) * ly * s,
+  };
+}
+
+// ---------- Physik ----------
+function step(t, dt) {
+  const g = 2.3 * S;
+  for (const b of bottles) {
+    const p = bottlePose(b, t);
+    const deg = Math.abs(((p.a * 180 / Math.PI) + 540) % 360 - 180); // 0 = aufrecht, 180 = kopfüber
+    const capOff = t > 2.25 + b.delay;
+    const stopT = 6.7 + b.delay * .35;
+    let rate = 0;
+    if (capOff && deg > 92 && b.fill > .06 && t < stopT) rate = clamp((deg - 92) / 30, 0, 1);
+    if (t > stopT - .5 && t < stopT) rate *= (stopT - t) / .5;
+    if (rate > 0.02) {
+      if (!b.emitting) { b.emitting = true; b.streamId++; }
+      const m = mouthWorld(b, p);
+      const ax = Math.sin(p.a), ay = -Math.cos(p.a); // Flaschenachse nach "oben"
+      const v0 = .22 * S * (0.6 + .4 * rate);
+      particles.push({
+        x: m.x, y: m.y, vx: ax * v0 + Math.sin(t * 5.3 + b.phase) * .05 * S, vy: ay * v0, v0,
+        b: b.i, sid: b.streamId, w0: b.s * .17 * (0.4 + .6 * rate) * (1 - b.depth * .15), age: 0,
+      });
+      b.fill = Math.max(.06, b.fill - dt * .1 * rate);
+    } else if (b.emitting) {
+      b.emitting = false;
+    }
+  }
+  for (const q of particles) {
+    q.vy += g * dt;
+    q.vx *= (1 - .6 * dt);
+    q.x += q.vx * dt; q.y += q.vy * dt;
+    q.age += dt;
+  }
+  particles = particles.filter(q => q.y < H + .3 * S);
+}
+
+// ---------- Zeichnen ----------
+function drawBackground(t) {
+  const g = ctx.createRadialGradient(W * .5, H * .38, 0, W * .5, H * .5, Math.hypot(W, H) * .62);
+  g.addColorStop(0, BG_A); g.addColorStop(1, BG_B);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // weiche Pastell-Blobs
+  const blobs = [
+    [.18, .22, .38, 'rgba(242,163,179,0.16)'],
+    [.82, .25, .34, 'rgba(183,164,240,0.14)'],
+    [.55, .82, .45, 'rgba(233,191,162,0.16)'],
+    [.08, .85, .3, 'rgba(159,212,192,0.13)'],
+  ];
+  for (const [bx, by, br, c] of blobs) {
+    const x = bx * W + Math.sin(t * .4 + bx * 9) * .02 * S, y = by * H + Math.cos(t * .35 + by * 7) * .02 * S;
+    const rg = ctx.createRadialGradient(x, y, 0, x, y, br * S);
+    rg.addColorStop(0, c); rg.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H);
+  }
+  // Glitzer
+  for (const sp of sparkles) {
+    const a = Math.max(0, Math.sin(t * sp.sp * 2 + sp.ph));
+    if (a < .05) continue;
+    const x = sp.x * W, y = ((sp.y - t * .012 * sp.sp) % 1 + 1) % 1 * H, r = sp.s * S * a;
+    ctx.save(); ctx.translate(x, y); ctx.globalAlpha = a * .7;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.shadowColor = 'rgba(255,200,190,0.9)'; ctx.shadowBlur = r * 2;
+    ctx.beginPath();
+    ctx.moveTo(0, -r); ctx.quadraticCurveTo(0, 0, r, 0); ctx.quadraticCurveTo(0, 0, 0, r);
+    ctx.quadraticCurveTo(0, 0, -r, 0); ctx.quadraticCurveTo(0, 0, 0, -r); ctx.fill();
+    ctx.restore();
+  }
+}
+
+function capGradient(x0, x1, col) {
+  const g = ctx.createLinearGradient(x0, 0, x1, 0);
+  g.addColorStop(0, col[1]); g.addColorStop(.18, col[0]); g.addColorStop(.32, col[2]);
+  g.addColorStop(.5, col[0]); g.addColorStop(.85, col[1]); g.addColorStop(1, col[1]);
+  return g;
+}
+
+function drawCap(b, alpha) {
+  const { cw, ch, polish, capCol } = b;
+  ctx.globalAlpha = alpha;
+  // Pinselstiel + Pinsel (unter der Kappe)
+  const stemL = .34 * b.s;
+  ctx.fillStyle = 'rgba(255,255,255,0.85)';
+  rrect(ctx, -.018 * b.s, 0, .036 * b.s, stemL, .01 * b.s); ctx.fill();
+  const bg = ctx.createLinearGradient(-.05 * b.s, 0, .05 * b.s, 0);
+  bg.addColorStop(0, polish.dark); bg.addColorStop(.4, polish.base); bg.addColorStop(.6, polish.light); bg.addColorStop(1, polish.dark);
+  ctx.fillStyle = bg;
+  ctx.beginPath();
+  ctx.moveTo(-.035 * b.s, stemL - .1 * b.s);
+  ctx.quadraticCurveTo(-.05 * b.s, stemL + .02 * b.s, 0, stemL + .07 * b.s);
+  ctx.quadraticCurveTo(.05 * b.s, stemL + .02 * b.s, .035 * b.s, stemL - .1 * b.s);
+  ctx.closePath(); ctx.fill();
+  // Kappe
+  ctx.fillStyle = capGradient(-cw / 2, cw / 2, capCol);
+  rrect(ctx, -cw / 2, -ch, cw, ch, .035 * b.s); ctx.fill();
+  // Rillen unten
+  ctx.fillStyle = 'rgba(0,0,0,0.06)';
+  for (let k = 0; k < 4; k++) ctx.fillRect(-cw / 2, -ch * .14 + k * ch * .035, cw, ch * .012);
+  // Glanzstreifen
+  ctx.fillStyle = 'rgba(255,255,255,0.7)';
+  rrect(ctx, -cw * .28, -ch * .93, cw * .09, ch * .84, cw * .04); ctx.fill();
+  ctx.globalAlpha = 1;
+}
+
+function bodyPath(b) {
+  rrect(ctx, -b.bw / 2, -b.bh / 2, b.bw, b.bh, b.br);
+}
+
+function drawBottle(b, p, t) {
+  const { bw, bh, nw, nh, polish } = b;
+  ctx.save();
+  ctx.translate(p.x, p.y);
+  ctx.rotate(p.a);
+  ctx.scale(p.scale, p.scale);
+  ctx.globalAlpha = p.alpha;
+
+  // Schatten
+  ctx.save();
+  ctx.shadowColor = 'rgba(140,80,80,0.22)';
+  ctx.shadowBlur = .09 * b.s;
+  ctx.shadowOffsetY = .05 * b.s;
+  bodyPath(b); ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.fill();
+  ctx.restore();
+
+  // Hals
+  const ng = ctx.createLinearGradient(-nw / 2, 0, nw / 2, 0);
+  ng.addColorStop(0, 'rgba(255,255,255,0.55)'); ng.addColorStop(.5, 'rgba(255,255,255,0.95)'); ng.addColorStop(1, 'rgba(230,215,215,0.7)');
+  ctx.fillStyle = ng;
+  rrect(ctx, -nw / 2, -bh / 2 - nh - 1, nw, nh + 4, .01 * b.s); ctx.fill();
+  if (t > 2.25 + b.delay) { // Öffnung sichtbar
+    ctx.fillStyle = polish.dark;
+    rrect(ctx, -nw * .32, -bh / 2 - nh - 1, nw * .64, nh * .55, .01 * b.s); ctx.fill();
+  }
+
+  // Lack im Inneren (Oberfläche horizontal in Weltkoordinaten)
+  ctx.save();
+  bodyPath(b); ctx.clip();
+  // Glas-Grundton
+  ctx.fillStyle = 'rgba(255,255,255,0.45)'; ctx.fillRect(-bw, -bh, bw * 2, bh * 2);
+  ctx.rotate(-p.a); // zurück in Welt-Orientierung
+  const ext = Math.abs(bh * Math.cos(p.a)) + Math.abs(bw * Math.sin(p.a));
+  const inset = .06 * b.s;
+  const surf = (.5 - b.fill) * (ext - inset) + inset * .3;
+  const lg = ctx.createLinearGradient(-ext / 2, 0, ext / 2, 0);
+  lg.addColorStop(0, polish.dark); lg.addColorStop(.3, polish.base); lg.addColorStop(.55, polish.light);
+  lg.addColorStop(.75, polish.base); lg.addColorStop(1, polish.dark);
+  ctx.fillStyle = lg;
+  const wob = Math.sin(t * 6 + b.phase) * .012 * b.s;
+  ctx.beginPath();
+  ctx.moveTo(-ext, surf + wob); ctx.quadraticCurveTo(0, surf - wob, ext, surf + wob);
+  ctx.lineTo(ext, ext); ctx.lineTo(-ext, ext); ctx.closePath(); ctx.fill();
+  // Meniskus-Glanz
+  ctx.strokeStyle = 'rgba(255,255,255,0.55)'; ctx.lineWidth = .012 * b.s;
+  ctx.beginPath(); ctx.moveTo(-ext, surf + wob + .006 * b.s); ctx.quadraticCurveTo(0, surf - wob + .006 * b.s, ext, surf + wob + .006 * b.s); ctx.stroke();
+  ctx.restore();
+
+  // Dicker Glasboden
+  ctx.save(); bodyPath(b); ctx.clip();
+  const bgG = ctx.createLinearGradient(0, bh / 2 - .1 * b.s, 0, bh / 2);
+  bgG.addColorStop(0, 'rgba(255,255,255,0)'); bgG.addColorStop(1, 'rgba(255,255,255,0.55)');
+  ctx.fillStyle = bgG; ctx.fillRect(-bw / 2, bh / 2 - .1 * b.s, bw, .1 * b.s);
+  // Glas-Kanten (innen hell)
+  ctx.lineWidth = .035 * b.s; ctx.strokeStyle = 'rgba(255,255,255,0.55)';
+  bodyPath(b); ctx.stroke();
+  ctx.restore();
+
+  // Glas-Kontur
+  ctx.lineWidth = .008 * b.s; ctx.strokeStyle = 'rgba(255,255,255,0.95)';
+  bodyPath(b); ctx.stroke();
+
+  // Glanzlichter
+  ctx.fillStyle = 'rgba(255,255,255,0.75)';
+  rrect(ctx, -bw * .38, -bh * .36, bw * .09, bh * .62, bw * .045); ctx.fill();
+  ctx.fillStyle = 'rgba(255,255,255,0.45)';
+  rrect(ctx, -bw * .24, -bh * .36, bw * .035, bh * .3, bw * .02); ctx.fill();
+  ctx.fillStyle = 'rgba(255,255,255,0.35)';
+  rrect(ctx, bw * .3, -bh * .1, bw * .05, bh * .4, bw * .025); ctx.fill();
+  ctx.beginPath(); ctx.fillStyle = 'rgba(255,255,255,0.9)';
+  ctx.arc(-bw * .3, bh * .32, .014 * b.s, 0, 7); ctx.fill();
+
+  ctx.restore();
+}
+
+function capPose(b, p, t) {
+  // Abschrauben: wackeln + anheben, dann wegfliegen (Welt)
+  const d = b.delay;
+  const u = prog(t, 1.45 + d, 2.25 + d);
+  const f = prog(t, 2.25 + d, 3.25 + d);
+  if (f >= 1) return null;
+  const neckTop = -b.bh / 2 - b.nh;
+  const liftL = easeInOut(u) * .08 * b.s;
+  const wob = Math.sin(u * Math.PI * 6) * (1 - u) * 5 * Math.PI / 180 * (u > 0 ? 1 : 0);
+  // lokaler Punkt -> Welt
+  const ly = neckTop - liftL;
+  const ca = Math.cos(p.a), sa = Math.sin(p.a);
+  let x = p.x + (-sa * ly) * p.scale, y = p.y + (ca * ly) * p.scale;
+  let a = p.a + wob;
+  const fe = f * f;
+  const dir = (b.i % 2 ? 1 : -1);
+  x += dir * fe * .35 * S + Math.sin(f * 4) * .02 * S;
+  y -= fe * 1.1 * S + f * .12 * S;
+  a += dir * fe * 2.4;
+  return { x, y, a, scale: p.scale, alpha: p.alpha * (1 - easeIn(f)) };
+}
+
+function drawCaps(t, poses) {
+  for (const b of bottles) {
+    const cp = capPose(b, poses[b.i], t);
+    if (!cp) continue;
+    ctx.save();
+    ctx.translate(cp.x, cp.y); ctx.rotate(cp.a); ctx.scale(cp.scale, cp.scale);
+    ctx.shadowColor = 'rgba(140,80,80,0.18)'; ctx.shadowBlur = .06 * b.s; ctx.shadowOffsetY = .03 * b.s;
+    drawCap(b, cp.alpha);
+    ctx.restore();
+  }
+}
+
+function drawStreams(bi) {
+  const b = bottles[bi];
+  const col = b.polish;
+  // nach Stream gruppieren (Emissionsreihenfolge)
+  const groups = new Map();
+  for (const q of particles) if (q.b === bi) {
+    if (!groups.has(q.sid)) groups.set(q.sid, []);
+    groups.get(q.sid).push(q);
+  }
+  for (const pts of groups.values()) {
+    if (pts.length < 2) continue;
+    const width = q => {
+      const v = Math.hypot(q.vx, q.vy);
+      return q.w0 * Math.pow(q.v0 / Math.max(q.v0, v), .22) * clamp(q.age * 8 + .5, .5, 1);
+    };
+    const passes = [
+      { k: 1.12, c: col.dark, off: 0 },
+      { k: 1.0, c: col.base, off: 0 },
+      { k: .34, c: col.light, off: -.22 },
+      { k: .12, c: 'rgba(255,255,255,0.85)', off: -.26 },
+      { k: .1, c: 'rgba(255,255,255,0.25)', off: .3 },
+    ];
+    // Mittellinie + Normale je Punkt, dann jede Lage als ein gefülltes Band
+    const n = pts.length, ws = pts.map(width), nx = new Array(n), ny = new Array(n);
+    for (let k = 0; k < n; k++) {
+      const a = pts[Math.max(0, k - 1)], c = pts[Math.min(n - 1, k + 1)];
+      const dx = c.x - a.x, dy = c.y - a.y, L = Math.hypot(dx, dy) || 1;
+      nx[k] = -dy / L; ny[k] = dx / L;
+    }
+    for (const ps of passes) {
+      ctx.fillStyle = ps.c;
+      ctx.beginPath();
+      for (let k = 0; k < n; k++) {
+        const o = (ps.off + ps.k / 2) * ws[k];
+        const x = pts[k].x + nx[k] * o, y = pts[k].y + ny[k] * o;
+        k ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+      }
+      for (let k = n - 1; k >= 0; k--) {
+        const o = (ps.off - ps.k / 2) * ws[k];
+        ctx.lineTo(pts[k].x + nx[k] * o, pts[k].y + ny[k] * o);
+      }
+      ctx.closePath(); ctx.fill();
+      // runde Enden
+      const e = pts[n - 1], ew = ws[n - 1] * ps.k / 2;
+      ctx.beginPath(); ctx.arc(e.x + nx[n - 1] * ps.off * ws[n - 1], e.y + ny[n - 1] * ps.off * ws[n - 1], ew, 0, 7); ctx.fill();
+    }
+    // Tropfenkopf am vorderen Ende (ältestes Partikel)
+    const head = pts[0];
+    const hw = width(head) * .85;
+    ctx.fillStyle = col.base;
+    ctx.beginPath(); ctx.ellipse(head.x, head.y + hw * .2, hw * .72, hw * .95, 0, 0, 7); ctx.fill();
+    ctx.fillStyle = 'rgba(255,255,255,0.8)';
+    ctx.beginPath(); ctx.ellipse(head.x - hw * .25, head.y, hw * .14, hw * .24, -.3, 0, 7); ctx.fill();
+  }
+}
+
+function render(t) {
+  drawBackground(t);
+  const poses = bottles.map(b => bottlePose(b, t));
+  const byDepth = [...bottles].sort((a, b) => b.depth - a.depth);
+  const main = ctx;
+  for (const b of byDepth) {
+    const blur = b.depth * .006 * S;
+    if (blur > .5) {
+      ctx = lctx; lctx.clearRect(0, 0, W, H);
+      drawStreams(b.i); drawBottle(b, poses[b.i], t);
+      ctx = main;
+      ctx.filter = `blur(${blur.toFixed(1)}px)`; ctx.drawImage(layer, 0, 0); ctx.filter = 'none';
+    } else {
+      drawStreams(b.i); drawBottle(b, poses[b.i], t);
+    }
+  }
+  drawCaps(t, poses);
+}
+
+function reset() {
+  particles = [];
+  for (const b of bottles) { b.fill = 1; b.streamId = 0; b.emitting = false; }
+  frame = -1;
+}
+
+window.FRAMES = FRAMES; window.FPS = FPS;
+window.renderFrame = function (i) {
+  if (i <= frame) reset();
+  while (frame < i) {
+    frame++;
+    const t0 = frame / FPS;
+    for (let s = 0; s < SUB; s++) step(t0 + s / (FPS * SUB), 1 / (FPS * SUB));
+  }
+  render(i / FPS);
+};
+
+if (params.get('play')) {
+  let i = 0;
+  const loop = () => { window.renderFrame(i); i = (i + 1) % FRAMES; requestAnimationFrame(loop); };
+  loop();
+} else {
+  window.renderFrame(+params.get('f') || 0);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossé Nail Studio – Nagelstudio in Berlin-Mitte | Gel, Shellac & Nail Art</title>
+<meta name="description" content="Maniküre, Gel, Shellac und Nail Art in Berlin-Mitte. Sterile Instrumente, vegane Produkte, Termine auch abends. Jetzt online buchen.">
+<meta name="theme-color" content="#FBF6F2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/lack-hero-1920x1080-poster.jpg">
+<style>
+:root {
+  --cream: #FBF6F2; --white: #FFFFFF; --line: #EFE3DD;
+  --ink: #2B2024; --muted: #75656B;
+  --blush: #F2A3B3; --blush-ink: #B4566E;
+  --lav: #B7A4F0; --nude: #E9BFA2; --coral: #FF8E7E; --sage: #9FD4C0;
+  --radius: 24px;
+  --shadow: 0 24px 48px -24px rgba(180, 86, 110, .28);
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Manrope", system-ui, sans-serif;
+  --pad: clamp(16px, 4vw, 32px);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 1.0625rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, video { display: block; max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--blush-ink); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 var(--pad); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -.02em; margin: 0; }
+h2 { font-size: clamp(2.1rem, 4.6vw, 3.6rem); line-height: 1.05; }
+h2 em, h1 em { font-style: italic; color: var(--blush-ink); }
+.eyebrow { font: 700 .78rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--blush-ink); margin: 0 0 14px; }
+.lead { color: var(--muted); max-width: 52ch; }
+
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 999px; font: 700 .95rem/1 var(--sans); text-decoration: none; border: 0; cursor: pointer; transition: transform .2s cubic-bezier(.2,.8,.2,1), background-color .2s, box-shadow .2s; }
+.btn:active { transform: scale(.97); }
+.btn-primary { background: var(--ink); color: var(--white); box-shadow: var(--shadow); }
+.btn-primary:hover { background: #46343A; }
+.btn-ghost { background: rgba(255,255,255,.7); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); backdrop-filter: blur(8px); }
+.btn-ghost:hover { background: var(--white); }
+
+/* Header */
+.header { position: fixed; inset: 0 0 auto; z-index: 50; transition: background-color .3s, box-shadow .3s; }
+.header.scrolled { background: rgba(251,246,242,.78); backdrop-filter: blur(14px) saturate(1.4); box-shadow: 0 1px 0 var(--line); }
+.header .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.logo { font: 500 1.5rem/1 var(--serif); text-decoration: none; letter-spacing: -.02em; }
+.logo span { font-style: italic; color: var(--blush-ink); }
+.nav { display: flex; gap: 28px; font-weight: 500; font-size: .95rem; }
+.nav a { text-decoration: none; color: var(--muted); transition: color .2s; }
+.nav a:hover { color: var(--ink); }
+.header .btn { padding: 11px 20px; }
+@media (max-width: 860px) { .nav { display: none; } }
+
+/* Scroll-Video */
+.pour { position: relative; height: 340vh; background: var(--cream); }
+.pour-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.pour-stage video, .pour-stage .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pour-stage .poster { transition: opacity .4s; }
+.pour-stage::after { content: ""; position: absolute; inset: auto 0 0; height: 18vh; background: linear-gradient(rgba(251,246,242,0), var(--cream)); pointer-events: none; }
+.pour-stage.ready .poster { opacity: 0; }
+.layer { position: absolute; inset: 0; display: flex; padding: 0 var(--pad); pointer-events: none; transition: opacity .45s ease, transform .45s ease; }
+.layer.off { opacity: 0; transform: translateY(14px); }
+.layer > div { pointer-events: auto; }
+.layer-1 { align-items: flex-end; padding-bottom: clamp(40px, 9vh, 96px); justify-content: center; text-align: center; }
+@media (max-width: 760px) { .layer-1 { padding-bottom: 104px; background: linear-gradient(rgba(251,246,242,0) 45%, rgba(251,246,242,.92) 68%); } }
+.layer-1 h1 { font-size: clamp(2.8rem, 7vw, 6.5rem); line-height: 1; }
+.layer-1 p { color: var(--muted); margin: 16px auto 28px; font-size: 1.15rem; }
+.layer-1 .ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.layer-2 { align-items: center; justify-content: center; text-align: center; }
+.layer-2 h2 { font-size: clamp(2.4rem, 6vw, 5rem); max-width: 14ch; background: rgba(251,246,242,.55); backdrop-filter: blur(6px); border-radius: 28px; padding: 18px 28px; }
+.layer-3 { align-items: flex-end; justify-content: center; padding-bottom: 32px; }
+.scroll-hint { font: 700 .78rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.scroll-hint i { width: 1px; height: 40px; background: linear-gradient(var(--blush-ink), transparent); }
+.progress { position: absolute; right: var(--pad); top: 50%; translate: 0 -50%; width: 3px; height: 120px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.progress b { display: block; width: 100%; height: 100%; background: linear-gradient(var(--blush), var(--lav), var(--coral)); transform-origin: top; transform: scaleY(0); }
+
+/* Tropfen, die aus dem Video in die Seite laufen */
+.drips { position: relative; height: 0; z-index: 2; }
+.drip { position: absolute; top: -2px; width: var(--w); margin-left: calc(var(--w) / -2); height: var(--h); transform-origin: top; transform: scaleY(var(--p, 0)); border-radius: 0 0 999px 999px; background: linear-gradient(90deg, color-mix(in srgb, var(--c) 70%, #000 10%), var(--c) 30%, color-mix(in srgb, var(--c) 40%, #fff) 45%, var(--c) 60%, color-mix(in srgb, var(--c) 75%, #000 8%)); }
+.drip::after { content: ""; position: absolute; left: 50%; bottom: -10%; width: 150%; aspect-ratio: .8; translate: -50% 0; border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%; background: inherit; }
+
+/* Sektionen */
+section.block { padding: clamp(80px, 12vw, 140px) 0; position: relative; }
+.trust { position: relative; z-index: 3; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding-top: 120px; }
+.trust div { background: var(--white); border-radius: 20px; padding: 20px; display: flex; gap: 12px; align-items: center; font-weight: 500; font-size: .95rem; box-shadow: 0 1px 0 var(--line); }
+.trust svg { flex: none; color: var(--blush-ink); }
+@media (max-width: 900px) { .trust { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .trust { grid-template-columns: 1fr; } }
+
+.head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 48px; }
+.services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 960px) { .services { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .services { grid-template-columns: 1fr; } }
+.card { background: var(--white); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 10px; transition: transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s; }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.card .dot { width: 36px; height: 36px; border-radius: 50%; background: radial-gradient(circle at 32% 30%, #fff 0 12%, transparent 13%), var(--c); box-shadow: inset 0 -4px 8px rgba(0,0,0,.08); }
+.card h3 { font-size: 1.5rem; }
+.card p { margin: 0; color: var(--muted); font-size: .98rem; flex: 1; }
+.card .meta { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--line); padding-top: 14px; margin-top: 6px; }
+.card .price { font: 500 1.35rem/1 var(--serif); }
+.card .time { color: var(--muted); font-size: .9rem; }
+.note { color: var(--muted); font-size: .9rem; margin-top: 20px; }
+
+.swatches { display: flex; gap: 20px; overflow-x: auto; padding: 8px var(--pad) 24px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.swatch { flex: none; scroll-snap-align: start; width: 180px; text-align: center; }
+.swatch .blob { width: 150px; height: 150px; margin: 0 auto 14px; border-radius: 50% 50% 46% 54% / 55% 48% 52% 45%; background: radial-gradient(circle at 30% 26%, rgba(255,255,255,.9) 0 7%, transparent 8%), radial-gradient(circle at 40% 35%, rgba(255,255,255,.35), transparent 55%), var(--c); box-shadow: 0 24px 40px -22px var(--c), inset 0 -10px 18px rgba(0,0,0,.08); transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+.swatch:hover .blob { transform: translateY(-6px) rotate(-4deg); }
+.swatch b { display: block; font: 500 1.2rem/1.2 var(--serif); }
+.swatch small { color: var(--muted); }
+
+.split { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
+@media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
+.studio-img { aspect-ratio: 4/5; border-radius: 32px; background: radial-gradient(circle at 70% 20%, rgba(255,255,255,.8), transparent 40%), linear-gradient(160deg, #F7DCE1, #EADFF8 55%, #F6E3D6); position: relative; overflow: hidden; }
+.studio-img span { position: absolute; left: 20px; bottom: 20px; background: rgba(255,255,255,.8); border-radius: 999px; padding: 8px 14px; font-size: .85rem; color: var(--muted); }
+.checks { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 14px; }
+.checks li { display: flex; gap: 12px; }
+.checks li::before { content: ""; flex: none; width: 22px; height: 22px; margin-top: 2px; border-radius: 50%; background: var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat; }
+
+.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 860px) { .reviews { grid-template-columns: 1fr; } }
+.review { background: var(--white); border-radius: var(--radius); padding: 28px; }
+.review .stars { color: #E2A23B; letter-spacing: 2px; }
+.review p { font: 400 1.15rem/1.45 var(--serif); margin: 12px 0 16px; }
+.review small { color: var(--muted); }
+
+.cta-band { background: linear-gradient(120deg, #F8C9D2, #E3D9FB 55%, #FFD7CC); border-radius: 36px; padding: clamp(40px, 7vw, 80px); display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 760px) { .contact { grid-template-columns: 1fr; } }
+.contact .card p { color: var(--ink); }
+.hours { width: 100%; border-collapse: collapse; }
+.hours td { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.hours td:last-child { text-align: right; color: var(--muted); }
+
+footer { padding: 48px 0 110px; color: var(--muted); font-size: .9rem; }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+footer a { text-decoration: none; margin-left: 18px; }
+
+.mobile-bar { display: none; }
+@media (max-width: 760px) {
+  .mobile-bar { display: flex; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; gap: 8px; padding: 8px; border-radius: 999px; background: rgba(255,255,255,.85); backdrop-filter: blur(14px); box-shadow: var(--shadow); padding-bottom: calc(8px + env(safe-area-inset-bottom) * .5); }
+  .mobile-bar .btn { flex: 1; justify-content: center; }
+  .header .btn { display: none; }
+}
+
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.8,.2,1); transition-delay: var(--d, 0s); }
+.reveal.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pour { height: 100vh; }
+  .pour-stage video { display: none; }
+  .layer-2, .layer-3, .progress, .drips { display: none; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+
+<header class="header" id="top">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Glossé Nail Studio, zum Seitenanfang">Gloss<span>é</span></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#farben">Farben</a>
+      <a href="#studio">Studio</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="#kontakt" class="btn btn-primary">Termin buchen</a>
+  </div>
+</header>
+
+<main>
+  <section class="pour" id="pour" aria-label="Willkommen">
+    <div class="pour-stage" id="stage">
+      <img class="poster" id="poster" src="assets/lack-hero-1920x1080-poster.jpg" alt="" aria-hidden="true">
+      <video id="pourVideo" muted playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+
+      <div class="layer layer-1" data-from="0" data-to=".3">
+        <div>
+          <p class="eyebrow">Nagelstudio · Berlin-Mitte</p>
+          <h1>Nägel, die man <em>ansieht</em>.</h1>
+          <p>Maniküre, Gel & Nail Art – präzise, hygienisch, mit Liebe zum Detail.</p>
+          <div class="ctas">
+            <a href="#kontakt" class="btn btn-primary">Termin buchen</a>
+            <a href="#leistungen" class="btn btn-ghost">Preise ansehen</a>
+          </div>
+        </div>
+      </div>
+      <div class="layer layer-2 off" data-from=".38" data-to=".72">
+        <div><h2>Wir kippen <em>Farbe</em> in deinen Alltag.</h2></div>
+      </div>
+      <div class="layer layer-3 off" data-from=".78" data-to="1.01">
+        <div class="scroll-hint">Die Farbe fließt weiter <i></i></div>
+      </div>
+      <div class="progress" aria-hidden="true"><b id="bar"></b></div>
+    </div>
+  </section>
+
+  <div class="drips" id="drips" aria-hidden="true">
+    <span class="drip" style="left:24%; --c:#F2A3B3; --w:34px; --h:220px"></span>
+    <span class="drip" style="left:28%; --c:#E9BFA2; --w:22px; --h:150px"></span>
+    <span class="drip" style="left:55%; --c:#9FD4C0; --w:18px; --h:110px"></span>
+    <span class="drip" style="left:75%; --c:#FF8E7E; --w:30px; --h:260px"></span>
+    <span class="drip" style="left:80%; --c:#B7A4F0; --w:22px; --h:180px"></span>
+  </div>
+
+  <div class="wrap">
+    <div class="trust">
+      <div class="reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Sterile Instrumente</div>
+      <div class="reveal" style="--d:.06s"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c8 0 14-6 14-14-8 0-14 6-14 14z"/><path d="M5 19l7-7"/></svg>Vegan & HEMA-frei</div>
+      <div class="reveal" style="--d:.12s"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Termine bis 19 Uhr</div>
+      <div class="reveal" style="--d:.18s"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>4,9 ★ aus 300+ Bewertungen</div>
+    </div>
+  </div>
+
+  <section class="block" id="leistungen">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="eyebrow">Leistungen & Preise</p><h2>Alles für <em>schöne</em> Hände.</h2></div>
+        <p class="lead">Transparente Preise, keine versteckten Extras. Jede Behandlung beginnt mit Nagelpflege und endet mit Öl & Handcreme.</p>
+      </div>
+      <div class="services">
+        <article class="card reveal" style="--c:var(--blush)"><span class="dot"></span><h3>Klassische Maniküre</h3><p>Formen, Nagelhaut, Pflege und Lack deiner Wahl.</p><div class="meta"><span class="price">ab 35 €</span><span class="time">45 Min</span></div></article>
+        <article class="card reveal" style="--c:var(--lav); --d:.06s"><span class="dot"></span><h3>Shellac / Gel-Lack</h3><p>Glanz, der drei Wochen hält – ohne abzusplittern.</p><div class="meta"><span class="price">ab 45 €</span><span class="time">60 Min</span></div></article>
+        <article class="card reveal" style="--c:var(--nude); --d:.12s"><span class="dot"></span><h3>Neumodellage Gel</h3><p>Verlängerung in deiner Wunschform, natürlich oder dramatisch.</p><div class="meta"><span class="price">ab 75 €</span><span class="time">120 Min</span></div></article>
+        <article class="card reveal" style="--c:var(--coral)"><span class="dot"></span><h3>Auffüllen</h3><p>Rauswachsen ausgleichen, Form korrigieren, neue Farbe.</p><div class="meta"><span class="price">ab 55 €</span><span class="time">90 Min</span></div></article>
+        <article class="card reveal" style="--c:var(--sage); --d:.06s"><span class="dot"></span><h3>Nail Art</h3><p>French, Chrome, Aura, Linien, kleine Kunstwerke – pro Nagel.</p><div class="meta"><span class="price">ab 3 €</span><span class="time">nach Aufwand</span></div></article>
+        <article class="card reveal" style="--c:var(--blush); --d:.12s"><span class="dot"></span><h3>Pediküre mit Lack</h3><p>Fußbad, Hornhaut, Nagelpflege und Farbe deiner Wahl.</p><div class="meta"><span class="price">ab 49 €</span><span class="time">60 Min</span></div></article>
+      </div>
+      <p class="note">Preise inkl. MwSt. Ablösen fremder Modellage: 20 €.</p>
+    </div>
+  </section>
+
+  <section class="block" id="farben" style="padding-top:0">
+    <div class="wrap"><div class="head"><div><p class="eyebrow">Saison-Kollektion</p><h2>Die Farben aus dem <em>Video</em>.</h2></div></div></div>
+    <div class="swatches" tabindex="0" aria-label="Farbpalette, horizontal scrollbar">
+      <div class="swatch" style="--c:#F2A3B3"><div class="blob"></div><b>Blush Hour</b><small>#F2A3B3</small></div>
+      <div class="swatch" style="--c:#B7A4F0"><div class="blob"></div><b>Lavender Haze</b><small>#B7A4F0</small></div>
+      <div class="swatch" style="--c:#E9BFA2"><div class="blob"></div><b>Milky Latte</b><small>#E9BFA2</small></div>
+      <div class="swatch" style="--c:#FF8E7E"><div class="blob"></div><b>Coral Crush</b><small>#FF8E7E</small></div>
+      <div class="swatch" style="--c:#9FD4C0"><div class="blob"></div><b>Sage Dew</b><small>#9FD4C0</small></div>
+      <div class="swatch" style="--c:#F7D6C8"><div class="blob"></div><b>Peach Fuzz</b><small>#F7D6C8</small></div>
+    </div>
+  </section>
+
+  <section class="block" id="studio" style="padding-top:40px">
+    <div class="wrap split">
+      <div class="studio-img reveal" role="img" aria-label="Platzhalter für ein Foto vom Studio"><span>Platz für dein Studiofoto</span></div>
+      <div class="reveal" style="--d:.1s">
+        <p class="eyebrow">Das Studio</p>
+        <h2>Hell, ruhig und <em>pingelig</em> sauber.</h2>
+        <p class="lead" style="margin-top:20px">Bei uns bekommst du keine Fließband-Maniküre. Wir nehmen uns Zeit, beraten ehrlich und arbeiten mit Produkten, die deine Naturnägel schonen.</p>
+        <ul class="checks">
+          <li>Instrumente nach jeder Kundin im Sterilisator</li>
+          <li>Einwegfeilen und frische Handtücher</li>
+          <li>Absaugung an jedem Arbeitsplatz</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><div><p class="eyebrow">Bewertungen</p><h2>4,9 von 5 <em>Sternen</em>.</h2></div></div>
+      <div class="reviews">
+        <figure class="review reveal" style="margin:0"><div class="stars" aria-label="5 von 5 Sternen">★★★★★</div><p>„Meine Gelnägel halten jetzt vier Wochen ohne einen Chip. Und das Studio ist einfach schön.“</p><small>Lea · Oktober 2026</small></figure>
+        <figure class="review reveal" style="margin:0; --d:.06s"><div class="stars" aria-label="5 von 5 Sternen">★★★★★</div><p>„Super präzise Nail Art, genau wie auf meinem Pinterest-Foto. Komme definitiv wieder.“</p><small>Sara · September 2026</small></figure>
+        <figure class="review reveal" style="margin:0; --d:.12s"><div class="stars" aria-label="5 von 5 Sternen">★★★★★</div><p>„Endlich ein Nagelstudio, bei dem Hygiene ernst genommen wird. Sehr entspannte Atmosphäre.“</p><small>Mira · August 2026</small></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div><p class="eyebrow">Gutscheine</p><h2>Verschenk <em>Glanz</em>.</h2></div>
+        <a href="#kontakt" class="btn btn-primary">Gutschein anfragen</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="kontakt" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><div><p class="eyebrow">Kontakt & Termin</p><h2>Wir sehen uns im <em>Studio</em>.</h2></div></div>
+      <div class="contact">
+        <div class="card reveal">
+          <h3>Glossé Nail Studio</h3>
+          <p>Musterstraße 12<br>10115 Berlin</p>
+          <p><a href="tel:+49301234567">+49 30 1234567</a><br><a href="mailto:hallo@glosse-nails.de">hallo@glosse-nails.de</a></p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px">
+            <a href="#" class="btn btn-primary">Online buchen</a>
+            <a href="#" class="btn btn-ghost">WhatsApp</a>
+          </div>
+        </div>
+        <div class="card reveal" style="--d:.08s">
+          <h3>Öffnungszeiten</h3>
+          <table class="hours">
+            <tr><td>Dienstag – Freitag</td><td>10 – 19 Uhr</td></tr>
+            <tr><td>Samstag</td><td>10 – 16 Uhr</td></tr>
+            <tr><td>Sonntag & Montag</td><td>geschlossen</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Glossé Nail Studio</span>
+    <span><a href="#">Impressum</a><a href="#">Datenschutz</a><a href="#">Stornobedingungen</a></span>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:+49301234567" class="btn btn-ghost">Anrufen</a>
+  <a href="#kontakt" class="btn btn-primary">Termin buchen</a>
+</div>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const header = document.querySelector('.header');
+  const section = document.getElementById('pour');
+  const stage = document.getElementById('stage');
+  const video = document.getElementById('pourVideo');
+  const poster = document.getElementById('poster');
+  const bar = document.getElementById('bar');
+  const layers = [...document.querySelectorAll('.layer')];
+  const drips = document.getElementById('drips');
+
+  // Hochformat-Video für schmale Bildschirme
+  const portrait = matchMedia('(max-aspect-ratio: 4/5)').matches;
+  const base = portrait ? 'assets/lack-hero-1080x1920' : 'assets/lack-hero-1920x1080';
+  poster.src = base + '-poster.jpg';
+
+  if (!reduce) {
+    // MP4 (H.264) für Safari/Chrome/Edge, WebM (VP9) als Ausweichformat
+    video.src = base + (video.canPlayType('video/mp4; codecs="avc1.640028"') ? '.mp4' : '.webm');
+    video.addEventListener('loadeddata', () => stage.classList.add('ready'), { once: true });
+    // iOS lädt Frames erst nach einer Interaktion zuverlässig: kurz anspielen und pausieren
+    video.play().then(() => video.pause()).catch(() => {});
+  }
+
+  let target = 0, current = 0;
+  function measure() {
+    const r = section.getBoundingClientRect();
+    target = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+    header.classList.toggle('scrolled', scrollY > 40);
+    // Tropfen wachsen, sobald das Video zu Ende ist und die Seite weiterläuft
+    const d = drips.getBoundingClientRect().top;
+    const p = Math.min(1, Math.max(0, (innerHeight - d) / (innerHeight * .7)));
+    drips.style.setProperty('--p', p.toFixed(3));
+    drips.querySelectorAll('.drip').forEach((el, i) => el.style.setProperty('--p', Math.min(1, p * (1 + i * .12)).toFixed(3)));
+  }
+  addEventListener('scroll', measure, { passive: true });
+  addEventListener('resize', measure);
+  measure();
+
+  let lastSeek = -1;
+  (function tick() {
+    current += (target - current) * 0.14;
+    if (Math.abs(target - current) < 0.0005) current = target;
+    if (!reduce && video.duration) {
+      const t = current * (video.duration - 0.05);
+      if (Math.abs(t - lastSeek) > 0.01 && !video.seeking) { video.currentTime = t; lastSeek = t; }
+    }
+    bar.style.transform = `scaleY(${current})`;
+    for (const l of layers) {
+      const on = current >= +l.dataset.from && current < +l.dataset.to;
+      l.classList.toggle('off', !on);
+    }
+    requestAnimationFrame(tick);
+  })();
+
+  // Einblenden beim Scrollen
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>
