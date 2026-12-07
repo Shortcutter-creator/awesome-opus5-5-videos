@@ -1,0 +1,9 @@
+{
+  "name": "Querstand",
+  "trade": "Trainingshalle (Bouldern, Boxen, Kraft, Lauftreff)",
+  "searched": true,
+  "queries": [
+    { "query": "\"Halle Querstand\" Sport Hamburg", "result": "no business of that name in the first 10 results" },
+    { "query": "\"Querstand\" Boulderhalle OR Sportstudio OR Fitness", "result": "no gym, climbing hall or studio of that name in the first 10 results" }
+  ]
+}

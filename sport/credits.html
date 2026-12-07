@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="de" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Querstand: Bildnachweise</title>
+<meta name="description" content="Fotografinnen und Fotografen, Lizenzen und Quellen der Fotos auf der Website von Querstand.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Querstand: Trainingshalle in Hamburg-Ottensen">
+<meta property="og:description" content="Bouldern, Boxen, Kraft und ein Lauftreff in Ottensen, Tageskarte 13,50 €.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#efe9e0">
+<!-- <link rel="canonical" href="https://(die Domain des Kunden)/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..600&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #efe9e0; --p-surface: #e2d9cb; --p-ink: #22261f; --p-muted: #5a5c53;
+  --p-accent: #2e5b44; --p-accent-ink: #ffffff; --p-action: #2e5b44; --p-action-ink: #ffffff;
+  --p-inv-bg: #22261f; --p-inv-surface: #2e322a; --p-inv-ink: #efe9e0; --p-inv-muted: #a19e96;
+  --p-inv-accent: #efe9e0; --p-inv-accent-ink: #22261f; --p-inv-action: #efe9e0; --p-inv-action-ink: #22261f;
+  --font-display: "Gabarito", system-ui, sans-serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<!-- page CSS: the visit panel, the menu cards, the photograph compositions and the booking panel -->
+<style>
+  .menu-card .panel { --p-h: 200px; }
+  /* the offer: three groups on span-4, the strip of six 1:1 details under them */
+  #angebot .strip { margin-top: var(--s-7); }
+  #angebot .strip .pl-photo > img { --pl-cap: 180px; }
+  /* 640 to 1279: four details across, the last two rest */
+  @media (min-width: 640px) and (max-width: 1279px) {
+    #angebot .strip { margin-top: var(--s-6); }
+    #angebot .strip > .pl-photo { grid-column: auto / span 3; }
+    #angebot .strip > :nth-child(n+5) { display: none; }
+    #angebot .strip .pl-photo > img { --pl-cap: 150px; }
+  }
+  @media (min-width: 1024px) and (max-width: 1279px) { #angebot .strip .pl-photo > img { --pl-cap: 136px; } #angebot .section-head > p:last-child { display: none; } }
+  /* a linked photograph zooms 1.03 inside its own frame under the pointer, as the motion layer sets it */
+  @media (prefers-reduced-motion: no-preference) { a.m-zoom:hover > img { transform: scale(1.03); } }
+  /* the place: the offset trio, tops on one line */
+  #halle .trio .pl-photo > img { --pl-head: 196px; }
+  /* booking: the form on the alternate ground beside the photograph, the same height */
+  .booking-panel { background: var(--p-surface); padding: var(--s-7); }
+  /* the tablet held upright: the groups, the strip and the trio stay across, the booking takes two screens */
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #angebot .grid--top > .span-4 { grid-column: auto / span 4; }
+    #halle .trio > .span-5 { grid-column: 1 / -1; }
+    #halle .trio > .span-5 > img { aspect-ratio: 16 / 9; }
+    #halle .trio > .span-4 { grid-column: 1 / span 6; }
+    #halle .trio > .span-3 { grid-column: 7 / span 6; }
+    #halle .trio > :is(.span-4, .span-3) > img { aspect-ratio: 4 / 3; }
+    #buchen { --h: 2; }
+    .booking-panel { background: none; padding: 0; }
+  }
+  @media (max-width: 1023px) {
+    /* the visit panel turns open type here: its one practical row stays on the desktop panel */
+    #visit .visit__rows { display: none; }
+    /* the booking's screens end in its photograph, as the visit screen does */
+    #buchen > .wrap { display: flex; flex-direction: column; }
+    #buchen > .wrap > .grid { flex: 1 0 auto; display: flex; flex-direction: column; }
+    #buchen .pl-photo { flex: 1 0 auto; display: flex; flex-direction: column; }
+    #buchen .pl-photo > img { flex: 1 0 auto; aspect-ratio: auto; height: auto; min-height: 428px; max-height: none; }
+  }
+  @media (max-width: 639px) {
+    .booking-panel { padding: var(--s-5); }
+    #angebot .strip { margin-top: var(--s-6); }
+    #halle .trio > .span-5 > img { aspect-ratio: 4 / 3; }
+    #angebot .strip > .pl-photo, #halle .trio > .pl-photo:not(:first-child) { grid-column: auto / span 6; }
+  }
+</style>
+</head>
+<body>
+<!-- type: place (a training hall: bouldering, boxing, strength, a running group), full page, 12 photographs (stand-ins)
+     deal: hero place, nav nav-cards, close close-word (the name moment), footer footer-visit, rhythm colour-band,
+     buttons block, mark arc, palette clay-pine, type gabarito, offer strip, place trio, type moment name, rooms not used
+     moments: picture-develops on the visit photograph (the hall seen from the door develops once as screen two arrives) -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#credits-h">Zum Inhalt</a>
+    <a class="nav__logo" href="index.html#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Querstand</a>
+    <nav class="nav__links" aria-label="Hauptmenü">
+      <div class="nav__item">
+        <a class="nav__link" href="index.html#angebot">Preise <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="index.html#angebot">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f134047263-500.webp" alt="Bunte Griffe an einer dunklen Boulderwand" width="500" height="333" data-source="stand-in" data-subject="Boulderwand"></div>
+              <span class="t-card">Bouldern</span>
+              <span class="t-small muted">Tageskarte 13,50 €, Leihschuhe inklusive</span>
+            </a>
+            <a class="menu-card span-4" href="index.html#angebot">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f110616913-500.webp" alt="Rote Kraftstationen mit Langhanteln und Hantelbänken" width="500" height="376" data-source="stand-in" data-subject="Kraftbereich"></div>
+              <span class="t-card">Kraft und Athletik</span>
+              <span class="t-small muted">Kurs donnerstags um 18 Uhr</span>
+            </a>
+            <a class="menu-card span-4" href="index.html#angebot">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f149395358-500.webp" alt="Rote Laufbahn an einem Sportplatz im Winter" width="500" height="376" data-source="stand-in" data-subject="Laufbahn"></div>
+              <span class="t-card">Lauftreff</span>
+              <span class="t-small muted">Sonntags um 9:30 ab der Halle, 8 km</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="index.html#halle">Geräte</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#visit">Anfahrt</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="index.html#buchen">Probetraining buchen</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <p><a class="link" href="index.html">Querstand</a></p>
+  <section class="credits-list" id="credits" aria-labelledby="credits-h">
+    <h1 id="credits-h">Bildnachweise</h1>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0_(7955003588).jpg">ColdSleeper</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:10_Wrestling_gym_(Poly_Haven).jpg">Sergej Majboroda ( https://polyhaven.com/all?a=Sergej%20Majboroda / https://web.archive.org/web/20230623180233/https://polyhaven.com/all?a=Sergej%20Majboroda ) via Poly Haven</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Detail_of_the_climbing_wall.jpg">Irati Zabala</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Chalk_bag_(Unsplash).jpg">Derick Anies dcanies</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Pair_of_boxing_gloves.jpg">Petey21</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Kettlebell_voor_fitness_6_kg.jpg">Richardkiwi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:200_metres_track_running_start_line.jpg">Santeri Viinamäki</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Gymnastic_rings_20190613.jpg">Santeri Viinamäki</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Rings_(176019659).jpeg">Jakub</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Kettlebells.jpg">Francesc Fort</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Weight_plates_in_gym_20180112.jpg">Santeri Viinamäki</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Climbing_Wall_(50724752333).jpg">Dejan Krsmanovic</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Punching_Bag.jpg">Aditya Oberai</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Running_track_at_Otaniemi_sports_field.jpg">JIP</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Turner_Hall_Milwaukee_weights_room.jpg">James Steakley</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer closing footer--visit ground-brand g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Einmal kostenlos mittrainieren</h2><p class="t-lead">Bouldern, Boxen, Kraft oder Lauftreff, du suchst es dir aus.</p></div>
+        <a class="btn btn--primary" href="index.html#buchen">Probetraining buchen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Querstand</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <address class="footer__address">Ottensen, Hamburg</address>
+          <p><a class="link" href="https://www.openstreetmap.org/search?query=Ottensen%20Hamburg">Gegend ansehen</a></p>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <h3>Öffnungszeiten</h3>
+          <dl class="hours" data-tz="Europe/Berlin" data-assumed><dt data-days="mon-fri">Mo bis Fr</dt><dd>7 bis 22:30</dd><dt data-days="sat,sun">Sa und So</dt><dd>9 bis 21</dd></dl>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Querstand</span>
+        <a class="credits" href="credits.html">Fotos via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Schnellzugriff">
+  <a class="btn btn--primary" href="index.html#buchen">Probetraining buchen</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
