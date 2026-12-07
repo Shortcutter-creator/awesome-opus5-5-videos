@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "product",
+ "category": "Parfüm",
+ "primary": "Probenset anfordern",
+ "rounds": 3,
+ "start": "2026-12-06T18:08:06.580Z",
+ "by": "gate.mjs --start"
+}

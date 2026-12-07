@@ -1,0 +1,335 @@
+<title>Kammerlicht Felswand</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and precious
+   IDEA a black rock wall in a gallery cave, perfumes kept in carved niches, lit from below like relics
+   PICTURE the full-screen rock face with five carved niches; a tap lights one from its floor and the camera moves in
+   COLOUR rock black #070606, warm white light #fff2dc, each scent's own liquid colour as the accent in its details
+   TYPE Cormorant Garamond for names and prices + Manrope for text
+   LAYOUT laptop: the wall fills the screen, niches in one row; zoomed: niche left, details right. phone: niches 3 + 2, details as a sheet below */
+:root{color-scheme:dark;--bg:#070606;--ink:#f1e9dd;--muted:#b3a899;--line:rgb(241 233 221 / .14);--light:#fff2dc;--gold:#e7c48a;--accent:#e7c48a}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Manrope",system-ui,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit}
+.world{position:fixed;inset:0;overflow:hidden;background:#050404}
+.cam{position:absolute;inset:0;transform-origin:0 0;transition:transform 1.25s cubic-bezier(.65,0,.2,1);will-change:transform}
+.rock{position:absolute;inset:0;width:100%;height:100%;display:block}
+.vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,transparent 45%,rgb(0 0 0 / .75) 100%)}
+.spill{position:absolute;pointer-events:none;opacity:0;transition:opacity .7s ease;mix-blend-mode:screen;background:radial-gradient(50% 42% at 50% 78%,rgb(255 226 180 / .42),rgb(255 210 150 / .14) 55%,transparent 75%)}
+.spill.on{opacity:1}
+.niche{position:absolute;padding:0;border:0;cursor:pointer;border-radius:999px 999px 6px 6px;overflow:hidden;background:radial-gradient(80% 50% at 50% 88%,#191412,#060505 75%);box-shadow:inset 0 34px 40px rgb(0 0 0 / .95),inset 14px 0 26px rgb(0 0 0 / .7),inset -14px 0 26px rgb(0 0 0 / .7);transition:opacity .6s}
+.niche:focus-visible{outline:2px solid var(--light);outline-offset:6px}
+.glow{position:absolute;inset:0;opacity:0;transition:opacity .6s ease;background:radial-gradient(85% 55% at 50% 100%,#fffdf6,#ffeccb 30%,rgb(250 214 160 / .7) 52%,rgb(240 190 120 / .25) 75%,transparent 95%),linear-gradient(to top,rgb(255 240 214 / .55),rgb(255 226 180 / .12) 70%,transparent)}
+.floor{position:absolute;left:0;right:0;bottom:0;height:7%;background:linear-gradient(#2a2320,#0c0a09)}
+.floor::before{content:"";position:absolute;left:14%;right:14%;top:0;height:2px;border-radius:2px;background:#fff7e6;opacity:0;box-shadow:0 0 12px 3px rgb(255 228 180 / .9),0 0 40px 10px rgb(255 214 150 / .5);transition:opacity .5s}
+.bottle{position:absolute;left:50%;bottom:6.5%;width:62%;transform:translateX(-50%)}
+.bottle svg{display:block;width:100%;height:auto;overflow:visible}
+.shade{position:absolute;inset:-4% -4% 0;background:linear-gradient(to top,rgb(4 3 3 / .55),rgb(4 3 3 / .7));transition:opacity .6s;border-radius:8px}
+.niche.on .glow,.niche.on .floor::before{opacity:1}
+.niche.on .shade{opacity:0}
+.niche:hover:not(.on) .shade{opacity:.55}
+.zoomed .niche:not(.on){opacity:.35}
+header{position:fixed;top:0;left:0;right:0;z-index:7;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:calc(14px + env(safe-area-inset-top,0px)) max(4vw,16px,env(safe-area-inset-right,0px)) 14px max(4vw,16px,env(safe-area-inset-left,0px));pointer-events:none}
+header>*{pointer-events:auto}
+.brand{font:600 26px/1 "Cormorant Garamond",serif;letter-spacing:.01em;color:var(--ink);text-decoration:none}
+.cart{background:rgb(10 9 8 / .6);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;cursor:default}
+.intro{position:fixed;left:0;right:0;bottom:0;z-index:4;text-align:center;padding:0 16px calc(22px + env(safe-area-inset-bottom,0px));pointer-events:none;transition:opacity .5s}
+.intro h1{font:500 clamp(28px,3.6vw,46px)/1.05 "Cormorant Garamond",serif;margin:0 0 6px;letter-spacing:-.01em}
+.intro p{margin:0;color:var(--muted);font-size:15px}
+.zoomed .intro{opacity:0}
+.status{position:fixed;inset:auto 0 50% 0;text-align:center;color:var(--muted);font-size:14px;z-index:3;transition:opacity .6s;pointer-events:none}
+.panel{position:fixed;z-index:6;top:0;right:0;bottom:0;width:min(44vw,560px);overflow-y:auto;background:linear-gradient(to right,rgb(7 6 6 / .72),rgb(7 6 6 / .94) 18%);padding:calc(84px + env(safe-area-inset-top,0px)) max(4vw,16px,env(safe-area-inset-right,0px)) 32px 48px;transform:translateX(104%);transition:transform .8s cubic-bezier(.65,0,.2,1)}
+.zoomed .panel{transform:none;transition-delay:.35s}
+.nr{margin:0;color:var(--accent);font-size:14px;font-weight:600;letter-spacing:.02em}
+.panel h2{font:500 clamp(44px,5vw,64px)/1 "Cormorant Garamond",serif;margin:4px 0 6px;letter-spacing:-.015em}
+.fam{margin:0 0 18px;color:var(--muted)}
+.desc{margin:0 0 24px;max-width:46ch}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;padding:18px 0;border-block:1px solid var(--line)}
+.price b{font:600 44px/1 "Cormorant Garamond",serif;white-space:nowrap}
+.price span{color:var(--muted);font-size:14px;white-space:nowrap}
+.buy{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 26px}
+.btn{min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-weight:600;transition:background .2s,transform .1s}
+.btn:hover{background:rgb(255 255 255 / .06)}
+.btn:active{transform:scale(.98)}
+.btn.main{background:var(--light);color:#120f0d;border-color:var(--light)}
+.btn.main:hover{background:#fff}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin:0 0 26px}
+.specs div{padding:12px 0;border-bottom:1px solid var(--line)}
+.specs dt{color:var(--muted);font-size:13px}
+.specs dd{margin:2px 0 0;font-weight:500}
+.notes h3{font:500 26px/1.1 "Cormorant Garamond",serif;margin:0 0 10px}
+.notes ol{list-style:none;margin:0 0 22px;padding:0}
+.notes li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.notes li span{color:var(--accent);font-weight:600;font-size:14px}
+.pager{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.pager .btn{min-height:44px;padding:0 16px;font-weight:500}
+.small{color:var(--muted);font-size:13px;margin:18px 0 0}
+.toast{min-height:1.5em;margin:-14px 0 18px;color:var(--gold);font-size:14px}
+@media(max-width:760px),(orientation:portrait){
+.panel{top:auto;left:0;width:auto;height:56%;padding:22px max(5vw,16px) calc(28px + env(safe-area-inset-bottom,0px));transform:translateY(104%);background:rgb(7 6 6 / .96);border-top:1px solid var(--line);border-radius:18px 18px 0 0}
+.panel h2{font-size:44px}
+.price b{font-size:36px}
+}
+@media(prefers-reduced-motion:reduce){.cam,.panel{transition-duration:.01s}.glow,.spill,.shade{transition-duration:.2s}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="g-sheen" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".12" stop-color="#fff" stop-opacity=".3"/><stop offset=".2" stop-color="#fff" stop-opacity=".04"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/><stop offset=".86" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient>
+<linearGradient id="g-gold" x1="0" x2="1"><stop offset="0" stop-color="#7a5a24"/><stop offset=".35" stop-color="#f1d08a"/><stop offset=".55" stop-color="#c79a4a"/><stop offset="1" stop-color="#5e4318"/></linearGradient>
+<linearGradient id="g-silver" x1="0" x2="1"><stop offset="0" stop-color="#55595c"/><stop offset=".35" stop-color="#e4e6e6"/><stop offset=".6" stop-color="#9da2a4"/><stop offset="1" stop-color="#3c3f41"/></linearGradient>
+<linearGradient id="g-black" x1="0" x2="1"><stop offset="0" stop-color="#050404"/><stop offset=".4" stop-color="#3a3434"/><stop offset=".6" stop-color="#161313"/><stop offset="1" stop-color="#030303"/></linearGradient>
+<linearGradient id="g-wood" x1="0" x2="1"><stop offset="0" stop-color="#3b2414"/><stop offset=".4" stop-color="#a06b3e"/><stop offset=".65" stop-color="#6e4526"/><stop offset="1" stop-color="#2a180c"/></linearGradient>
+<linearGradient id="g-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+<linearGradient id="j-berg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4e7a2" stop-opacity=".8"/><stop offset="1" stop-color="#d9b84a"/></linearGradient>
+<linearGradient id="j-iris" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4dfea" stop-opacity=".7"/><stop offset="1" stop-color="#7f97ad"/></linearGradient>
+<linearGradient id="j-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3b8b8" stop-opacity=".75"/><stop offset="1" stop-color="#c25a63"/></linearGradient>
+<linearGradient id="j-oud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a473a"/><stop offset="1" stop-color="#1b1411"/></linearGradient>
+<linearGradient id="j-santal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c27e" stop-opacity=".85"/><stop offset="1" stop-color="#b8692a"/></linearGradient>
+</defs></svg>
+
+<div class="world" id="world">
+  <div class="cam" id="cam">
+    <canvas class="rock" id="rock" aria-hidden="true"></canvas>
+    <div id="niches"></div>
+  </div>
+  <div class="vignette"></div>
+  <p class="status" id="status">Die Felswand entsteht …</p>
+</div>
+
+<header>
+  <a class="brand" href="#">Kammerlicht</a>
+  <span class="cart" id="cart" aria-live="polite">Warenkorb: 0</span>
+</header>
+
+<div class="intro">
+  <h1>Fünf Düfte im Fels</h1>
+  <p>Tippe auf einen Flakon, um ihn zu beleuchten und näher heranzugehen.</p>
+</div>
+
+<aside class="panel" id="panel" aria-labelledby="p-name" tabindex="-1"></aside>
+
+<script>
+{
+const SCENTS = [
+  {id:"bergamotte", nr:"Nº 1", name:"Bergamotte", fam:"Zitrus · aromatisch", col:"#e9cf6a",
+   desc:"Hell und klar. Kalabrische Bergamotte über grünem Tee, getragen von weißem Moschus.",
+   price:128, dims:"11,8 × 6,2 × 3,6 cm", weight:"310 g", conc:"Eau de Parfum, 18 %", hours:"etwa 6 Stunden",
+   top:"Bergamotte, Zitronenzeste", heart:"Neroli, grüner Tee", base:"weißer Moschus, Vetiver",
+   svg:'<rect x="40" y="38" width="40" height="44" rx="3" fill="url(#g-gold)"/><rect x="49" y="80" width="22" height="16" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/><rect x="14" y="94" width="92" height="124" rx="9" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".3"/><rect x="20" y="116" width="80" height="96" rx="5" fill="url(#j-berg)"/><rect x="14" y="94" width="92" height="124" rx="9" fill="url(#g-sheen)"/><rect x="22" y="100" width="5" height="108" rx="2.5" fill="#fff" opacity=".35"/>'},
+  {id:"iris", nr:"Nº 2", name:"Iris", fam:"Pudrig · holzig", col:"#a9bdd0",
+   desc:"Kühl und pudrig. Iriswurzel und Veilchen, darunter Zedernholz und ein Hauch rosa Pfeffer.",
+   price:145, dims:"13,9 × 4,8 × 4,8 cm", weight:"290 g", conc:"Eau de Parfum, 20 %", hours:"etwa 8 Stunden",
+   top:"rosa Pfeffer, Karottensamen", heart:"Iriswurzel, Veilchen", base:"Moschus, Zedernholz",
+   svg:'<rect x="44" y="6" width="32" height="44" rx="4" fill="url(#g-silver)"/><rect x="51" y="48" width="18" height="14" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/><rect x="30" y="60" width="60" height="158" rx="16" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".3"/><rect x="35" y="82" width="50" height="130" rx="12" fill="url(#j-iris)"/><rect x="30" y="60" width="60" height="158" rx="16" fill="url(#g-sheen)"/><rect x="37" y="70" width="4" height="138" rx="2" fill="#fff" opacity=".38"/>'},
+  {id:"rose", nr:"Nº 3", name:"Rose", fam:"Blumig · fruchtig", col:"#e58a93",
+   desc:"Voll und warm. Damaszener Rose mit Litschi, auf Zedernholz und Patschuli.",
+   price:138, dims:"10,6 × 10,2 × 4,4 cm", weight:"340 g", conc:"Eau de Parfum, 19 %", hours:"etwa 8 Stunden",
+   top:"Litschi, rosa Grapefruit", heart:"Damaszener Rose, Pfingstrose", base:"Zedernholz, Patschuli",
+   svg:'<circle cx="60" cy="74" r="17" fill="url(#g-black)"/><rect x="51" y="88" width="18" height="16" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/><ellipse cx="60" cy="161" rx="52" ry="57" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".3"/><ellipse cx="60" cy="168" rx="45" ry="47" fill="url(#j-rose)"/><ellipse cx="60" cy="161" rx="52" ry="57" fill="url(#g-sheen)"/><path d="M24 140 Q22 165 30 190" stroke="#fff" stroke-opacity=".4" stroke-width="4" fill="none" stroke-linecap="round"/>'},
+  {id:"adlerholz", nr:"Nº 4", name:"Adlerholz", fam:"Holzig · rauchig", col:"#c9a27e",
+   desc:"Dunkel und rauchig. Adlerholz, Leder und Weihrauch, angezündet mit Safran.",
+   price:165, dims:"10,8 × 10,4 × 4,0 cm", weight:"360 g", conc:"Eau de Parfum, 22 %", hours:"etwa 10 Stunden",
+   top:"Safran, schwarzer Pfeffer", heart:"Leder, Weihrauch", base:"Adlerholz, Labdanum",
+   svg:'<rect x="32" y="52" width="56" height="50" rx="2" fill="url(#g-wood)"/><rect x="50" y="100" width="20" height="14" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/><rect x="8" y="112" width="104" height="106" rx="4" fill="#120e0d" fill-opacity=".85" stroke="#fff" stroke-opacity=".22"/><rect x="14" y="124" width="92" height="88" rx="2" fill="url(#j-oud)"/><rect x="8" y="112" width="104" height="106" rx="4" fill="url(#g-sheen)"/><rect x="15" y="118" width="5" height="94" rx="2.5" fill="#fff" opacity=".22"/>'},
+  {id:"sandelholz", nr:"Nº 5", name:"Sandelholz", fam:"Holzig · cremig", col:"#e3a865",
+   desc:"Weich und cremig. Sandelholz und Tonkabohne, geöffnet mit Kardamom und Feige.",
+   price:142, dims:"12,6 × 8,8 × 4,2 cm", weight:"330 g", conc:"Eau de Parfum, 20 %", hours:"etwa 9 Stunden",
+   top:"Kardamom, Feige", heart:"Jasmin, Milchakkord", base:"Sandelholz, Tonkabohne",
+   svg:'<rect x="43" y="40" width="34" height="40" rx="17" fill="url(#g-wood)"/><rect x="50" y="78" width="20" height="16" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".25"/><path d="M50 92 L70 92 Q104 104 104 140 L104 206 Q104 218 92 218 L28 218 Q16 218 16 206 L16 140 Q16 104 50 92 Z" fill="url(#g-glass)" stroke="#fff" stroke-opacity=".3"/><path d="M24 136 Q26 112 52 104 L68 104 Q94 112 96 136 L96 204 Q96 212 88 212 L32 212 Q24 212 24 204 Z" fill="url(#j-santal)"/><path d="M50 92 L70 92 Q104 104 104 140 L104 206 Q104 218 92 218 L28 218 Q16 218 16 206 L16 140 Q16 104 50 92 Z" fill="url(#g-sheen)"/><rect x="23" y="128" width="5" height="80" rx="2.5" fill="#fff" opacity=".35"/>'}
+];
+const eur = (n) => n.toLocaleString("de-DE", {style:"currency", currency:"EUR", maximumFractionDigits:0});
+const world = document.getElementById("world"), cam = document.getElementById("cam"), rockCv = document.getElementById("rock");
+const box = document.getElementById("niches"), panel = document.getElementById("panel"), statusEl = document.getElementById("status");
+let W = 0, H = 0, wide = true, rects = [], active = -1, zoomed = false, cartCount = 0;
+
+/* niches and their light spill */
+box.innerHTML = SCENTS.map((s, i) => `<div class="spill" data-i="${i}"></div><button class="niche" type="button" data-i="${i}" aria-label="${s.nr} ${s.name} ansehen"><span class="glow"></span><span class="floor"></span><span class="bottle"><svg viewBox="0 0 120 220" aria-hidden="true">${s.svg}</svg><span class="shade"></span></span></button>`).join("");
+const niches = [...box.querySelectorAll(".niche")], spills = [...box.querySelectorAll(".spill")];
+
+function layout() {
+  W = world.clientWidth; H = world.clientHeight; wide = W / H > 0.95;
+  rects = [];
+  if (wide) {
+    const nw = Math.min(W * 0.125, H * 0.58 / 2.05), nh = nw * 2.05, gap = nw * 0.45;
+    const x0 = (W - (5 * nw + 4 * gap)) / 2, y = H * 0.47 - nh / 2;
+    for (let i = 0; i < 5; i++) rects.push({x: x0 + i * (nw + gap), y, w: nw, h: nh});
+  } else {
+    const nw = Math.min(W * 0.24, H * 0.31 / 2.05), nh = nw * 2.05, gap = nw * 0.32, rg = nw * 0.42;
+    const top = H * 0.44 - (2 * nh + rg) / 2;
+    const r1 = (W - (3 * nw + 2 * gap)) / 2, r2 = (W - (2 * nw + gap)) / 2;
+    for (let i = 0; i < 3; i++) rects.push({x: r1 + i * (nw + gap), y: top, w: nw, h: nh});
+    for (let i = 0; i < 2; i++) rects.push({x: r2 + i * (nw + gap), y: top + nh + rg, w: nw, h: nh});
+  }
+  rects.forEach((r, i) => {
+    Object.assign(niches[i].style, {left: r.x + "px", top: r.y + "px", width: r.w + "px", height: r.h + "px"});
+    Object.assign(spills[i].style, {left: r.x - r.w * 1.1 + "px", top: r.y - r.h * 0.35 + "px", width: r.w * 3.2 + "px", height: r.h * 1.7 + "px"});
+  });
+}
+
+/* the rock: a height field of warped noise (bulges), stretched ridged noise (the strata) and grain,
+   the niches carved into it, then lit from the upper left */
+const SEED = 1337;
+function hs(x, y) { let n = Math.imul(x, 73856093) ^ Math.imul(y, 19349663) ^ SEED; n = Math.imul(n ^ (n >>> 13), 1274126177); n ^= n >>> 16; return (n >>> 0) / 4294967296; }
+function vn(x, y) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const a = hs(xi, yi), b = hs(xi + 1, yi), c = hs(xi, yi + 1), d = hs(xi + 1, yi + 1);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+function fbm(x, y, o) { let s = 0, a = .5, f = 1, t = 0; for (let i = 0; i < o; i++) { s += a * vn(x * f, y * f); t += a; a *= .5; f *= 2.03; } return s / t; }
+function ridge(x, y, o) { let s = 0, a = .5, f = 1, t = 0; for (let i = 0; i < o; i++) { const r = 1 - Math.abs(2 * vn(x * f + 11.3, y * f) - 1); s += a * r * r; t += a; a *= .5; f *= 2.1; } return s / t; }
+function carve(X, Y) {
+  let c = 0;
+  for (const r of rects) {
+    const m = 10, cx = r.x + r.w / 2, rad = r.w / 2, cy = r.y + rad;
+    if (X < r.x - m || X > r.x + r.w + m || Y < r.y - m || Y > r.y + r.h + m) continue;
+    const ax = Math.abs(X - cx);
+    const d = Y < cy ? Math.hypot(ax, Y - cy) - rad : Math.max(ax - rad, Y - (r.y + r.h));
+    const e = 7, t = Math.min(1, Math.max(0, (e - d) / (2 * e)));
+    c = Math.max(c, t * t * (3 - 2 * t));
+  }
+  return c;
+}
+function paintRock() {
+  const k = Math.min(window.devicePixelRatio || 1, 1.6, Math.sqrt(1100000 / (W * H)));
+  const w = Math.round(W * k), h = Math.round(H * k);
+  rockCv.width = w; rockCv.height = h;
+  const hf = new Float32Array(w * h);
+  for (let py = 0; py < h; py++) {
+    for (let px = 0; px < w; px++) {
+      const X = px / k, Y = py / k, u = X / 230, v = Y / 230;
+      const wx = u + .4 * fbm(u * .7 + 3.1, v * .7, 3), wy = v + .4 * fbm(u * .7, v * .7 + 7.7, 3);
+      const big = fbm(wx * 1.2, wy * 1.2, 4);
+      const strata = ridge(wx * 1.5 + big, wy * 6 + big * 1.8, 4);
+      const grain = fbm(u * 11, v * 11, 2);
+      hf[py * w + px] = .55 * big + .33 * strata + .07 * grain - .85 * carve(X, Y);
+    }
+  }
+  const img = rockCv.getContext("2d").createImageData(w, h), d = img.data;
+  const G = 95 * k / 2, L = [-.45, -.72, .53], ll = Math.hypot(...L);
+  const lx = L[0] / ll, ly = L[1] / ll, lz = L[2] / ll;
+  for (let py = 0; py < h; py++) {
+    for (let px = 0; px < w; px++) {
+      const i = py * w + px;
+      const hl = hf[i - (px > 0 ? 1 : 0)], hr = hf[i + (px < w - 1 ? 1 : 0)];
+      const hu = hf[i - (py > 0 ? w : 0)], hd = hf[i + (py < h - 1 ? w : 0)];
+      const nx = (hl - hr) * G, ny = (hu - hd) * G, nl = Math.hypot(nx, ny, 1);
+      const diff = Math.max(0, (nx * lx + ny * ly + lz) / nl);
+      const ht = hf[i];
+      const ao = Math.min(1, Math.max(.25, .45 + .75 * ht));
+      let g = (3 + diff * diff * 40 + Math.pow(diff, 16) * 26) * ao;
+      if (ht < -.2) g *= .35;
+      const j = i * 4;
+      d[j] = g * 1.05; d[j + 1] = g; d[j + 2] = g * .93; d[j + 3] = 255;
+    }
+  }
+  rockCv.getContext("2d").putImageData(img, 0, 0);
+  statusEl.style.opacity = 0;
+}
+
+function camTo(i) {
+  if (i < 0) { cam.style.transform = "none"; return; }
+  const r = rects[i];
+  const area = wide ? {x: 0, y: 70, w: W - Math.min(W * .44, 560), h: H - 70} : {x: 0, y: 64, w: W, h: H * .44 - 64};
+  const s = Math.min(area.w * .62 / r.w, area.h * .86 / r.h);
+  let tx = area.x + area.w / 2 - s * (r.x + r.w / 2), ty = area.y + area.h / 2 - s * (r.y + r.h / 2);
+  /* keep rock on every edge the details do not cover */
+  if (wide) { tx = Math.min(0, tx); ty = Math.min(0, Math.max(H - s * H, ty)); }
+  else { tx = Math.min(0, Math.max(W - s * W, tx)); ty = Math.min(0, ty); }
+  cam.style.transform = `translate(${tx}px,${ty}px) scale(${s})`;
+}
+
+function light(i) {
+  niches.forEach((n, j) => n.classList.toggle("on", j === i));
+  spills.forEach((n, j) => n.classList.toggle("on", j === i));
+}
+
+function fill(i) {
+  const s = SCENTS[i];
+  panel.style.setProperty("--accent", s.col);
+  panel.innerHTML = `
+    <p class="nr">${s.nr}</p>
+    <h2 id="p-name">${s.name}</h2>
+    <p class="fam">${s.fam}</p>
+    <p class="desc">${s.desc}</p>
+    <div class="price"><b>${eur(s.price)}</b><span>50 ml · ${eur(s.price * 2)} / 100 ml</span></div>
+    <div class="buy">
+      <button class="btn main" type="button" data-add="${s.name} 50 ml">In den Warenkorb</button>
+      <button class="btn" type="button" data-add="Probe ${s.name} 2 ml">Probe 2 ml · 4 €</button>
+    </div>
+    <p class="toast" id="toast" role="status"></p>
+    <dl class="specs">
+      <div><dt>Inhalt</dt><dd>50 ml</dd></div>
+      <div><dt>Konzentration</dt><dd>${s.conc}</dd></div>
+      <div><dt>Flakon (H × B × T)</dt><dd>${s.dims}</dd></div>
+      <div><dt>Gewicht mit Flakon</dt><dd>${s.weight}</dd></div>
+      <div><dt>Haltbarkeit auf der Haut</dt><dd>${s.hours}</dd></div>
+      <div><dt>Versand</dt><dd>2 bis 3 Werktage</dd></div>
+    </dl>
+    <div class="notes"><h3>Duftnoten</h3><ol>
+      <li><span>Kopfnote</span>${s.top}</li>
+      <li><span>Herznote</span>${s.heart}</li>
+      <li><span>Basisnote</span>${s.base}</li>
+    </ol></div>
+    <div class="pager">
+      <button class="btn" type="button" data-go="-1">‹ ${SCENTS[(i + 4) % 5].name}</button>
+      <button class="btn" type="button" data-close>Zurück zur Wand</button>
+      <button class="btn" type="button" data-go="1">${SCENTS[(i + 1) % 5].name} ›</button>
+    </div>
+    <p class="small">Beispielangaben: Preise, Maße und Noten sind Platzhalter für die echten Produktdaten.</p>`;
+  panel.scrollTop = 0;
+}
+
+let timer = 0;
+function open(i, instant) {
+  clearTimeout(timer);
+  active = i; light(i); fill(i);
+  try { history.replaceState(null, "", "#" + SCENTS[i].id); } catch (e) {}
+  const go = () => { zoomed = true; document.body.classList.add("zoomed"); camTo(i); setTimeout(() => panel.focus({preventScroll: true}), 900); };
+  if (zoomed || instant) go(); else timer = setTimeout(go, 550);
+}
+function close() {
+  clearTimeout(timer);
+  zoomed = false; document.body.classList.remove("zoomed"); camTo(-1);
+  try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+  if (active >= 0) niches[active].focus({preventScroll: true});
+}
+
+niches.forEach((n, i) => n.addEventListener("click", (e) => { e.stopPropagation(); if (zoomed && active === i) return; open(i); }));
+world.addEventListener("click", () => { if (zoomed) close(); });
+panel.addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.go) open((active + Number(b.dataset.go) + 5) % 5);
+  else if (b.hasAttribute("data-close")) close();
+  else if (b.dataset.add) {
+    cartCount++;
+    document.getElementById("cart").textContent = "Warenkorb: " + cartCount;
+    document.getElementById("toast").textContent = b.dataset.add + " liegt im Warenkorb.";
+  }
+});
+document.addEventListener("keydown", (e) => {
+  if (!zoomed) return;
+  if (e.key === "Escape") close();
+  if (e.key === "ArrowRight") open((active + 1) % 5);
+  if (e.key === "ArrowLeft") open((active + 4) % 5);
+});
+
+let lastW = 0, lastH = 0, rt = 0;
+function rebuild() {
+  layout();
+  if (Math.abs(W - lastW) > 40 || Math.abs(H - lastH) > 120) { lastW = W; lastH = H; statusEl.style.opacity = 1; setTimeout(paintRock, 30); }
+  cam.style.transition = "none"; camTo(zoomed ? active : -1); cam.offsetWidth; cam.style.transition = "";
+}
+const ro = new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(rebuild, 200); });
+layout(); lastW = W; lastH = H;
+requestAnimationFrame(() => setTimeout(() => {
+  paintRock();
+  const hit = SCENTS.findIndex((s) => "#" + s.id === location.hash);
+  if (hit >= 0) open(hit, true);
+  ro.observe(world);
+}, 30));
+}
+</script>

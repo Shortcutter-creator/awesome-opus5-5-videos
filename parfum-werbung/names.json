@@ -1,0 +1,11 @@
+{
+  "name": "Kammerlicht",
+  "trade": "Parfüm",
+  "searched": true,
+  "queries": [
+    { "query": "\"Orsaly\" parfum", "result": "zu nah an D'Orsay (Pariser Parfumhaus): verworfen" },
+    { "query": "\"Vesperhain\" Parfum", "result": "kein Treffer, aber viele Düfte namens Vesper: verworfen" },
+    { "query": "\"Sorrevin\" perfume OR parfum", "result": "kein Treffer, nah an der Marke Sorvella: verworfen" },
+    { "query": "\"Kammerlicht\" Parfum", "result": "kein Parfum und keine Marke dieses Namens in den ersten Treffern: genommen" }
+  ]
+}
