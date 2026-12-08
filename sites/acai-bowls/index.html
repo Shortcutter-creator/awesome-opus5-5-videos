@@ -107,7 +107,7 @@ main > section{position:relative;min-height:100svh;display:flex;align-items:cent
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
   linear-gradient(90deg, rgba(28,10,34,.86) 0%, rgba(42,15,51,.62) 38%, rgba(42,15,51,.1) 68%, transparent 82%),
   linear-gradient(0deg, rgba(28,10,34,.55) 0%, transparent 40%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:40px}
+.hero .wrap{display:block}
 .hero .eyebrow{color:var(--banana)}
 .hero h1{margin:18px 0 22px;max-width:11.5ch;text-wrap:balance}
 .hero h1 em{color:var(--orchid);font-weight:500}
@@ -116,11 +116,6 @@ main > section{position:relative;min-height:100svh;display:flex;align-items:cent
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;list-style:none}
 .facts li{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:rgba(246,239,228,.12);border:1px solid rgba(246,239,228,.22);font-size:14px;font-weight:600;backdrop-filter:blur(6px)}
 .facts i{width:8px;height:8px;border-radius:50%;flex:none}
-.video-toggle{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px 0 6px;border-radius:999px;border:1px solid rgba(246,239,228,.3);background:rgba(28,10,34,.35);color:var(--cream);cursor:pointer;font-weight:600;font-size:14px;backdrop-filter:blur(8px);transition:background .2s, transform .2s var(--ease)}
-.video-toggle:hover{background:rgba(28,10,34,.55)}
-.video-toggle:active{transform:scale(.97)}
-.video-toggle .ico{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:var(--acai)}
-.video-toggle svg{width:14px;height:14px}
 [data-enter] > *{opacity:0;transform:translateY(22px);animation:enter .9s var(--ease) forwards}
 [data-enter] > *:nth-child(2){animation-delay:.1s}[data-enter] > *:nth-child(3){animation-delay:.2s}[data-enter] > *:nth-child(4){animation-delay:.3s}[data-enter] > *:nth-child(5){animation-delay:.4s}[data-enter] > *:nth-child(6){animation-delay:.5s}
 @keyframes enter{to{opacity:1;transform:none}}
@@ -275,8 +270,7 @@ footer ul a:hover{color:var(--cream)}
   .nav.open .nav-links{display:flex;position:fixed;inset:76px 12px auto;flex-direction:column;padding:12px;border-radius:var(--r-l);background:var(--cream);box-shadow:var(--shadow)}
   .nav.open .nav-links a{min-height:52px;font-size:18px}
   .hero .wrap{grid-template-columns:1fr}
-  .video-toggle{justify-self:start}
-  .process{grid-template-columns:1fr;max-width:520px}
+    .process{grid-template-columns:1fr;max-width:520px}
   .process figure{aspect-ratio:16/10}
   .sec-head{grid-template-columns:1fr}
   footer .wrap{grid-template-columns:1fr 1fr}
@@ -354,10 +348,6 @@ footer ul a:hover{color:var(--cream)}
           <li><i style="background:var(--mint)"></i>Jede Bowl vegan möglich</li>
         </ul>
       </div>
-      <button class="video-toggle" id="videoToggle" aria-pressed="false" data-enter>
-        <span class="ico"><svg id="vIcon" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2" y="1.5" width="3.4" height="11" rx="1"/><rect x="8.6" y="1.5" width="3.4" height="11" rx="1"/></svg></span>
-        <span id="vLabel">Video pausieren</span>
-      </button>
     </div>
   </section>
 
@@ -558,19 +548,13 @@ footer ul a:hover{color:var(--cream)}
   const $ = s => document.querySelector(s);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Video ---------- */
-  const vids = [...document.querySelectorAll('.bgv')], vt = $('#videoToggle');
-  const onScreen = new Set();
-  let userPaused = false;
-  const sync = () => vids.forEach(x => { if (!userPaused && onScreen.has(x)) x.play().catch(()=>{}); else x.pause(); });
-  const vio = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? onScreen.add(e.target) : onScreen.delete(e.target)); sync(); });
-  vids.forEach(x => vio.observe(x));
-  const pauseIcon = '<rect x="2" y="1.5" width="3.4" height="11" rx="1"/><rect x="8.6" y="1.5" width="3.4" height="11" rx="1"/>';
-  const playIcon = '<path d="M3 1.8v10.4c0 .6.7 1 1.2.7l8.2-5.2c.5-.3.5-1 0-1.4L4.2 1.1C3.7.8 3 1.2 3 1.8z"/>';
-  const setV = playing => { $('#vIcon').innerHTML = playing ? pauseIcon : playIcon; $('#vLabel').textContent = playing ? 'Video pausieren' : 'Video abspielen'; vt.setAttribute('aria-pressed', String(!playing)); };
-  if (reduce) { userPaused = true; vids.forEach(x => { x.removeAttribute('autoplay'); x.pause(); }); setV(false); }
-  vt.addEventListener('click', () => { userPaused = !userPaused; setV(!userPaused); sync(); });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) vids.forEach(x => x.pause()); else sync(); });
+  /* ---------- Video: läuft immer, in Dauerschleife ---------- */
+  const vids = [...document.querySelectorAll('.bgv')];
+  const playAll = () => vids.forEach(x => { x.loop = true; x.muted = true; if (x.paused) x.play().catch(()=>{}); });
+  vids.forEach(x => { x.addEventListener('ended', () => { x.currentTime = 0; x.play().catch(()=>{}); }); x.addEventListener('pause', () => { if (!document.hidden) x.play().catch(()=>{}); }); });
+  playAll();
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) playAll(); });
+  ['touchstart','pointerdown','scroll'].forEach(ev => addEventListener(ev, playAll, { once:true, passive:true }));
 
   /* ---------- Mobile bar: erst nach dem Hero ---------- */
   const mbar = document.querySelector('.mbar');
