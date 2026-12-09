@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "place",
+ "category": "Açaí-Bowls",
+ "primary": "Bowl bestellen",
+ "rounds": 3,
+ "start": "2026-12-09T11:07:24.033Z",
+ "by": "gate.mjs --start"
+}

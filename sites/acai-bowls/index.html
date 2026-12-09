@@ -40,7 +40,7 @@
   :root[data-type="place"] main > .hero--place > .hero__bg { top: 0; bottom: 0; height: 100%; }
   :root[data-type="place"] main > .hero--place > .wrap > .hero-text { display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; }
   :root[data-type="place"] main > .hero--place .hero__text {
-    display: flex; flex-direction: column; gap: var(--s-5); width: min(560px, 50%);
+    display: flex; flex-direction: column; gap: var(--s-5); width: calc(50% - var(--gutter) / 2);
     background: var(--p-bg); padding: var(--s-7); border-radius: var(--r-lg);
   }
   :root[data-type="place"] main > .hero--place .hero__text > * { grid-column: auto; }
@@ -49,10 +49,39 @@
 
 .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); }
 .rows__value { display: inline-flex; align-items: center; gap: var(--s-3); font-variant-numeric: tabular-nums; }
-.section-head > p.type-moment, .type-moment { margin: 0; font: var(--display-weight) clamp(40px, 5.4vw, 80px)/1.04 var(--font-display); letter-spacing: -.03em; font-variation-settings: var(--display-axes); }
+.section-head > .type-moment, .type-moment { margin: 0; font: var(--display-weight) clamp(36px, 4.4vw, 64px)/1.06 var(--font-display); letter-spacing: -.03em; font-variation-settings: var(--display-axes); }
 .type-moment a { color: inherit; text-decoration: none; }
-.visit__cols { grid-template-columns: minmax(0, 1fr); }
-.type-moment a { display: block; }
+.besuch__info, .bauen__form, .order { display: grid; gap: var(--s-5); align-content: start; }
+.besuch__info > .section-head, .bauen__form > .section-head { margin-bottom: 0; }
+.type-moment a { display: inline-block; }
+.visit__cols { column-gap: var(--s-5); }
+#besuch .rows > li { padding-block: 10px; }
+.besuch__photo, #bestellen .pl-photo { align-self: stretch; }
+.besuch__photo > img, #bestellen .pl-photo > img { width: 100%; height: 100%; max-height: none; aspect-ratio: auto; object-fit: cover; }
+@media (min-width: 1024px) { #bestellen .pl-photo { min-block-size: min(620px, 68svh); } }
+/* tablet and phone: the long sections take two screens, the words on the first, the picture on the second */
+@media (max-width: 639px) {
+  :is(#besuch, #bauen) { --hm: 2; }
+  .besuch__photo > img { height: auto; aspect-ratio: 16 / 9; }
+  .bauen__stage .bowl-stage { max-inline-size: 320px; margin-inline: auto; }
+  #bestellen .pl-photo > img { height: 100%; aspect-ratio: auto; min-block-size: 60svh; }
+}
+@media (min-width: 640px) and (max-width: 1023px) { #bestellen .pl-photo > img { height: auto; aspect-ratio: 16 / 9; } }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #bauen { --h: 2 !important; }
+  #bauen > .wrap { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); row-gap: var(--s-7); }
+  #bauen > .wrap > * { grid-column: 1 / -1; min-block-size: 0; }
+  .bauen__stage { align-self: center; }
+  .bauen__stage .bowl-stage { max-inline-size: min(100%, 440px); margin-inline: auto; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  :is(#besuch, #bauen) { --h: 2 !important; }
+  :is(#besuch, #bauen) > .wrap { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); row-gap: calc(var(--padt) + var(--padb) + var(--bar)); }
+  :is(#besuch, #bauen) > .wrap > * { grid-column: 1 / -1; min-block-size: 0; }
+  .besuch__photo > img { height: auto; aspect-ratio: 4 / 3; }
+  .bauen__stage { align-self: center; }
+  .bauen__stage .bowl-stage { max-inline-size: min(100%, 560px); margin-inline: auto; }
+}
 .visit .link { display: inline-flex; align-items: center; min-block-size: 44px; }
 .form__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
 @media (max-width: 639px) { .form__row { grid-template-columns: minmax(0, 1fr); } }
@@ -84,10 +113,10 @@
 .chip[aria-pressed="true"] em { color: inherit; }
 .chip:focus-visible { outline: 2px solid var(--p-accent); outline-offset: 2px; }
 .chip:disabled { opacity: .45; cursor: not-allowed; }
-.steps { display: grid; gap: var(--s-4); align-content: start; }
+.steps { display: grid; gap: var(--s-3); align-content: start; }
 .step__label { margin: 0 0 var(--s-2); font-weight: 600; }
 .step__label span { font-weight: 400; color: var(--muted); margin-inline-start: 8px; }
-@media (max-width: 1023px) { .bowl-stage { max-inline-size: 300px; margin-inline: auto; } #karte .rows > li { padding-block: var(--s-3); } }
+#bestellen .order > .section-head { margin-bottom: 0; }
 .builder-total { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-4); flex-wrap: wrap; }
 .builder-total strong { font: var(--display-weight) 32px/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
 .pop { animation: pop .32s cubic-bezier(.23, 1, .32, 1) both; transform-box: fill-box; transform-origin: center; }
@@ -132,10 +161,10 @@
         <a class="nav__link" href="#karte">Bowls <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu">
           <div class="wrap grid">
-            <a class="menu-card span-3" href="#karte"><div class="panel"><img class="frame__img" src="media/spoon-800.jpg" alt="Löffel in einer Açaí-Bowl mit Erdbeeren und Granola" loading="lazy"></div><span class="t-card">Classic Roxo</span><span class="t-small muted">Banane, Beeren, Granola, Honig. 8,90 €</span></a>
-            <a class="menu-card span-3" href="#karte"><div class="panel"><img class="frame__img" src="media/dress-800.jpg" alt="Bowl von oben, während Toppings gelegt werden" loading="lazy"></div><span class="t-card">Tropical Morning</span><span class="t-small muted">Mango, Maracuja, Kokos. 9,90 €</span></a>
-            <a class="menu-card span-3" href="#bauen"><div class="panel"><img class="frame__img" src="media/top-800.jpg" alt="Frisches Obst wird auf die Bowl gelegt" loading="lazy"></div><span class="t-card">Eigene Bowl</span><span class="t-small muted">Größe, Basis, sechs Toppings. ab 7,90 €</span></a>
-            <a class="menu-card span-3" href="#acai"><div class="panel"><img class="frame__img" src="media/pour-800.jpg" alt="Gefrorenes Açaí wird in die Schale gegeben" loading="lazy"></div><span class="t-card">Unser Açaí</span><span class="t-small muted">Ohne Zucker, in drei Minuten fertig</span></a>
+            <a class="menu-card span-3" href="#karte"><div class="panel"><img class="frame__img" src="media/spoon-560.jpg" width="560" height="315" alt="Löffel in einer Açaí-Bowl mit Erdbeeren und Granola" loading="lazy"></div><span class="t-card">Classic Roxo</span><span class="t-small muted">Banane, Beeren, Granola, Honig. 8,90 €</span></a>
+            <a class="menu-card span-3" href="#karte"><div class="panel"><img class="frame__img" src="media/dress-560.jpg" width="560" height="315" alt="Bowl von oben, während Toppings gelegt werden" loading="lazy"></div><span class="t-card">Tropical Morning</span><span class="t-small muted">Mango, Maracuja, Kokos. 9,90 €</span></a>
+            <a class="menu-card span-3" href="#bauen"><div class="panel"><img class="frame__img" src="media/top-560.jpg" width="560" height="315" alt="Frisches Obst wird auf die Bowl gelegt" loading="lazy"></div><span class="t-card">Eigene Bowl</span><span class="t-small muted">Größe, Basis, sechs Toppings. ab 7,90 €</span></a>
+            <a class="menu-card span-3" href="#acai"><div class="panel"><img class="frame__img" src="media/pour-560.jpg" width="560" height="315" alt="Gefrorenes Açaí wird in die Schale gegeben" loading="lazy"></div><span class="t-card">Unser Açaí</span><span class="t-small muted">Ohne Zucker, in drei Minuten fertig</span></a>
           </div>
         </div>
       </div>
@@ -159,8 +188,8 @@
     </video>
     <div class="wrap" id="inhalt"><div class="hero-text">
       <div class="hero__text">
-        <h1 id="hero-h">Açaí-Bowls zum Mitnehmen in Hamburg-Ottensen</h1>
-        <p class="hero__lead">Gefrorenes Açaí, frisch geschnittenes Obst und Granola. Vier Bowls ab 8,90 €, an der Theke fertig in drei Minuten.</p>
+        <h1 id="hero-h">Açaí-Bowls in Hamburg-Ottensen</h1>
+        <p class="hero__lead">Gefrorenes Açaí, frisches Obst und Granola zum Mitnehmen. Vier Bowls ab 8,90 €, an der Theke fertig in drei Minuten.</p>
         <div class="btn-row">
           <a class="btn btn--primary" href="#bestellen">Bowl bestellen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
           <a class="btn btn--secondary" href="#bauen">Eigene Bowl bauen</a>
@@ -169,47 +198,28 @@
     </div></div>
   </section>
 
-  <section class="section" id="besuch" data-place="visit" aria-labelledby="besuch-h" style="--h: 1; --hm: 2">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="besuch-h">Die Theke an der Ottenser Hauptstraße</h2>
-        <p class="type-moment"><a href="https://www.openstreetmap.org/search?query=Ottenser%20Hauptstra%C3%9Fe%20Hamburg">Ottenser Hauptstraße, Ottensen</a></p>
-      </div>
-      <div class="grid grid--top">
-        <div class="visit span-6">
-          <div class="visit__head"><h3>Öffnungszeiten der Theke</h3></div>
+  <section class="section" id="besuch" data-place="visit" aria-labelledby="besuch-h" style="--h: 1">
+    <div class="wrap grid grid--top" id="karte">
+      <div class="span-6 besuch__info">
+        <div class="section-head">
+          <h2 id="besuch-h">Vier Bowls an der Theke in Ottensen</h2>
+          <p class="type-moment"><a href="https://www.openstreetmap.org/search?query=Ottenser%20Hauptstra%C3%9Fe%20Hamburg">Ottenser Hauptstraße,<br>Ottensen</a></p>
+        </div>
+        <div class="visit">
           <div class="visit__cols">
             <div class="visit__col">
-              <p class="t-label">Theke</p>
-              <dl class="hours" data-tz="Europe/Berlin" data-assumed>
-                <dt>Mo bis Fr</dt><dd>8 bis 19 Uhr</dd>
-                <dt>Samstag</dt><dd>9 bis 19 Uhr</dd>
-                <dt>Sonntag</dt><dd>10 bis 18 Uhr</dd>
-              </dl>
+              <p class="t-label">Öffnungszeiten</p>
+              <dl class="hours" data-tz="Europe/Berlin" data-assumed><dt>Mo bis Fr</dt><dd>8 bis 19 Uhr</dd><dt>Sa</dt><dd>9 bis 19 Uhr</dd><dt>So</dt><dd>10 bis 18 Uhr</dd></dl>
             </div>
             <div class="visit__col">
               <p class="t-label">Abholen</p>
-              <address class="visit__address">Ottenser Hauptstraße, Ottensen</address>
-              <p>Online bestellt liegt deine Bowl zur gewählten Zeit bereit. Bezahlt wird an der Theke.</p>
-              <p><a class="link" href="https://www.openstreetmap.org/search?query=Ottenser%20Hauptstra%C3%9Fe%20Hamburg">Route zur Theke</a></p>
+              <p>Vorbestellt liegt deine Bowl bereit, bezahlt wird an der Theke.</p>
             </div>
           </div>
         </div>
-        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.7778"><img src="media/table.jpg" srcset="media/table-800.jpg 720w, media/table.jpg 1280w" sizes="(min-width: 1024px) 50vw, 100vw" alt="Zwei Açaí-Bowls auf einem hellen Tisch" width="1280" height="720" loading="lazy"></figure>
+        <ul class="rows" id="menuList" aria-label="Bowls, je 400 ml"></ul>
       </div>
-    </div>
-  </section>
-
-  <section class="section ground-surface" id="karte" aria-labelledby="karte-h" style="--h: 1; --hm: 2">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="karte-h">Vier Bowls auf der Karte</h2>
-        <p>Jede Bowl ist Regular mit 400 ml. Large kostet 2,50 € mehr, Açaí-Mango als Basis 0,50 €.</p>
-      </div>
-      <div class="grid grid--top">
-        <ul class="rows span-6" id="menuList" aria-label="Bowls"></ul>
-        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.7778"><img src="media/spoon.jpg" srcset="media/spoon-800.jpg 720w, media/spoon.jpg 1280w" sizes="(min-width: 1024px) 50vw, 100vw" alt="Ein Löffel nimmt Açaí mit Erdbeere und Granola auf" width="1280" height="720" loading="lazy"</figure>
-      </div>
+      <figure class="pl-photo pl-photo--end besuch__photo span-6 start-7"><img src="media/spoon.jpg" alt="Ein Löffel nimmt Açaí mit Erdbeere und Granola auf" width="1280" height="720" loading="lazy"></figure>
     </div>
   </section>
 
@@ -220,14 +230,14 @@
     </div>
   </section>
 
-  <section class="section" id="bauen" aria-labelledby="bauen-h" style="--h: 1; --hm: 2">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="bauen-h">Deine eigene Bowl im Baukasten</h2>
-        <p>Drei Toppings sind im Preis, jedes weitere kostet 0,70 €.</p>
-      </div>
-      <div class="grid grid--top">
-        <div class="steps span-6" id="builder">
+  <section class="section" id="bauen" aria-labelledby="bauen-h" style="--h: 1">
+    <div class="wrap grid grid--top">
+      <div class="span-6 bauen__form">
+        <div class="section-head">
+          <h2 id="bauen-h">Deine eigene Bowl im Baukasten</h2>
+          <p>Drei Toppings sind im Preis, jedes weitere kostet 0,70 €.</p>
+        </div>
+        <div class="steps" id="builder">
           <div class="step"><p class="step__label" id="l-size">Größe</p><div class="choices choices--3" id="cSize" role="group" aria-labelledby="l-size"></div></div>
           <div class="step"><p class="step__label" id="l-base">Basis</p><div class="choices choices--3" id="cBase" role="group" aria-labelledby="l-base"></div></div>
           <div class="step"><p class="step__label" id="l-top">Toppings <span id="tCount">3 von 6</span></p><div class="choices choices--5" id="cTop" role="group" aria-labelledby="l-top"></div></div>
@@ -235,8 +245,9 @@
           <div class="builder-total" aria-live="polite"><span id="bSummary"></span><strong id="bPrice">9,90 €</strong></div>
           <div class="btn-row"><button type="button" class="btn btn--primary" id="addCustom">Bowl in die Bestellung legen</button></div>
         </div>
-        <div class="span-6 start-7">
-          <div class="bowl-stage">
+      </div>
+      <div class="span-6 start-7 bauen__stage">
+        <div class="bowl-stage">
             <svg id="bowl" viewBox="0 0 400 400" role="img" aria-label="Vorschau deiner Bowl von oben">
               <defs>
                 <radialGradient id="rimG" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#FFFCF6"/><stop offset=".85" stop-color="#F1E8DA"/><stop offset="1" stop-color="#E2D3BC"/></radialGradient>
@@ -254,20 +265,18 @@
               <g id="drizzle" clip-path="url(#inside)"></g>
               <circle cx="200" cy="200" r="150" fill="url(#shade)" pointer-events="none"/>
             </svg>
-          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section ground-surface" id="bestellen" aria-labelledby="bestellen-h" style="--h: 1; --hm: 2" tabindex="-1">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="bestellen-h">Bowls vorbestellen und abholen</h2>
-        <p>Wähle eine Zeit, wir legen die Bowl dann fertig an die Theke.</p>
-      </div>
-      <div class="grid grid--top">
+  <section class="section ground-surface g2m" id="bestellen" aria-labelledby="bestellen-h" style="--h: 1" tabindex="-1">
+    <div class="wrap grid grid--top">
         <div class="order span-6">
+          <div class="section-head">
+            <h2 id="bestellen-h">Bowls vorbestellen und abholen</h2>
+            <p>Wähle eine Zeit, wir legen die Bowl dann fertig an die Theke.</p>
+          </div>
           <div>
             <ul class="cart" id="cartList" aria-label="Deine Bestellung"></ul>
             <p id="cartEmpty" class="muted">Noch nichts in der Bestellung. Leg eine Bowl aus der Karte oder dem Baukasten hinein.</p>
@@ -289,8 +298,7 @@
             <p class="form__status" role="status" data-form-status></p>
           </form>
         </div>
-        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.7778"><img src="media/scoop.jpg" srcset="media/scoop-800.jpg 720w, media/scoop.jpg 1280w" sizes="(min-width: 1024px) 50vw, 100vw" alt="Ein Löffel taucht in eine fertige Açaí-Bowl" width="1280" height="720" loading="lazy"></figure>
-      </div>
+        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.7778"><img src="media/scoop.jpg" alt="Ein Löffel taucht in eine fertige Açaí-Bowl" width="1280" height="720" loading="lazy"></figure>
     </div>
   </section>
 </main>
