@@ -1,0 +1,5 @@
+[
+  { "check": "loop-pause", "target": "video.hero__bg.bgv", "reason": "client brief: the hero video loops forever with no play or pause control (user asked to remove the button)" },
+  { "check": "reduced-motion", "target": "section.hero.hero--place", "reason": "client brief: the hero video keeps looping in every setting, the user asked for it to run all the time" },
+  { "check": "reduced-motion", "target": "div.hero-text", "reason": "client brief: the looping hero video shows through the hero's word column; it runs all the time by the user's request" }
+]
