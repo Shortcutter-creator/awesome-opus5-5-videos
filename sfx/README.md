@@ -526,6 +526,34 @@ Extremely short mono WAV files at 48 kHz, 37 to 62 ms each, for crisp UI clicks.
 
 Tink, snap, soft and glass are different files from the ones with the same names in `clicks/`, `ticks-short/` and other folders.
 
+## Rolls (`rolls/`)
+
+Mono WAV files at 48 kHz, 0.55 to 0.75 seconds each. Names like framelock and fastroll suggest digital rolls, for numbers counting up, text decoding or a slot-machine style reveal.
+
+| Type | Files | Length |
+|---|---|---|
+| Fast roll | `fastroll.wav`, `fastroll2.wav`, `fastroll3.wav` | 0.55 s |
+| Data | `data.wav` | 0.67 s |
+| Crunchy | `crunchy.wav` | 0.71 s |
+| Standard | `standard.wav` | 0.71 s |
+| Frame lock | `framelock.wav` | 0.73 s |
+| Sparse | `sparse.wav` | 0.75 s |
+
+`rolls/data.wav` and `rolls/standard.wav` are different files from `glitch/data.wav` and `standard.wav`.
+
+## M series, long (`m-series-long/`)
+
+A third set of mono WAV files at 48 kHz named `m0` to `m5`, 3.6 to 4.4 seconds each. They are different files from `m-series/` and from `m0.wav` to `m4.wav` in the main `sfx/` folder.
+
+| File | Length |
+|---|---|
+| `m0.wav` | 4.2 s |
+| `m1.wav` | 4.0 s |
+| `m2.wav` | 4.2 s |
+| `m3.wav` | 3.6 s |
+| `m4.wav` | 4.2 s |
+| `m5.wav` | 4.4 s |
+
 ## Usage in an HTML animation
 
 ```html
