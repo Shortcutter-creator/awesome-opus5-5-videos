@@ -229,6 +229,22 @@ Mono WAV files at 48 kHz of everyday objects and mouth sounds, judging by their 
 | Bamboo swish | `bamboo_swish.wav`, `bamboo_swish2.wav`, `bamboo_swish3.wav` | 0.48 s |
 | Small bell | `small_bell.wav` | 1.66 s |
 
+## Glitch (`glitch/`)
+
+Mono WAV files at 48 kHz for digital glitches, data effects and error states, judging by their names. There are four types with three variants each, plus three single files.
+
+| Type | Files | Length |
+|---|---|---|
+| Mid | `mid.wav`, `mid2.wav`, `mid3.wav` | 0.25 s |
+| Hit | `hit.wav`, `hit2.wav`, `hit3.wav` | 0.34 s |
+| Data | `data.wav`, `data2.wav`, `data3.wav` | 0.49 s |
+| Crush | `crush.wav` | 0.54 s |
+| Scramble | `scramble.wav`, `scramble2.wav`, `scramble3.wav` | 0.59 s |
+| Stutter | `stutter.wav` | 0.64 s |
+| Dropout | `dropout.wav` | 0.74 s |
+
+`glitch/mid*.wav` are different files from `ticks/mid*.wav`.
+
 ## Usage in an HTML animation
 
 ```html
