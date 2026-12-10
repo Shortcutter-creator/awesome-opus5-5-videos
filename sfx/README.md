@@ -461,14 +461,41 @@ Mono WAV files at 48 kHz. The names suggest fast swishes through the air, such a
 | Type | Files | Length |
 |---|---|---|
 | Flick | `flick.wav`, `flick2.wav`, `flick3.wav` | 0.32 s |
-| Bright | `bright2.wav`, `bright3.wav` | 0.34–0.35 s |
-| Blade | `blade2.wav`, `blade3.wav` | 0.37–0.39 s |
+| Bright | `bright.wav`, `bright2.wav`, `bright3.wav` | 0.34–0.35 s |
+| Blade | `blade.wav`, `blade2.wav`, `blade3.wav` | 0.37–0.39 s |
 | Stick | `stick.wav`, `stick2.wav`, `stick3.wav` | 0.53–0.62 s |
 | Zing | `zing.wav`, `zing2.wav`, `zing3.wav` | 0.54–0.59 s |
 | Cane | `cane.wav` | 0.70 s |
 | Soft | `soft.wav` | 0.88 s |
 
-`blade.wav`, `bright.wav`, `cane2.wav`, `cane3.wav`, `soft2.wav` and `soft3.wav` were not uploaded. `swishes/flick*.wav` and `swishes/soft.wav` are different files from the ones with the same names in `swipes/` and other folders.
+`cane2.wav`, `cane3.wav`, `soft2.wav` and `soft3.wav` were not uploaded. `swishes/flick*.wav` and `swishes/soft.wav` are different files from the ones with the same names in `swipes/` and other folders.
+
+## Impacts (`impacts/`)
+
+Long mono WAV files at 48 kHz, 2.8 to 6.2 seconds each. The names suggest cinematic hits with a long tail, for logo reveals, title cards or the end of a video.
+
+| File | Length |
+|---|---|
+| `punch.wav` | 2.85 s |
+| `classic.wav` | 4.80 s |
+| `metal.wav` | 5.02 s |
+| `blast.wav` | 5.76 s |
+| `deep.wav` | 6.20 s |
+| `swell.wav` | 6.23 s |
+
+`impacts/punch.wav`, `deep.wav` and `swell.wav` are different files from the ones with the same names in other folders.
+
+## Accents (`accents/`)
+
+Mono WAV files at 48 kHz, 1.7 to 2.1 seconds each, for highlights, sparkles and short transitions, judging by their names.
+
+| File | Length |
+|---|---|
+| `zip_ping.wav` | 1.66 s |
+| `spark.wav` | 1.84 s |
+| `soft_bloom.wav` | 1.85 s |
+| `whoosh_glass.wav` | 1.91 s |
+| `reverse_bloom.wav` | 2.13 s |
 
 ## Usage in an HTML animation
 
