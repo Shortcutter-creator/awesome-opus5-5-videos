@@ -261,6 +261,20 @@ Mono WAV files at 48 kHz that don't clearly belong to another set. Several share
 
 `misc/swell.wav`, `misc/deep.wav`, `misc/rumble.wav` and `misc/air.wav` are different files from `swell.wav`, `deep.wav`, `hits/rumble.wav`, `hits/air.wav` and `ticks/air.wav`.
 
+## Taps (`taps/`)
+
+Short mono WAV files at 48 kHz for taps, knocks and button presses. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Knock | `knock.wav`, `knock2.wav`, `knock3.wav` | 152 ms |
+| Double | `double.wav`, `double2.wav`, `double3.wav` | 165 ms |
+| Airy | `airy.wav`, `airy2.wav`, `airy3.wav` | 170 ms |
+| Round | `round.wav`, `round2.wav`, `round3.wav` | 172 ms |
+| Deep | `deep.wav`, `deep2.wav`, `deep3.wav` | 176 ms |
+
+`taps/double*.wav` and `taps/deep.wav` are different files from the ones with the same names in `sfx/`, `clicks/` and `misc/`.
+
 ## Usage in an HTML animation
 
 ```html
