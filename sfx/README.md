@@ -323,6 +323,32 @@ Very short mono WAV files at 48 kHz for UI feedback. There are six types with th
 
 Tink, double, bloop and chirp are different files from the ones with the same names in `clicks/`, `taps/`, `pops/`, `misc/` and `sfx/`.
 
+## Camera shutters (`shutter/`)
+
+Mono WAV files at 48 kHz named after camera shutter types. Use them for screenshots, photo moments and flash effects. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Snap | `snap.wav`, `snap2.wav`, `snap3.wav` | 0.13–0.14 s |
+| Quick | `quick.wav`, `quick2.wav`, `quick3.wav` | 0.15–0.16 s |
+| DSLR | `dslr.wav`, `dslr2.wav`, `dslr3.wav` | 0.21–0.24 s |
+| Film | `film.wav`, `film2.wav`, `film3.wav` | 0.28–0.30 s |
+| Mirror | `mirror.wav`, `mirror2.wav`, `mirror3.wav` | 0.32–0.33 s |
+
+`shutter/snap*.wav` and `shutter/quick.wav` are different files from `clicks/snap*.wav` and `quick.wav`.
+
+## Swipes (`swipes/`)
+
+Mono WAV files at 48 kHz for swipes, slides and page turns, judging by their names.
+
+| Type | Files | Length |
+|---|---|---|
+| Flick | `flick.wav`, `flick2.wav`, `flick3.wav` | 0.57–0.68 s |
+| Cloth | `cloth.wav` | 0.68 s |
+| Glide | `glide.wav` | 0.74 s |
+| Paper | `paper.wav` | 0.77 s |
+| Velvet | `velvet.wav` | 1.15 s |
+
 ## Usage in an HTML animation
 
 ```html
