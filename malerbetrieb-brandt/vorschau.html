@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malerbetrieb Brandt, Maler in Kassel</title>
+  <meta name="description" content="Malerbetrieb Brandt, ein Familienbetrieb aus Kassel: Wohnungen, Treppenhäuser, Fassaden und Tapezierarbeiten. Angebot anfragen per Formular oder Telefon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@500&display=swap" rel="stylesheet">
+  <style>
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(74% 0.008 80); --color-paper-2: oklch(69% 0.009 80); --color-paper-3: oklch(64% 0.01 80);
+  --color-plate: oklch(82% 0.007 80); --color-plate-ink: oklch(95% 0.006 80);
+  --color-ink: oklch(18% 0.005 270); --color-ink-2: oklch(28% 0.006 80); --color-muted: oklch(31.5% 0.008 80);
+  --color-rule: oklch(64% 0.01 80);
+  --color-accent: oklch(39% 0.075 215); --color-accent-ink: oklch(96% 0.006 80); --color-focus: oklch(34% 0.08 215);
+  --color-accent-deep: oklch(26% 0.055 215);
+  --texture-opacity: 0.05;
+  --font-display: "Oswald", ui-sans-serif, sans-serif; --font-body: "Archivo", ui-sans-serif, sans-serif;
+  --font-outlier: "Archivo Narrow", ui-sans-serif, sans-serif;
+  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 3px;
+  --shadow-card: 6px 6px 0 var(--color-ink);
+  --tracking-display: -0.005em; --display-weight: 700;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: color-mix(in oklab, var(--color-accent) 35%, transparent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight, 700); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: var(--text-display); } h2 { max-width: 30ch; font-size: var(--text-section); } h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 52ch; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+.num, .figure, td.num { font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[data-slot] { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--color-paper-2, var(--color-paper)), var(--color-paper-3, var(--color-paper))); }
+[data-slot] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+[data-slot]:has(> img) > :not(img):not([data-keep]) { display: none !important; }
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+/* photographs: natural sat=-100 con=35 exp=8 */
+[data-slot] > img { filter: saturate(0) contrast(1.35) brightness(1.08); }
+
+/* Hallmark · shape: Marquee Hero · genre: editorial · theme: Formwork (deal 2/3, seed malerbetrieb-brandt-familienbetrieb-kassel-979f·4c39023e·2026-12-10·r0) · job: hire · draw: b3bc22
+ * hero: Index (claim set poster-large over the four services as an index) · nav: masthead · footer: colophon block (swap: index columns need a sitemap) · imagery: photographs (labelled slots for the client's twelve) · signature: the claim "Sauber gestrichen. Zum festen Termin." set across the first screen · formwork: cast, accent swapped to the client's petrol blue
+ * finish-review: subagent · 8 findings · 8 resolved (claim widened, mobile leading, the repeated services section replaced by an Ablauf section, grain replaces dot grid, heads rewritten, ledes on the baseline, phone gets the weight, phone hidden from the cramped mobile bar)
+ * axes: mid/display-condensed/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S3 R5 V4 · weakest: S, without the client's photos any Kassel painter could say this; the work index is built around their twelve photos and every stand-in is labelled */
+/* Hallmark · waive 81 · five labelled slots, no wash posing as a picture · the Brandt brief asks for marked placeholders where material is missing, and their own twelve project photos fill these frames; library photos of other houses would pass as Brandt work */
+/* Hallmark · waive 68 · the work grid holds the slots for the twelve Brandt project photos · the painter supplies these photos, so the grid stays a picture grid rather than a list in type */
+
+
+
+:root {
+  --nav-h: 72px;
+  --photo-frame: 2px;
+}
+
+body { position: relative; isolation: isolate; }
+body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: var(--z-toast); background-size: 200px 200px; opacity: var(--texture-opacity); mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 -4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
+
+h1, h2, h3 { text-transform: uppercase; color: var(--color-ink); }
+.body-copy { color: var(--color-ink-2); }
+
+/* Controls */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-xl); border: 2px solid var(--color-ink); border-radius: 0; font: 700 var(--text-md)/1 var(--font-display); text-transform: uppercase; text-decoration: none; cursor: pointer; white-space: nowrap; transition: translate var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); border-color: var(--color-accent-deep); box-shadow: 0 3px 0 var(--color-accent-deep); }
+.btn--primary:hover { background: var(--color-accent-deep); }
+.btn--primary:active { translate: 0 3px; box-shadow: 0 0 0 var(--color-accent-deep); }
+.btn--secondary { background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 30%, transparent); }
+.btn--secondary:hover { background: var(--color-paper-3); }
+.btn--secondary:active { translate: 0 1px; }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; translate: none; }
+.btn[aria-busy="true"] { cursor: progress; }
+a:hover { color: var(--color-accent); }
+a:active { color: var(--color-accent-deep); }
+
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-plate-ink); }
+.skip:focus-visible { top: var(--space-md); }
+
+.fill { padding: var(--space-2xs) var(--space-xs); border: 1px dashed var(--color-muted); color: var(--color-muted); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+/* Masthead */
+.mast { border-bottom: var(--rule-bar) solid var(--color-ink); }
+.mast__inner { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: var(--space-lg); min-height: var(--nav-h); }
+.mast__links { display: flex; gap: var(--space-lg); font-size: var(--text-sm); font-weight: 500; }
+.mast__links a { white-space: nowrap; text-decoration: none; padding-block: var(--space-xs); }
+.mast__links a:hover { text-decoration: underline; }
+.mast__brand { display: flex; align-items: center; gap: var(--space-sm); text-decoration: none; }
+.mast__word { font: 700 var(--text-xl)/1 var(--font-display); text-transform: uppercase; color: var(--color-ink); }
+.logo-slot { width: 44px; height: 44px; display: grid; place-items: center; border: 1px dashed var(--color-muted); font-size: 0.6875rem; color: var(--color-muted); line-height: 1.1; text-align: center; }
+.mast__call { justify-self: end; font-size: var(--text-sm); font-weight: 500; }
+
+/* Hero */
+.hero { min-height: calc(100svh - var(--nav-h)); display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-2xl); padding-block: var(--space-xl) var(--space-lg); }
+.hero h1 { font-size: clamp(2.75rem, 9.2vw, 8.75rem); line-height: 1.02; max-width: none; }
+.hero h1 span { display: block; }
+@media (min-width: 40rem) { .hero h1 span { white-space: nowrap; } }
+.hero__foot { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); align-items: end; }
+.hero__lead { font-size: var(--text-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 38ch; margin-bottom: var(--space-lg); }
+.hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.index { list-style: none; margin: 0; padding: 0; border-top: var(--rule-bar) solid var(--color-ink); }
+.index li { border-bottom: var(--rule-hair) solid var(--color-paper-3); }
+.index li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); align-items: baseline; gap: var(--space-sm); padding: var(--space-sm) 0; }
+.index b { font: 700 var(--text-xl)/1.1 var(--font-display); text-transform: uppercase; color: var(--color-ink); }
+.index .n { font: 500 var(--text-sm)/1 var(--font-outlier); font-variant-numeric: tabular-nums; color: var(--color-muted); }
+
+/* Sections */
+.section { padding-block: var(--section-gap-s); }
+.section__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: last baseline; padding-top: var(--space-lg); border-top: var(--rule-bar) solid var(--color-ink); margin-bottom: var(--space-2xl); }
+.section__head p { color: var(--color-ink-2); max-width: 44ch; }
+
+/* Ablauf: pour sequence */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.steps li { padding: var(--space-lg) var(--space-lg) var(--space-xl); border-left: var(--rule-hair) solid var(--color-paper-3); }
+.steps li:first-child { padding-left: 0; border-left: 0; }
+.steps .n { display: block; font: 700 var(--text-display-s)/1 var(--font-display); color: var(--color-ink); margin-bottom: var(--space-md); }
+.steps h3 { font-size: var(--text-title); margin-bottom: var(--space-xs); }
+.steps p { color: var(--color-ink-2); max-width: 30ch; }
+.steps li:last-child .n { color: var(--color-accent); }
+
+/* Arbeiten */
+.band--cast { background: var(--color-paper-2); }
+.case { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--gap-columns); margin-bottom: var(--space-2xl); }
+.photo { margin: 0; aspect-ratio: 4 / 3; outline: var(--photo-frame) solid var(--color-ink); outline-offset: calc(-1 * var(--photo-frame)); }
+.photo--case { aspect-ratio: 16 / 10; }
+.slot-label { position: absolute; left: var(--space-sm); bottom: var(--space-sm); z-index: 2; max-width: calc(100% - var(--space-lg)); padding: var(--space-2xs) var(--space-xs); background: var(--color-ink); color: var(--color-plate-ink); font-size: var(--text-xs); line-height: 1.35; }
+.slot-empty { position: absolute; inset: 0; background: var(--color-plate); display: grid; place-items: center; padding: var(--space-lg); text-align: center; color: var(--color-ink-2); font-size: var(--text-sm); border: 1px dashed var(--color-muted); }
+.case__text h3 { font-size: var(--text-display-s); margin-bottom: var(--space-md); line-height: 1; }
+.case__text dl { margin: var(--space-lg) 0 0; border-top: var(--rule-bar) solid var(--color-ink); }
+.case__text dl div { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: var(--space-sm); padding: var(--space-sm) 0; border-bottom: var(--rule-hair) solid var(--color-paper-3); }
+.case__text dt { font-size: var(--text-sm); font-weight: 500; }
+.case__text dd { margin: 0; color: var(--color-ink-2); }
+.works { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.works figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); font-weight: 500; }
+.works .photo { aspect-ratio: 1; }
+.works-note { margin-top: var(--space-xl); font-size: var(--text-sm); color: var(--color-ink-2); }
+
+/* Anfrage */
+.ask { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl) var(--gap-columns); align-items: start; }
+.ask__call { font: 500 var(--text-md)/1.4 var(--font-body); margin-top: var(--space-xl); color: var(--color-ink); }
+.ask__call a { text-decoration: none; }
+.ask__call .fill { font: 700 var(--text-display-s)/1.05 var(--font-display); text-transform: uppercase; display: inline-block; margin-top: var(--space-xs); padding: 0.3em 0.5em; }
+.ask__side p { color: var(--color-ink-2); max-width: 48ch; }
+.section__head--solo { grid-template-columns: minmax(0, 1fr); margin-bottom: var(--space-lg); }
+.plate { background: var(--color-plate); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); padding: var(--space-xl); }
+.form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-md); }
+.field { display: grid; gap: var(--space-2xs); }
+.field--wide { grid-column: 1 / -1; }
+.field label, .seg legend { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); }
+.field input, .field textarea { width: 100%; min-height: 48px; padding: var(--space-sm) var(--space-md); border: 2px solid var(--color-ink); border-radius: 0; background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 0 2px 3px color-mix(in oklab, var(--color-ink) 22%, transparent); outline: 3px solid transparent; outline-offset: 2px; }
+.field textarea { min-height: 120px; resize: vertical; }
+.field input:hover, .field textarea:hover { background: var(--color-paper); }
+.field input:focus-visible, .field textarea:focus-visible { outline-color: var(--color-focus); }
+.field input[aria-invalid], .field textarea[aria-invalid] { border-color: var(--color-error); }
+.field input:disabled { opacity: 0.55; cursor: not-allowed; }
+.seg { grid-column: 1 / -1; border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.seg legend { padding: 0; margin-bottom: var(--space-xs); }
+.seg input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.seg label { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-md); border: 2px solid var(--color-ink); background: var(--color-paper-2); cursor: pointer; font-size: var(--text-sm); font-weight: 500; transition: background-color var(--dur-micro) var(--ease-out); }
+.seg label:hover { background: var(--color-paper); }
+.seg input:checked + label { background: var(--color-ink); color: var(--color-plate-ink); }
+.seg input:focus-visible + label { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.seg input:disabled + label { opacity: 0.55; cursor: not-allowed; }
+.form__foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); }
+.form__help { min-height: 1lh; font-size: var(--text-sm); color: var(--color-ink-2); }
+
+/* Standort */
+.band--ink { background: var(--color-ink); color: var(--color-plate-ink); }
+.band--ink h2 { color: var(--color-plate-ink); }
+.where { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: start; }
+.where h2 { font-size: var(--text-display); max-width: 12ch; }
+.where dl { margin: 0; border-top: var(--rule-bar) solid var(--color-plate-ink); }
+.where dl div { padding: var(--space-md) 0; border-bottom: var(--rule-hair) solid color-mix(in oklab, var(--color-plate-ink) 30%, transparent); }
+.where dt { font-size: var(--text-sm); font-weight: 500; margin-bottom: var(--space-2xs); }
+.where dd { margin: 0; font-size: var(--text-lg); }
+.band--ink .fill { border-color: var(--color-plate-ink); color: var(--color-plate-ink); }
+.band--ink a:hover { color: var(--color-plate); }
+
+/* Footer */
+.foot { padding-block: var(--space-2xl) var(--space-xl); }
+.foot__body { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); padding-top: var(--space-lg); border-top: var(--rule-bar) solid var(--color-ink); font-size: var(--text-sm); color: var(--color-ink-2); }
+.foot__body p + p { margin-top: var(--space-sm); }
+.foot__word { font: 700 var(--text-2xl)/1 var(--font-display); text-transform: uppercase; color: var(--color-ink); margin-bottom: var(--space-sm); }
+
+@media (max-width: 60rem) {
+  .mast__inner { grid-template-columns: minmax(0, 1fr) auto; }
+  .mast__links { display: none; }
+  .hero__foot, .section__head, .case, .ask, .where, .foot__body { grid-template-columns: minmax(0, 1fr); }
+  .works { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps li:nth-child(3) { padding-left: 0; border-left: 0; }
+}
+@media (max-width: 40rem) {
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .steps li { padding: var(--space-md) 0; border-left: 0; border-top: var(--rule-hair) solid var(--color-paper-3); }
+  .steps li:first-child { border-top: 0; }
+  .index li { grid-template-columns: 2rem minmax(0, 1fr); }
+  .mast__call { display: none; }
+  .mast__inner { grid-template-columns: minmax(0, 1fr); }
+  .form { grid-template-columns: minmax(0, 1fr); }
+  .plate { padding: var(--space-lg); box-shadow: 4px 4px 0 var(--color-ink); }
+  .mast__call { font-size: var(--text-xs); }
+  .mast__word { font-size: var(--text-lg); }
+  .hero__actions .btn { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .btn, .seg label { transition: none; } }
+
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  <header class="mast">
+    <div class="container mast__inner">
+      <nav class="mast__links" aria-label="Hauptnavigation">
+        <a href="#ablauf">Ablauf</a>
+        <a href="#arbeiten">Arbeiten</a>
+        <a href="#anfrage">Angebot anfragen</a>
+      </nav>
+      <a class="mast__brand" href="#main" aria-label="Malerbetrieb Brandt, zum Seitenanfang">
+        <span class="logo-slot" data-slot-logo title="Platzhalter: hier kommt logo.svg">Logo</span>
+        <span class="mast__word">Malerbetrieb Brandt</span>
+      </a>
+      <p class="mast__call"><span class="fill" data-fill="telefon">aus kontakt.txt</span></p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container hero" aria-labelledby="hero-title">
+      <h1 id="hero-title"><span>Sauber gestrichen.</span><span>Zum festen Termin.</span></h1>
+      <div class="hero__foot">
+        <div>
+          <p class="hero__lead">Ein Familienbetrieb aus Kassel für Eigentümer und Hausverwaltungen.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#anfrage">Angebot anfragen</a>
+            <a class="btn btn--secondary" href="#anrufen">Anrufen</a>
+          </div>
+        </div>
+        <ol class="index" aria-label="Unsere Leistungen">
+          <li><span class="n">01</span><b>Wohnungen</b></li>
+          <li><span class="n">02</span><b>Treppenhäuser</b></li>
+          <li><span class="n">03</span><b>Fassaden</b></li>
+          <li><span class="n">04</span><b>Tapezieren</b></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="container section" id="ablauf" aria-labelledby="ablauf-title">
+      <div class="section__head">
+        <h2 id="ablauf-title">Erst der Termin, dann die Farbe</h2>
+        <p>So läuft ein Auftrag bei uns.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="n">1</span><h3>Anfrage</h3><p>Sie schreiben oder rufen an und sagen, was gemacht werden soll.</p></li>
+        <li><span class="n">2</span><h3>Besichtigung</h3><p>Wir kommen vorbei und sehen uns Wände, Flächen und Zustand an.</p></li>
+        <li><span class="n">3</span><h3>Angebot</h3><p>Sie bekommen ein schriftliches Angebot mit Preis.</p></li>
+        <li><span class="n">4</span><h3>Fester Termin</h3><p>Wir vereinbaren, wann wir anfangen, und halten uns daran.</p></li>
+      </ol>
+    </section>
+
+    <section class="band--cast section" id="arbeiten" aria-labelledby="arbeiten-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 id="arbeiten-title">So sieht es danach aus</h2>
+          <p>Platz für Ihre zwölf Projektfotos.</p>
+        </div>
+
+        <article class="case">
+          <figure class="photo photo--case" data-slot="projekt-1" data-alt="Fertig gestrichenes Treppenhaus, Projekt 1">
+              <span class="slot-empty">Platz für Ihr bestes Projektfoto, am liebsten ein fertiges Treppenhaus (Querformat)</span>
+          </figure>
+          <div class="case__text">
+            <h3>Ein Projekt im Detail</h3>
+            <p class="body-copy">Hier erzählen Sie in zwei Sätzen, was zu tun war und wie es gelaufen ist.</p>
+            <dl>
+              <div><dt>Ort</dt><dd><span class="fill">Stadtteil</span></dd></div>
+              <div><dt>Arbeit</dt><dd><span class="fill">zum Beispiel Treppenhaus</span></dd></div>
+              <div><dt>Auftraggeber</dt><dd><span class="fill">zum Beispiel Hausverwaltung</span></dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <ul class="works">
+          <li>
+            <figure class="photo" data-slot="projekt-2" data-alt="Projektfoto 2">
+              <span class="slot-empty">Platz für ein Foto einer fertigen Fassade</span>
+            </figure>
+            <figcaption>Fassade, <span class="fill">Ort</span></figcaption>
+          </li>
+          <li>
+            <figure class="photo" data-slot="projekt-3" data-alt="Projektfoto 3">
+              <span class="slot-empty">Platz für ein Foto eines fertigen Treppenhauses</span>
+            </figure>
+            <figcaption>Treppenhaus, <span class="fill">Ort</span></figcaption>
+          </li>
+          <li>
+            <figure class="photo" data-slot="projekt-4" data-alt="Projektfoto 4">
+              <span class="slot-empty">Platz für ein Foto einer fertig gestrichenen Wohnung</span>
+            </figure>
+            <figcaption>Wohnung, <span class="fill">Ort</span></figcaption>
+          </li>
+          <li>
+            <figure class="photo" data-slot="projekt-5" data-alt="Projektfoto 5">
+              <span class="slot-empty">Platz für Ihr Foto einer tapezierten Wand</span>
+            </figure>
+            <figcaption>Tapezierarbeit, <span class="fill">Ort</span></figcaption>
+          </li>
+        </ul>
+        <p class="works-note">Hier folgen sieben weitere Fotos.</p>
+      </div>
+    </section>
+
+    <section class="container section" id="anfrage" aria-labelledby="anfrage-title">
+      <div class="ask">
+        <div class="ask__side">
+          <div class="section__head section__head--solo">
+            <h2 id="anfrage-title">Angebot anfragen</h2>
+          </div>
+          <p>Sagen Sie uns, was gemacht werden soll. Wir melden uns mit einem Termin für die Besichtigung und danach mit einem schriftlichen Angebot.</p>
+          <p class="ask__call" id="anrufen">Oder rufen Sie an:<br><span class="fill" data-fill="telefon">Telefon aus kontakt.txt</span></p>
+        </div>
+        <div class="plate">
+          <form class="form" data-endpoint="" novalidate>
+            <div class="field">
+              <label for="name">Ihr Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="kontakt">Telefon oder E-Mail</label>
+              <input id="kontakt" name="kontakt" type="text" autocomplete="email" required>
+            </div>
+            <fieldset class="seg">
+              <legend>Was soll gemacht werden?</legend>
+              <input type="radio" name="arbeit" id="a1" value="Wohnung" checked><label for="a1">Wohnung</label>
+              <input type="radio" name="arbeit" id="a2" value="Treppenhaus"><label for="a2">Treppenhaus</label>
+              <input type="radio" name="arbeit" id="a3" value="Fassade"><label for="a3">Fassade</label>
+              <input type="radio" name="arbeit" id="a4" value="Tapezieren"><label for="a4">Tapezieren</label>
+            </fieldset>
+            <div class="field field--wide">
+              <label for="ort">Ort der Arbeit</label>
+              <input id="ort" name="ort" type="text" autocomplete="address-level2" placeholder="Straße und Ort">
+            </div>
+            <div class="field field--wide">
+              <label for="nachricht">Was sollen wir wissen?</label>
+              <textarea id="nachricht" name="nachricht" placeholder="Zum Beispiel Größe, Zustand, Wunschzeitraum"></textarea>
+            </div>
+            <div class="form__foot">
+              <button class="btn btn--primary" type="submit">Anfrage senden</button>
+              <p class="form__help" id="form-help" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="band--ink section" aria-labelledby="ort-title">
+      <div class="container where">
+        <h2 id="ort-title">Aus Kassel, für Kassel und Umgebung</h2>
+        <dl>
+          <div><dt>Adresse</dt><dd><span class="fill" data-fill="adresse">aus kontakt.txt</span></dd></div>
+          <div><dt>Telefon</dt><dd><span class="fill" data-fill="telefon">aus kontakt.txt</span></dd></div>
+          <div><dt>Öffnungszeiten</dt><dd><span class="fill" data-fill="zeiten">aus kontakt.txt</span></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container foot">
+    <div class="foot__body">
+      <div>
+        <p class="foot__word">Malerbetrieb Brandt</p>
+        <p>Familienbetrieb in Kassel. Wohnungen, Treppenhäuser, Fassaden, Tapezierarbeiten.</p>
+        <p><a href="#">Impressum</a> und <a href="#">Datenschutz</a> (Seiten folgen)</p>
+      </div>
+      <div>
+        <p>Alle Bildflächen sind Platzhalter für Ihre eigenen Projektfotos.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('form[data-endpoint]').forEach((form) => {
+      const help = form.querySelector('[aria-live]');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const bad = [...form.querySelectorAll('[required]')].filter((f) => !f.value.trim());
+        form.querySelectorAll('[required]').forEach((f) => f.toggleAttribute('aria-invalid', bad.includes(f)));
+        if (bad.length) { bad[0].setAttribute('aria-describedby', help.id); help.textContent = 'Bitte tragen Sie Ihren Namen und eine Telefonnummer oder E-Mail-Adresse ein.'; bad[0].focus(); return; }
+        if (!form.dataset.endpoint) { help.textContent = 'Noch nicht verschickt: Dieses Formular ist noch nicht angeschlossen. Bitte rufen Sie uns an.'; return; }
+        const btn = form.querySelector('button[type=submit]'); btn.setAttribute('aria-busy', 'true');
+        fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
+          .then((r) => { help.textContent = r.ok ? 'Danke, Ihre Anfrage ist bei uns angekommen. Wir melden uns.' : 'Das hat nicht geklappt. Bitte versuchen Sie es gleich noch einmal oder rufen Sie an.'; })
+          .catch(() => { help.textContent = 'Das hat nicht geklappt. Bitte versuchen Sie es gleich noch einmal oder rufen Sie an.'; })
+          .finally(() => btn.removeAttribute('aria-busy'));
+      });
+    });
+  </script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

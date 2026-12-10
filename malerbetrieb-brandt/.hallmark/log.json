@@ -1,0 +1,30 @@
+[
+ {
+  "shape": "Marquee Hero",
+  "theme": "formwork",
+  "axes": "mid/display-condensed/warm",
+  "hero": "Index",
+  "nav": "masthead",
+  "footer": "colophon",
+  "imagery": "photographs (labelled slots)",
+  "photos": [],
+  "entry": "claim",
+  "fingerprint": "b3bc22",
+  "sections": [
+   "hero",
+   "ablauf",
+   "arbeiten",
+   "anfrage",
+   "standort",
+   "footer"
+  ],
+  "signature": "Sauber gestrichen. Zum festen Termin.",
+  "waived": [
+   "81",
+   "68"
+  ],
+  "prompt": "Malerbetrieb Brandt Kassel",
+  "date": "2026-12-10",
+  "mode": "build"
+ }
+]
