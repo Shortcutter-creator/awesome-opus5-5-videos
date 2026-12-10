@@ -349,6 +349,21 @@ Mono WAV files at 48 kHz for swipes, slides and page turns, judging by their nam
 | Paper | `paper.wav` | 0.77 s |
 | Velvet | `velvet.wav` | 1.15 s |
 
+## Typing (`typing/`)
+
+Mono WAV files at 48 kHz of keyboard key presses, judging by their names. Use them for typing animations, picking a random file on every keystroke.
+
+| Type | Files | Length |
+|---|---|---|
+| Light | `light.wav`, `light2.wav`, `light3.wav` | 0.15–0.16 s |
+| Laptop | `laptop.wav`, `laptop2.wav`, `laptop3.wav` | 0.16–0.19 s |
+| Clicky | `clicky2.wav`, `clicky3.wav` | 0.19–0.21 s |
+| Crisp | `crisp3.wav` | 0.23 s |
+| Thock | `thock.wav`, `thock2.wav`, `thock3.wav` | 0.29–0.34 s |
+| Deep | `deep.wav`, `deep2.wav`, `deep3.wav` | 0.29–0.32 s |
+
+`clicky.wav`, `crisp.wav` and `crisp2.wav` were not uploaded. `typing/thock*.wav` and `typing/deep*.wav` are different files from the ones with the same names in `keys/`, `clicks/`, `taps/`, `misc/` and `sfx/`.
+
 ## Usage in an HTML animation
 
 ```html
