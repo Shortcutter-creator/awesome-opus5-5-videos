@@ -294,6 +294,20 @@ Mono WAV files at 48 kHz for building tension before a reveal or a cut, judging 
 
 To land a riser on a cut, start it early by its own length: `fx.play()` at `cutTime - duration`.
 
+## Dings (`dings/`)
+
+Short mono WAV files at 48 kHz. There are five pitches with three variants each. The number in the name is the pitch in Hz, and a trailing 2 or 3 marks the variant: `ding_1930.wav`, `ding_19302.wav`, `ding_19303.wav`. The five pitches are a semitone apart, so you can play them in order as a rising scale, for example for combo counters or progress steps.
+
+| Pitch | Files | Length |
+|---|---|---|
+| 1822 Hz | `ding_1822.wav`, `ding_18222.wav`, `ding_18223.wav` | 0.26 s |
+| 1930 Hz | `ding_1930.wav`, `ding_19302.wav`, `ding_19303.wav` | 0.27 s |
+| 2045 Hz | `ding_2045.wav`, `ding_20452.wav`, `ding_20453.wav` | 0.36 s |
+| 2167 Hz | `ding_2167.wav`, `ding_21672.wav`, `ding_21673.wav` | 0.30 s |
+| 2296 Hz | `ding_2296.wav`, `ding_22962.wav`, `ding_22963.wav` | 0.26 s |
+
+A frequency check confirms the pitch in each name. In the `ding_2045` files the octave below (1022 Hz) is louder than 2045 Hz.
+
 ## Usage in an HTML animation
 
 ```html
