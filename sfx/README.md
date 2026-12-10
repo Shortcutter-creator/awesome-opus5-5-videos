@@ -407,6 +407,21 @@ Very short mono WAV files at 48 kHz of knocks and taps on different surfaces, ju
 
 `knocks/knock*`, `soft*`, `glass.wav` and `double*` are different files from the ones with the same names in `taps/`, `clicks/`, `buttons/`, `mouse/`, `blips/` and `sfx/`.
 
+## Micro (`micro/`)
+
+Extremely short mono WAV files at 48 kHz, 50 to 94 ms each, for subtle UI feedback.
+
+| Type | Files | Length |
+|---|---|---|
+| Tick | `tick.wav`, `tick2.wav`, `tick3.wav` | 50–61 ms |
+| Glass | `glass.wav`, `glass2.wav`, `glass3.wav` | 60–66 ms |
+| Crackle | `crackle.wav`, `crackle2.wav` | 63–72 ms |
+| Blip | `blip3.wav` | 70 ms |
+| Soft | `soft.wav`, `soft2.wav`, `soft3.wav` | 72–79 ms |
+| Double | `double.wav`, `double2.wav`, `double3.wav` | 91–94 ms |
+
+`crackle3.wav`, `blip.wav` and `blip2.wav` were not uploaded. Most names here also exist in other folders with different files.
+
 ## Usage in an HTML animation
 
 ```html
