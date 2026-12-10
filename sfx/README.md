@@ -458,7 +458,7 @@ Short, swell, dark, gritty, reverse and long are different files from the ones w
 
 ## Swishes (`swishes/`)
 
-Mono WAV files at 48 kHz. The names suggest fast swishes through the air, such as a stick, blade or cane, for quick motion, slashes and snappy transitions.
+Mono WAV files at 48 kHz. The names suggest fast swishes through the air, such as a stick, blade, cane, whip or sleeve, for quick motion, slashes and snappy transitions.
 
 | Type | Files | Length |
 |---|---|---|
@@ -467,10 +467,17 @@ Mono WAV files at 48 kHz. The names suggest fast swishes through the air, such a
 | Blade | `blade.wav`, `blade2.wav`, `blade3.wav` | 0.37–0.39 s |
 | Stick | `stick.wav`, `stick2.wav`, `stick3.wav` | 0.53–0.62 s |
 | Zing | `zing.wav`, `zing2.wav`, `zing3.wav` | 0.54–0.59 s |
+| Tight | `tight.wav`, `tight2.wav`, `tight3.wav` | 0.54–0.55 s |
 | Cane | `cane.wav` | 0.70 s |
+| Heavy | `heavy.wav` | 0.77 s |
+| Reverse | `reverse.wav` | 0.77 s |
 | Soft | `soft.wav` | 0.88 s |
+| Whip | `whip.wav` | 0.91 s |
+| Whistle | `whistle.wav` | 1.00 s |
+| Crisp | `crisp.wav` | 1.06 s |
+| Sleeve | `sleeve.wav` | 1.09 s |
 
-`cane2.wav`, `cane3.wav`, `soft2.wav` and `soft3.wav` were not uploaded. `swishes/flick*.wav` and `swishes/soft.wav` are different files from the ones with the same names in `swipes/` and other folders.
+`cane2.wav`, `cane3.wav`, `soft2.wav` and `soft3.wav` were not uploaded. `swishes/flick*.wav`, `soft.wav`, `reverse.wav` and `crisp.wav` are different files from the ones with the same names in `swipes/` and other folders.
 
 ## Impacts (`impacts/`)
 
@@ -567,6 +574,18 @@ Short mono WAV files at 48 kHz, 120 to 153 ms each, of taps and knocks on differ
 | Glass | `glass.wav`, `glass2.wav`, `glass3.wav` | 153 ms |
 
 Finger, soft and glass are different files from the ones with the same names in `knocks/` and other folders.
+
+## Switches (`switches/`)
+
+Short mono WAV files at 48 kHz of switches, judging by their names. Use `on` and `off` as a pair for toggles. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Micro | `micro.wav`, `micro2.wav`, `micro3.wav` | 0.12 s |
+| Off | `off.wav`, `off2.wav`, `off3.wav` | 0.13–0.14 s |
+| On | `on.wav`, `on2.wav`, `on3.wav` | 0.17 s |
+| Latch | `latch.wav`, `latch2.wav`, `latch3.wav` | 0.21–0.22 s |
+| Rocker | `rocker.wav`, `rocker2.wav`, `rocker3.wav` | 0.23–0.24 s |
 
 ## Usage in an HTML animation
 
