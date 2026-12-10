@@ -275,6 +275,25 @@ Short mono WAV files at 48 kHz for taps, knocks and button presses. There are fi
 
 `taps/double*.wav` and `taps/deep.wav` are different files from the ones with the same names in `sfx/`, `clicks/` and `misc/`.
 
+## Risers (`risers/`)
+
+Mono WAV files at 48 kHz for building tension before a reveal or a cut, judging by their names. These are single files without variants.
+
+| File | Length |
+|---|---|
+| `snatch.wav` | 0.64 s |
+| `dark.wav` | 0.95 s |
+| `rush.wav` | 1.76 s |
+| `build.wav` | 1.76 s |
+| `swell.wav` | 2.2 s |
+| `air.wav` | 2.4 s |
+| `tension.wav` | 2.8 s |
+| `shepard.wav` | 3.71 s |
+
+`risers/air.wav` and `risers/swell.wav` are different files from the ones with the same names in `sfx/`, `hits/`, `ticks/` and `misc/`.
+
+To land a riser on a cut, start it early by its own length: `fx.play()` at `cutTime - duration`.
+
 ## Usage in an HTML animation
 
 ```html
