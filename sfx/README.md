@@ -34,6 +34,31 @@ All effects are mono WAV files at 48 kHz.
 | `taps_tone.wav` | 0.95 s | Taps with a tone |
 | `nblips_hi.wav` | 0.85 s | High blips |
 
+## Short sounds
+
+Mono WAV files at 48 kHz, about 1 to 2.4 seconds each. The names give no hint of how they sound.
+
+| File | Length |
+|---|---|
+| `m0.wav` | 1.95 s |
+| `m1.wav` | 1.4 s |
+| `m2.wav` | 1.65 s |
+| `m3.wav` | 1.15 s |
+| `m4.wav` | 2.4 s |
+| `quick.wav` | 1.0 s |
+| `standard.wav` | 1.45 s |
+| `soft_1.wav` | 1.5 s |
+| `soft_2.wav` | 1.75 s |
+| `bright.wav` | 1.25 s |
+| `low.wav` | 1.15 s |
+| `ref.wav` | 1.45 s |
+| `tick.wav` | 1.25 s |
+| `blip.wav` | 1.5 s |
+| `double.wav` | 1.6 s |
+| `glass.wav` | 1.45 s |
+
+`soft_1.wav` and `soft_2.wav` were both uploaded as `soft.wav` but are different files.
+
 ## Usage in an HTML animation
 
 ```html
