@@ -231,19 +231,35 @@ Mono WAV files at 48 kHz of everyday objects and mouth sounds, judging by their 
 
 ## Glitch (`glitch/`)
 
-Mono WAV files at 48 kHz for digital glitches, data effects and error states, judging by their names. There are four types with three variants each, plus three single files.
+Mono WAV files at 48 kHz for digital glitches, data effects and error states, judging by their names. There are five types with three variants each, plus two single files.
 
 | Type | Files | Length |
 |---|---|---|
 | Mid | `mid.wav`, `mid2.wav`, `mid3.wav` | 0.25 s |
 | Hit | `hit.wav`, `hit2.wav`, `hit3.wav` | 0.34 s |
 | Data | `data.wav`, `data2.wav`, `data3.wav` | 0.49 s |
-| Crush | `crush.wav` | 0.54 s |
+| Crush | `crush.wav`, `crush2.wav`, `crush3.wav` | 0.54 s |
 | Scramble | `scramble.wav`, `scramble2.wav`, `scramble3.wav` | 0.59 s |
 | Stutter | `stutter.wav` | 0.64 s |
 | Dropout | `dropout.wav` | 0.74 s |
 
 `glitch/mid*.wav` are different files from `ticks/mid*.wav`.
+
+## Misc (`misc/`)
+
+Mono WAV files at 48 kHz that don't clearly belong to another set. Several share a name with a different file elsewhere in `sfx/`.
+
+| Type | Files | Length |
+|---|---|---|
+| Chirp | `chirp.wav`, `chirp2.wav`, `chirp3.wav` | 0.41 s |
+| Short | `short.wav` | 0.67 s |
+| Air | `air.wav` | 0.85 s |
+| Burst | `burst.wav` | 0.87 s |
+| Rumble | `rumble.wav` | 0.99 s |
+| Swell | `swell.wav` | 1.12 s |
+| Deep | `deep.wav` | 1.31 s |
+
+`misc/swell.wav`, `misc/deep.wav`, `misc/rumble.wav` and `misc/air.wav` are different files from `swell.wav`, `deep.wav`, `hits/rumble.wav`, `hits/air.wav` and `ticks/air.wav`.
 
 ## Usage in an HTML animation
 
