@@ -308,6 +308,21 @@ Short mono WAV files at 48 kHz. There are five pitches with three variants each.
 
 A frequency check confirms the pitch in each name. In the `ding_2045` files the octave below (1022 Hz) is louder than 2045 Hz.
 
+## Blips (`blips/`)
+
+Very short mono WAV files at 48 kHz for UI feedback. There are six types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Tink | `tink.wav`, `tink2.wav`, `tink3.wav` | 84–93 ms |
+| Thup | `thup.wav`, `thup2.wav`, `thup3.wav` | 99–105 ms |
+| Boop | `boop.wav`, `boop2.wav`, `boop3.wav` | 114–120 ms |
+| Bloop | `bloop.wav`, `bloop2.wav`, `bloop3.wav` | 118–123 ms |
+| Double | `double.wav`, `double2.wav`, `double3.wav` | 151–158 ms |
+| Chirp | `chirp.wav`, `chirp2.wav`, `chirp3.wav` | 162–163 ms |
+
+Tink, double, bloop and chirp are different files from the ones with the same names in `clicks/`, `taps/`, `pops/`, `misc/` and `sfx/`.
+
 ## Usage in an HTML animation
 
 ```html
