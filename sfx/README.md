@@ -220,11 +220,11 @@ Mono WAV files at 48 kHz of everyday objects and mouth sounds, judging by their 
 | Floss lid | `floss_lid.wav`, `floss_lid2.wav`, `floss_lid3.wav` | 0.13 s |
 | Domino | `domino.wav`, `domino2.wav`, `domino3.wav` | 0.14 s |
 | Bamboo tok | `bamboo_tok.wav`, `bamboo_tok2.wav`, `bamboo_tok3.wav` | 0.17 s |
-| Finger tap on a phone | `finger_phone.wav`, `finger_phone2.wav`, `finger_phone3.wav` | 0.33 s |
-| Finger tap on wood | `finger_wood.wav`, `finger_wood2.wav`, `finger_wood3.wav` | 0.34 s |
 | Switch flip | `switch_flip.wav`, `switch_flip2.wav`, `switch_flip3.wav` | 0.19 s |
 | Lip pop | `lip_pop.wav`, `lip_pop2.wav`, `lip_pop3.wav` | 0.22 s |
 | Mouth plop | `mouth_plop.wav`, `mouth_plop2.wav`, `mouth_plop3.wav` | 0.26–0.28 s |
+| Finger tap on a phone | `finger_phone.wav`, `finger_phone2.wav`, `finger_phone3.wav` | 0.33 s |
+| Finger tap on wood | `finger_wood.wav`, `finger_wood2.wav`, `finger_wood3.wav` | 0.34 s |
 | Fingertip on a book | `fingertip_book.wav`, `fingertip_book2.wav`, `fingertip_book3.wav` | 0.38 s |
 | Bamboo swish | `bamboo_swish.wav`, `bamboo_swish2.wav`, `bamboo_swish3.wav` | 0.48 s |
 | Small bell | `small_bell.wav` | 1.66 s |
