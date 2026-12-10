@@ -200,13 +200,14 @@ Pair an up sound with a down sound, for example `up` when a panel opens and `dow
 
 ## Keyboard (`keys/`)
 
-Mono WAV files at 48 kHz named after mechanical keyboard switch sounds. Use them for typing animations. There are three types with three variants each.
+Mono WAV files at 48 kHz named after mechanical keyboard switch sounds. Use them for typing animations. There are four types with three variants each.
 
 | Type | Files | Length |
 |---|---|---|
 | Lubed | `lubed.wav`, `lubed2.wav`, `lubed3.wav` | 0.42–0.43 s |
 | Medium | `medium.wav`, `medium2.wav`, `medium3.wav` | 0.43–0.50 s |
 | Thock | `thock.wav`, `thock2.wav`, `thock3.wav` | 0.45 s |
+| Thock, space bar | `thock_space.wav`, `thock_space2.wav`, `thock_space3.wav` | 0.39 s |
 
 `keys/thock*.wav` are different files from `clicks/thock*.wav`. The `keys/` files are about four times as long.
 
@@ -218,6 +219,9 @@ Mono WAV files at 48 kHz of everyday objects, judging by their names.
 |---|---|---|
 | Floss lid | `floss_lid.wav`, `floss_lid2.wav`, `floss_lid3.wav` | 0.13 s |
 | Bamboo tok | `bamboo_tok.wav`, `bamboo_tok2.wav`, `bamboo_tok3.wav` | 0.17 s |
+| Finger tap on a phone | `finger_phone.wav`, `finger_phone2.wav`, `finger_phone3.wav` | 0.33 s |
+| Finger tap on wood | `finger_wood.wav`, `finger_wood2.wav`, `finger_wood3.wav` | 0.34 s |
+| Fingertip on a book | `fingertip_book.wav`, `fingertip_book2.wav`, `fingertip_book3.wav` | 0.38 s |
 | Small bell | `small_bell.wav` | 1.66 s |
 
 ## Usage in an HTML animation
