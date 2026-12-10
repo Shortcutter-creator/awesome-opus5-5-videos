@@ -170,7 +170,7 @@ Short melodic mono WAV files at 48 kHz for success states, notifications and rew
 | Marimba | `marimba.wav`, `marimba2.wav`, `marimba3.wav` | 0.56–0.61 s |
 | Up | `up4.wav` | 0.75 s |
 
-`up4.wav` is the only file of its type. `up.wav` to `up3.wav` were not uploaded.
+`up4.wav` is the only file of its type. It is about twice as long as `sweeps/up.wav` to `sweeps/up3.wav`, so it is probably not part of that set.
 
 ## Numbered set (`numbered/`)
 
@@ -183,6 +183,20 @@ Short mono WAV files at 48 kHz, uploaded with numbers as names. There are five t
 | 2 | `2.wav`, `22.wav`, `23.wav` | 250 ms |
 | 3 | `3.wav`, `32.wav`, `33.wav` | 160 ms |
 | 4 | `4.wav`, `42.wav`, `43.wav` | 220 ms |
+
+## Sweeps (`sweeps/`)
+
+Short mono WAV files at 48 kHz that move up or down in pitch, judging by their names. Use them for opening and closing, showing and hiding, or expanding and collapsing. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Down | `down.wav`, `down2.wav`, `down3.wav` | 0.29 s |
+| Up | `up.wav`, `up2.wav`, `up3.wav` | 0.34–0.35 s |
+| Up, high | `up_hi.wav`, `up_hi2.wav`, `up_hi3.wav` | 0.34–0.36 s |
+| Down, warm | `down_warm.wav`, `down_warm2.wav`, `down_warm3.wav` | 0.37–0.38 s |
+| Arc | `arc.wav`, `arc2.wav`, `arc3.wav` | 0.44–0.46 s |
+
+Pair an up sound with a down sound, for example `up` when a panel opens and `down` when it closes.
 
 ## Usage in an HTML animation
 
