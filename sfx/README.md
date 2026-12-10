@@ -157,6 +157,21 @@ function tick() {
 }
 ```
 
+## Chimes (`chimes/`)
+
+Short melodic mono WAV files at 48 kHz for success states, notifications and rewards. There are five instrument types with three variants each, plus one extra file.
+
+| Type | Files | Length |
+|---|---|---|
+| Celesta | `celesta.wav`, `celesta2.wav`, `celesta3.wav` | 0.40–0.41 s |
+| Glockenspiel | `glock.wav`, `glock2.wav`, `glock3.wav` | 0.41–0.45 s |
+| Flourish | `flourish.wav`, `flourish2.wav`, `flourish3.wav` | 0.49–0.53 s |
+| Pluck | `pluck.wav`, `pluck2.wav`, `pluck3.wav` | 0.49–0.52 s |
+| Marimba | `marimba.wav`, `marimba2.wav`, `marimba3.wav` | 0.56–0.61 s |
+| Up | `up4.wav` | 0.75 s |
+
+`up4.wav` is the only file of its type. `up.wav` to `up3.wav` were not uploaded.
+
 ## Usage in an HTML animation
 
 ```html
