@@ -28,7 +28,7 @@ Icons take `size`, an optional `glow` (an X-ray style version) and `style`.
 | `icons_h07.tsx` | Parcel, shirt, U-turn arrow, arrow, cash register, door, truck, magnifier, shelf, seal, calendar, key, coin, padlock, thought cloud |
 | `Figuren91.tsx` | Three figure concepts sharing one interface: a showman caricature, a game host with a microphone, a hooded figure lit red and blue |
 | `Figur92.tsx` | `FigDenker`: the hooded figure with a `kinn` prop that moves the hand to the chin |
-| `CoverNeu.tsx` | Thumbnail system with three styles (A "contradiction", B "reaction", C "X-ray tear") and building blocks: text block, stamp, arrow, circle, emoji-free face, price tag, tear window, glowing question mark |
+| `CoverNeu.tsx` | Thumbnail system with three styles (A "contradiction", B "reaction", C "X-ray tear") and building blocks: text block, stamp, arrow, hand-drawn circle, cartoon face with emotions (`DuKopf`), price tag, tear window, glowing question mark |
 
 ## Missing files
 
