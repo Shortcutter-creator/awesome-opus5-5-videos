@@ -16,7 +16,7 @@ remotion/
   videos/_vorlage/    template for a new video (Video.tsx, Cover.tsx)
   videos/kanal/       illustrations, thumbnails, figures, end sequence
   fonts/              four .woff2 font files
-  hintergruende/      animated backgrounds
+  hintergruende/      animated backgrounds, with preview clips in vorschau/
 ```
 
 ## `hintergruende/`: backgrounds and stages
@@ -28,6 +28,10 @@ Full-screen backgrounds. Each takes `t` (the current second) plus optional `farb
 | `papiere.tsx` | `HgPapier` (grid paper), `HgKaro` (squared paper), `HgLiniert` (lined notepad), `HgPunktraster` (dot grid with a wave), `HgBlaupause` (blueprint with scan band). Also exports the shared props type `HgP`. |
 | `buehnen.tsx` | `HgVerlauf` (drifting gradient), `HgSpotlight` (spotlight with dust), `HgVignette` and `HgFilmkorn` (overlays), `HgStreifen` (moving diagonal stripes) |
 | `welten.tsx` | `HgHimmel` (sky with clouds), `HgNachthimmel` (night sky, moon, shooting star), `HgKreidetafel` (chalkboard), `HgKorkwand` (cork board with notes), `HgSchreibtisch` (desk from above) |
+
+**Previews:** `hintergruende/vorschau/` has a 5-second clip of each background, rendered at 304×540 (a scaled-down 9:16), 30 fps, no sound. Each file is named after its component without the `Hg` prefix, in lower case (`karo.mp4` shows `HgKaro`).
+
+[papier](hintergruende/vorschau/papier.mp4) · [karo](hintergruende/vorschau/karo.mp4) · [liniert](hintergruende/vorschau/liniert.mp4) · [punktraster](hintergruende/vorschau/punktraster.mp4) · [blaupause](hintergruende/vorschau/blaupause.mp4) · [verlauf](hintergruende/vorschau/verlauf.mp4) · [spotlight](hintergruende/vorschau/spotlight.mp4) · [vignette](hintergruende/vorschau/vignette.mp4) · [filmkorn](hintergruende/vorschau/filmkorn.mp4) · [streifen](hintergruende/vorschau/streifen.mp4) · [himmel](hintergruende/vorschau/himmel.mp4) · [nachthimmel](hintergruende/vorschau/nachthimmel.mp4) · [kreidetafel](hintergruende/vorschau/kreidetafel.mp4) · [korkwand](hintergruende/vorschau/korkwand.mp4) · [schreibtisch](hintergruende/vorschau/schreibtisch.mp4)
 
 ## `basis/`: shared building blocks
 
