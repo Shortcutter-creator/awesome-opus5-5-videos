@@ -172,6 +172,18 @@ Short melodic mono WAV files at 48 kHz for success states, notifications and rew
 
 `up4.wav` is the only file of its type. `up.wav` to `up3.wav` were not uploaded.
 
+## Numbered set (`numbered/`)
+
+Short mono WAV files at 48 kHz, uploaded with numbers as names. There are five types (0 to 4) with three variants each. The first digit is the type. A second digit of 2 or 3 marks the variant, and the single digit is the first variant. The names don't say what the sounds are.
+
+| Type | Files | Length |
+|---|---|---|
+| 0 | `0.wav`, `02.wav`, `03.wav` | 200 ms |
+| 1 | `1.wav`, `12.wav`, `13.wav` | 150 ms |
+| 2 | `2.wav`, `22.wav`, `23.wav` | 250 ms |
+| 3 | `3.wav`, `32.wav`, `33.wav` | 160 ms |
+| 4 | `4.wav`, `42.wav`, `43.wav` | 220 ms |
+
 ## Usage in an HTML animation
 
 ```html
