@@ -26,17 +26,44 @@ Icons take `size`, an optional `glow` (an X-ray style version) and `style`.
 | `icons_h05.tsx` | Flyer with crossed-out prices, gavel, anchor, prize wheel, price label, menu, sale badge, head and shoulders, magnifier |
 | `icons_h06.tsx` | Coffee cup with label, star, fries, phone, bottle |
 | `icons_h07.tsx` | Parcel, shirt, U-turn arrow, arrow, cash register, door, truck, magnifier, shelf, seal, calendar, key, coin, padlock, thought cloud |
+| `icons.tsx` | Base set of flat line illustrations the other files follow (same `size`/`glow`/`style` props) |
+| `icons_h08.tsx` | Burger with falling layers, pie chart, brain, balance scale, price tag, speaker, apple, chocolate bar |
+| `icons_h09.tsx` | Hot dog, cup, price tag with slot for text, roast chicken, banknote, decoy duck, butter, glass, padlock, box, warehouse |
+| `icons_h10.tsx` | Floor plan with a walking route (`Plan`, `routeAt`), compass, magnifier, bag, candle, cushion, plant, museum, plane, candy, shelf, U-turn arrow, stopwatch, flag |
+| `icons_h11.tsx` | Sports car with jet flames, roadster, upside-down ramp with a driving path (`Rampe`, `rampenBahn`), camera, anchor, steering wheel, cake, crown, boxes, coin |
+| `icons_h12.tsx` | Laptop from the side with a tilting lid, phone with spirit level, sun, car key, sweater, parcel, tick and cross |
+| `icons_h13.tsx` | Smartphone with lock-screen time, tablet, wristwatch, wall clock, fruit table, pizza, screen, die, viewer, target, poster, box, living room |
+| `icons_h14.tsx` | Rotating faceted diamond, engagement ring, pay packet, heart, office tower, sign, anchor, speech bubble, card terminal, form, voucher, typewriter sheet |
+| `icons_h15.tsx` | Early shopping cart, folding chair turning into a cart (`Umbau`), full-body figure, sweat drops, basket, pram, shelf, coin stack, bar, bakery, tip jar, coin, banknote, shop door |
+| `icons_h19.tsx` | Tyre with wear, star, guide booklet, car from 1900, workbench, food cloche, anonymous tester, map, petrol pump, wrench, beer mug, baking-powder sachet |
+| `icons_h20.tsx` | Retro pedometer with rolling counter, footprint, stethoscope, Japan flag, older woman, spray bottle, deodorant, jar, hang tag, doctor, dumbbell, heart, megaphone |
+| `icons_h21.tsx` | Light bulb that switches on, handshake, name card, factory, stopwatch, fine ticket, bin, shopping bag, printer, battery, phone |
+| `icons_h22.tsx` | Retro mouthwash bottle with banner, head in profile, breath cloud, clipboard, medical encyclopedia that opens in 3D, figure, heart, ring, tube, jar, serum, name tag, arrow, foot, stomach, empty room, gavel |
+| `icons_h23.tsx` | Sugar cube, butter, heart warning sign, banknote, beam balance, journal that opens, file folder, letter, archive box, cream jar, muesli, toothpaste, hang tag |
+| `icons_h24.tsx` | Illustrations for episode 24 (bronze, silver and keeping up with the neighbours) |
+| `icons_h25.tsx` | Comma as a separate object, price with a movable comma (`PreisText`), hanging sign, head with speech bubble, syllable tile, mouth, menu, receipt, shop tile, hairdresser price list, till, balance, guest dot |
+| `icons_h26.tsx` | Smartphone with touch grid, pointing hand (glove, conductive tip, sausage), stylus, cross-section of a resistive screen, sausage, snowflake, speaker silhouette, laptop from above, lightning bolt, push arrow |
+| `icons_h27.tsx` | Illustrations for episode 27 (elevator safety brake) |
+| `icons_h31.tsx` | Stick-figure thrower with arm and gaze control, ball, imagined ball, brain, eye, catching hand |
+| `icons_h33.tsx` | Illustrations for episode 33 (microwave) |
+| `icons_h90.tsx` | Illustrations for format test #90 (hat puzzle with four prisoners) |
+| `icons_h91.tsx` | Illustrations for format test #91 (red or blue button), including `Knopf`, `ROT` and `BLAU` used by the figures |
+| `icons_h100s.tsx` | Drawings for #100s (traffic jam without a cause), including small comic speech bubbles |
+| `Thumbs.tsx` | Thumbnails for the episodes, built from the icon files |
+| `Thumbs33.tsx`, `Thumbs90.tsx`, `Thumbs98.tsx`, `Thumbs100s.tsx` | Thumbnails for single episodes |
+| `nachspann.tsx` | End sequence that keeps a video above 61.5 seconds: the end card stays, a comment question builds word by word, then a "write it in the comments" chip and a typing bubble. Also exports `endeLang()` to compute the length |
 | `Figuren91.tsx` | Three figure concepts sharing one interface: a showman caricature, a game host with a microphone, a hooded figure lit red and blue |
 | `Figur92.tsx` | `FigDenker`: the hooded figure with a `kinn` prop that moves the hand to the chin |
 | `CoverNeu.tsx` | Thumbnail system with three styles (A "contradiction", B "reaction", C "X-ray tear") and building blocks: text block, stamp, arrow, hand-drawn circle, cartoon face with emotions (`DuKopf`), price tag, tear window, glowing question mark |
 
 ## Missing files
 
-The components import these files, which were not uploaded:
+All imports between the files in `kanal/` now resolve. These shared files are still missing:
 
 - `_basis` (used by `hintergruende/`): `AKZENT`, `C`, `HELL`, `MONO`, `mix`, `zufall`
-- `basis/lib` (used by `kanal/`): `C` (colors), `HEAD` and `MONO` (fonts)
-- `basis/theme` (used by `CoverNeu.tsx`): `THEME.kanal.name`
-- `kanal/icons.tsx`, `icons_h08`, `icons_h09`, `icons_h10`, `icons_h11`, `icons_h14`, `icons_h26`, `icons_h31` and `icons_h91` (the last one provides `Knopf`, `ROT` and `BLAU` for the figures)
+- `basis/lib` (used by `kanal/`): `C` (colors), `HEAD` and `MONO` (fonts), `Chip`, `Stamp`, `ease`, `pop`
+- `basis/theme` (used by `CoverNeu.tsx` and the `Thumbs` files): `THEME`
+
+Some files also import from the `remotion` package itself.
 
 `hintergruende/` imports `../_basis`, so `_basis` belongs one level above it. `kanal/` imports `../../basis/lib`, so `basis/` belongs two levels above it.
