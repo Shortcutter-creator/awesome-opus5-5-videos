@@ -129,6 +129,34 @@ Short, playful mono WAV files at 48 kHz. There are five types with three variant
 | Drop | `drop.wav`, `drop2.wav`, `drop3.wav` | 0.30–0.33 s |
 | Bloop | `bloop.wav`, `bloop2.wav`, `bloop3.wav` | 0.35–0.39 s |
 
+## Ticks (`ticks/`)
+
+Extremely short mono WAV files at 48 kHz for sliders, dials, scroll steps and toggles. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| High | `high.wav`, `high2.wav`, `high3.wav` | 47 ms |
+| Ping | `ping.wav`, `ping2.wav`, `ping3.wav` | 50 ms |
+| Air | `air.wav`, `air2.wav`, `air3.wav` | 75 ms |
+| Detent | `detent.wav`, `detent2.wav`, `detent3.wav` | 84 ms |
+| Mid | `mid.wav`, `mid2.wav`, `mid3.wav` | 90 ms |
+
+`ticks/air.wav` is a different file from `hits/air.wav`.
+
+These sounds can fire many times per second, for example while dragging a slider. Use the Web Audio API so overlapping plays don't cut each other off:
+
+```js
+const ctx = new AudioContext();
+const buffers = await Promise.all(['', '2', '3'].map(n =>
+  fetch(`sfx/ticks/detent${n}.wav`).then(r => r.arrayBuffer()).then(b => ctx.decodeAudioData(b))));
+function tick() {
+  const src = ctx.createBufferSource();
+  src.buffer = buffers[Math.floor(Math.random() * buffers.length)];
+  src.connect(ctx.destination);
+  src.start();
+}
+```
+
 ## Usage in an HTML animation
 
 ```html
