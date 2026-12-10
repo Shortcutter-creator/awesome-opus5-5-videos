@@ -454,6 +454,22 @@ Mono WAV files at 48 kHz, 0.65 to 1.7 seconds each. The names suggest whoosh and
 
 Short, swell, dark, gritty, reverse and long are different files from the ones with the same names in `sfx/`, `misc/` and `risers/`.
 
+## Swishes (`swishes/`)
+
+Mono WAV files at 48 kHz. The names suggest fast swishes through the air, such as a stick, blade or cane, for quick motion, slashes and snappy transitions.
+
+| Type | Files | Length |
+|---|---|---|
+| Flick | `flick.wav`, `flick2.wav`, `flick3.wav` | 0.32 s |
+| Bright | `bright2.wav`, `bright3.wav` | 0.34–0.35 s |
+| Blade | `blade2.wav`, `blade3.wav` | 0.37–0.39 s |
+| Stick | `stick.wav`, `stick2.wav`, `stick3.wav` | 0.53–0.62 s |
+| Zing | `zing.wav`, `zing2.wav`, `zing3.wav` | 0.54–0.59 s |
+| Cane | `cane.wav` | 0.70 s |
+| Soft | `soft.wav` | 0.88 s |
+
+`blade.wav`, `bright.wav`, `cane2.wav`, `cane3.wav`, `soft2.wav` and `soft3.wav` were not uploaded. `swishes/flick*.wav` and `swishes/soft.wav` are different files from the ones with the same names in `swipes/` and other folders.
+
 ## Usage in an HTML animation
 
 ```html
