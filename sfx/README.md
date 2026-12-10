@@ -379,6 +379,20 @@ Short mono WAV files at 48 kHz, 0.12 to 0.2 seconds each. The names don't say ex
 
 `buttons/soft*.wav`, `buttons/boop*.wav` and `buttons/blip.wav` are different files from the ones with the same names in `clicks/`, `blips/` and `sfx/`.
 
+## Mouse clicks (`mouse/`)
+
+Short mono WAV files at 48 kHz. The names (desk, plastic, double) suggest mouse clicks, for example for cursor animations in screen recordings. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Snap | `snap.wav`, `snap2.wav`, `snap3.wav` | 0.13–0.14 s |
+| Plastic | `plastic.wav`, `plastic2.wav`, `plastic3.wav` | 0.15 s |
+| Wood | `wood.wav`, `wood2.wav`, `wood3.wav` | 0.15–0.16 s |
+| Double | `double.wav`, `double2.wav`, `double3.wav` | 0.16 s |
+| Desk | `desk.wav`, `desk2.wav`, `desk3.wav` | 0.22–0.26 s |
+
+`mouse/snap*.wav` and `mouse/double*.wav` are different files from the ones with the same names in `clicks/`, `shutter/`, `blips/`, `taps/` and `sfx/`.
+
 ## Usage in an HTML animation
 
 ```html
