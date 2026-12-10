@@ -45,7 +45,7 @@ Full-screen backgrounds. Each takes `t` (the current second) plus optional `farb
 | `Cover.tsx` | Three cover styles (`CoverFrage`, `CoverVergleich`, `CoverNah`) kept inside a 3:4 safe zone for the Instagram grid |
 | `Probe.tsx` | Five-second look test showing every building block with the current theme |
 
-**Previews:** `basis/vorschau/` has three 5-second clips (304×540, 30 fps, no sound): [buehne](basis/vorschau/buehne.mp4), [chips](basis/vorschau/chips.mp4) and [balken](basis/vorschau/balken.mp4). Going by the names they show `Stage`, `Chip` and `Bar`.
+**Previews:** `basis/vorschau/` has 5-second clips (304×540, 30 fps, no sound) of the building blocks. Going by the names: [buehne](basis/vorschau/buehne.mp4), [chips](basis/vorschau/chips.mp4), [balken](basis/vorschau/balken.mp4), [quellenkarte](basis/vorschau/quellenkarte.mp4), [stempel](basis/vorschau/stempel.mp4), [endkarte](basis/vorschau/endkarte.mp4), [roentgen-wechsel](basis/vorschau/roentgen-wechsel.mp4) show `Stage`, `Chip`, `Bar`, `SourceCard`, `Stamp`, `EndCard` and the dark switch (`mech`/`Wechsel`).
 
 ## `videos/_vorlage/`: template for a new video
 
@@ -56,7 +56,7 @@ In the original project a script copies these two files into a new video folder 
 
 ## `cover/vorschau/`: example covers
 
-Twelve still images at 540×960 (half of 1080×1920). The first seven are complete covers, the last five show single building blocks on the paper background. The channel name appears as the placeholder "Dein Kanal". The covers resemble the styles in `videos/kanal/CoverNeu.tsx` and `basis/Cover.tsx`.
+Fourteen still images at 540×960 (half of 1080×1920). Nine are complete covers, the last five show single building blocks on the paper background. The channel name appears as the placeholder "Dein Kanal". The covers resemble the styles in `videos/kanal/CoverNeu.tsx` and `basis/Cover.tsx`.
 
 | File | Shows |
 |---|---|
@@ -67,6 +67,8 @@ Twelve still images at 540×960 (half of 1080×1920). The first seven are comple
 | [`textblock.png`](cover/vorschau/textblock.png) | Text only: "Dein Titel gross." in large black and red type |
 | [`reaktion.png`](cover/vorschau/reaktion.png) | Shocked cartoon face, hand-drawn circle around a dashed ball, curved arrow, headline "Wo ist der Ball?" |
 | [`roentgen-riss.png`](cover/vorschau/roentgen-riss.png) | Shocked face with the top of the head torn open to a glowing X-ray question mark, headline "Dein Gehirn lügt." |
+| [`widerspruch.png`](cover/vorschau/widerspruch.png) | Yellow background, claim "Der Ball fliegt hoch." contradicted by a red stamp "Denkst du.", worried face, dashed ball and question mark |
+| [`zwei-karten.png`](cover/vorschau/zwei-karten.png) | Dark background, question "Leerlauf spart Sprit?", two cards comparing neutral (0,8 l/h, red) and in gear (0,0 l/h, green), bar "Bergab im Gang: 0 Liter" |
 | [`logo-karte.png`](cover/vorschau/logo-karte.png) | Building block: tilted "Dein Logo" card |
 | [`pfeil-kringel.png`](cover/vorschau/pfeil-kringel.png) | Building block: red hand-drawn circle with a curved arrow |
 | [`riss-fenster.png`](cover/vorschau/riss-fenster.png) | Building block: torn paper window showing a dark grid with a question mark |
@@ -75,9 +77,9 @@ Twelve still images at 540×960 (half of 1080×1920). The first seven are comple
 
 ## `mitmach/`: audience-interaction elements (previews only)
 
-`mitmach/vorschau/` holds 15 preview clips of elements that ask viewers to take part, such as comment, poll, quiz, true or false, pick A or B, guess, countdown, rating, reveal, follow, share, save and "part 2". Same format as the background previews: 5 seconds, 304×540, 30 fps, no sound. The code that draws these elements has not been uploaded yet.
+`mitmach/vorschau/` holds 18 preview clips of elements that ask viewers to take part, such as comment, poll, quiz, true or false, pick A or B, guess, countdown, rating, reveal, follow, share, save and "part 2", plus `like-teilen`, `tipp-finger` (a tapping finger) and `folgen-karte`. Same format as the background previews: 5 seconds, 304×540, 30 fps, no sound. The code that draws these elements has not been uploaded yet.
 
-[kommentar](mitmach/vorschau/kommentar.mp4) · [umfrage](mitmach/vorschau/umfrage.mp4) · [quiz](mitmach/vorschau/quiz.mp4) · [wahr-falsch](mitmach/vorschau/wahr-falsch.mp4) · [waehle-ab](mitmach/vorschau/waehle-ab.mp4) · [schaetz](mitmach/vorschau/schaetz.mp4) · [rate-countdown](mitmach/vorschau/rate-countdown.mp4) · [stopp-rate](mitmach/vorschau/stopp-rate.mp4) · [bewertung](mitmach/vorschau/bewertung.mp4) · [enthuellung](mitmach/vorschau/enthuellung.mp4) · [community-frage](mitmach/vorschau/community-frage.mp4) · [folgen](mitmach/vorschau/folgen.mp4) · [teilen](mitmach/vorschau/teilen.mp4) · [speichern](mitmach/vorschau/speichern.mp4) · [teil2](mitmach/vorschau/teil2.mp4)
+[kommentar](mitmach/vorschau/kommentar.mp4) · [umfrage](mitmach/vorschau/umfrage.mp4) · [quiz](mitmach/vorschau/quiz.mp4) · [wahr-falsch](mitmach/vorschau/wahr-falsch.mp4) · [waehle-ab](mitmach/vorschau/waehle-ab.mp4) · [schaetz](mitmach/vorschau/schaetz.mp4) · [rate-countdown](mitmach/vorschau/rate-countdown.mp4) · [stopp-rate](mitmach/vorschau/stopp-rate.mp4) · [bewertung](mitmach/vorschau/bewertung.mp4) · [enthuellung](mitmach/vorschau/enthuellung.mp4) · [community-frage](mitmach/vorschau/community-frage.mp4) · [folgen](mitmach/vorschau/folgen.mp4) · [teilen](mitmach/vorschau/teilen.mp4) · [speichern](mitmach/vorschau/speichern.mp4) · [teil2](mitmach/vorschau/teil2.mp4) · [like-teilen](mitmach/vorschau/like-teilen.mp4) · [tipp-finger](mitmach/vorschau/tipp-finger.mp4) · [folgen-karte](mitmach/vorschau/folgen-karte.mp4)
 
 ## `fonts/`
 
@@ -124,6 +126,8 @@ Icons take `size`, an optional `glow` (an X-ray style version) and `style`.
 | `Figuren91.tsx` | Three figure concepts sharing one interface: a showman caricature, a game host with a microphone, a hooded figure lit red and blue |
 | `Figur92.tsx` | `FigDenker`: the hooded figure with a `kinn` prop that moves the hand to the chin |
 | `CoverNeu.tsx` | Thumbnail system with three styles (A "contradiction", B "reaction", C "X-ray tear") and building blocks: text block, stamp, arrow, hand-drawn circle, cartoon face with emotions (`DuKopf`), price tag, tear window, glowing question mark |
+
+**Previews:** `videos/kanal/vorschau/` has clips of the figures and the end sequence, same format as above: [fig-showmaster](videos/kanal/vorschau/fig-showmaster.mp4), [fig-spielleiter](videos/kanal/vorschau/fig-spielleiter.mp4), [fig-gestalt](videos/kanal/vorschau/fig-gestalt.mp4), [fig-denker](videos/kanal/vorschau/fig-denker.mp4), [du-kopf](videos/kanal/vorschau/du-kopf.mp4), [nachspann](videos/kanal/vorschau/nachspann.mp4). The first three match the concepts in `Figuren91.tsx`, `fig-denker` matches `Figur92.tsx`, `du-kopf` the cartoon face in `CoverNeu.tsx`.
 
 ## Missing files
 
