@@ -11,10 +11,11 @@ remotion/
   remotion.config.ts  render settings (JPEG frames, overwrite output)
   index.ts            registers Root
   Root.tsx            compositions: "Probe" plus every video in videos/register.ts
-  basis/              shared building blocks
+  basis/              shared building blocks, with preview clips in vorschau/
   videos/register.ts  list of videos (written by a script, empty here)
   videos/_vorlage/    template for a new video (Video.tsx, Cover.tsx)
   videos/kanal/       illustrations, thumbnails, figures, end sequence
+  cover/vorschau/     12 example cover images (PNG)
   mitmach/vorschau/   preview clips of audience-interaction elements (no code yet)
   fonts/              four .woff2 font files
   hintergruende/      animated backgrounds, with preview clips in vorschau/
@@ -44,12 +45,33 @@ Full-screen backgrounds. Each takes `t` (the current second) plus optional `farb
 | `Cover.tsx` | Three cover styles (`CoverFrage`, `CoverVergleich`, `CoverNah`) kept inside a 3:4 safe zone for the Instagram grid |
 | `Probe.tsx` | Five-second look test showing every building block with the current theme |
 
+**Previews:** `basis/vorschau/` has three 5-second clips (304×540, 30 fps, no sound): [buehne](basis/vorschau/buehne.mp4), [chips](basis/vorschau/chips.mp4) and [balken](basis/vorschau/balken.mp4). Going by the names they show `Stage`, `Chip` and `Bar`.
+
 ## `videos/_vorlage/`: template for a new video
 
 In the original project a script copies these two files into a new video folder and replaces `__THEMA__` with the topic. Both import `../../basis/`, so they work from any folder directly under `videos/`.
 
 - `Video.tsx` is a ready-to-render skeleton in 8 beats (hook, source, turn, mechanism, transfer, rule, punchline, exit). Every "HIER" block is a placeholder. Timings come from word anchors in `woerter.json`, the voice-over's word timings, which a separate script produces next to the file.
 - `Cover.tsx` picks one of the three cover styles from `theme.json` → `cover.stil` (`frage`, `vergleich` or `nah`).
+
+## `cover/vorschau/`: example covers
+
+Twelve still images at 540×960 (half of 1080×1920). The first seven are complete covers, the last five show single building blocks on the paper background. The channel name appears as the placeholder "Dein Kanal". The covers resemble the styles in `videos/kanal/CoverNeu.tsx` and `basis/Cover.tsx`.
+
+| File | Shows |
+|---|---|
+| [`bild-fuellend.png`](cover/vorschau/bild-fuellend.png) | Traffic jam from above filling the frame, red glow around a block of cars, headline "Dieser Stau hat keinen Grund" and a tilted question bar |
+| [`dunkel-frage.png`](cover/vorschau/dunkel-frage.png) | Dark stage, red-and-white question "Findest du die Lösung?", four figures in top hats with numbered labels, answer bar "1, 2, 3 oder 4?" |
+| [`papier-roentgen.png`](cover/vorschau/papier-roentgen.png) | Light paper top and dark X-ray bottom split by a glowing diagonal, shopping cart half drawn and half X-rayed |
+| [`bold-hell.png`](cover/vorschau/bold-hell.png) | Two-tone headline "Keine Hitze" on paper, microwave cut diagonally into normal and X-ray view, stamp "Was dann?" |
+| [`textblock.png`](cover/vorschau/textblock.png) | Text only: "Dein Titel gross." in large black and red type |
+| [`reaktion.png`](cover/vorschau/reaktion.png) | Shocked cartoon face, hand-drawn circle around a dashed ball, curved arrow, headline "Wo ist der Ball?" |
+| [`roentgen-riss.png`](cover/vorschau/roentgen-riss.png) | Shocked face with the top of the head torn open to a glowing X-ray question mark, headline "Dein Gehirn lügt." |
+| [`logo-karte.png`](cover/vorschau/logo-karte.png) | Building block: tilted "Dein Logo" card |
+| [`pfeil-kringel.png`](cover/vorschau/pfeil-kringel.png) | Building block: red hand-drawn circle with a curved arrow |
+| [`riss-fenster.png`](cover/vorschau/riss-fenster.png) | Building block: torn paper window showing a dark grid with a question mark |
+| [`etikett.png`](cover/vorschau/etikett.png) | Building block: tilted price tag "34 $" |
+| [`stempel.png`](cover/vorschau/stempel.png) | Building block: red stamp "Denkst du." |
 
 ## `mitmach/`: audience-interaction elements (previews only)
 
