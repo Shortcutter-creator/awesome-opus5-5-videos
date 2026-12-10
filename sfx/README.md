@@ -80,6 +80,29 @@ Mono WAV files at 48 kHz.
 | `gust.wav` | 1.9 s | Wind gust |
 | `jet.wav` | 1.65 s | Jet fly-by |
 
+## UI clicks (`clicks/`)
+
+Very short mono WAV files at 48 kHz for buttons, typing and taps. There are five click types with three variants each. Pick a variant at random on every play so repeated clicks don't sound mechanical.
+
+| Type | Files | Length |
+|---|---|---|
+| Snap | `snap.wav`, `snap2.wav`, `snap3.wav` | 62 ms |
+| Tink | `tink.wav`, `tink2.wav`, `tink3.wav` | 69 ms |
+| Soft | `soft.wav`, `soft2.wav`, `soft3.wav` | 94 ms |
+| Thock | `thock.wav`, `thock2.wav`, `thock3.wav` | 103 ms |
+| Double | `double.wav`, `double2.wav`, `double3.wav` | 103 ms |
+
+`clicks/double.wav` and `clicks/soft.wav` are different files from `double.wav`, `soft_1.wav` and `soft_2.wav` in the main folder.
+
+```js
+const thock = ['', '2', '3'].map(n => new Audio(`sfx/clicks/thock${n}.wav`));
+function click() {
+  const a = thock[Math.floor(Math.random() * thock.length)];
+  a.currentTime = 0;
+  a.play();
+}
+```
+
 ## Usage in an HTML animation
 
 ```html
