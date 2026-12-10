@@ -393,6 +393,20 @@ Short mono WAV files at 48 kHz. The names (desk, plastic, double) suggest mouse 
 
 `mouse/snap*.wav` and `mouse/double*.wav` are different files from the ones with the same names in `clicks/`, `shutter/`, `blips/`, `taps/` and `sfx/`.
 
+## Knocks (`knocks/`)
+
+Very short mono WAV files at 48 kHz of knocks and taps on different surfaces, judging by their names. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Knock | `knock.wav`, `knock2.wav`, `knock3.wav` | 86 ms |
+| Finger | `finger.wav`, `finger2.wav`, `finger3.wav` | 90 ms |
+| Glass | `glass.wav`, `glass2.wav`, `glass3.wav` | 98 ms |
+| Soft | `soft.wav`, `soft2.wav`, `soft3.wav` | 98 ms |
+| Double | `double.wav`, `double2.wav`, `double3.wav` | 118 ms |
+
+`knocks/knock*`, `soft*`, `glass.wav` and `double*` are different files from the ones with the same names in `taps/`, `clicks/`, `buttons/`, `mouse/`, `blips/` and `sfx/`.
+
 ## Usage in an HTML animation
 
 ```html
