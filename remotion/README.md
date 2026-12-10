@@ -12,6 +12,7 @@ remotion/
   REGELBUCH.md        rulebook for building a video (German)
   BAUKASTEN.md        quick reference for building a scene (German)
   looks/              four ready-made looks for theme.json
+  werkzeug/           Python tools: voice-over, render, check, cover, sounds
   index.ts            registers Root
   Root.tsx            compositions: "Probe" plus every video in videos/register.ts
   basis/              shared building blocks, with preview clips in vorschau/
@@ -40,7 +41,7 @@ Full-screen backgrounds. Each takes `t` (the current second) plus optional `farb
 
 ## Rulebook, reference and looks
 
-- **`REGELBUCH.md`** is the rulebook Claude reads before building a video: format (1080×1920, 30 fps, 60–80 s), the 8-beat script structure, hook types, sourcing rules (every number needs a source in `quellen.md`), language and pacing, layout zones, cover rules, caption and the review checklist. It refers to Python tools under `werkzeug/` (`vertonen.py`, `neu.py`, `render.py`, `pruefe.py`, `cover.py`, …) that are not in this repo.
+- **`REGELBUCH.md`** is the rulebook Claude reads before building a video: format (1080×1920, 30 fps, 60–80 s), the 8-beat script structure, hook types, sourcing rules (every number needs a source in `quellen.md`), language and pacing, layout zones, cover rules, caption and the review checklist. It refers to Python tools under `werkzeug/` (`vertonen.py`, `neu.py`, `render.py`, `pruefe.py`, `cover.py`, …) which are in `werkzeug/` (see below).
 - **`BAUKASTEN.md`** is the short reference for filling the template: data from `woerter.json`, timing helpers, components from `basis/lib`, layout, proven patterns and how to pick sound effects per visual event.
 - **`looks/`** holds four looks: `neutral` (paper white, ink, blue), `papier` (kraft paper, terracotta, Fraunces titles, dark explanation part), `nacht` (dark grey, cool blue, frame switch) and `pop` (vanilla yellow, pink, Bricolage Grotesque). Each sets `farben`, `schrift`, `untertitel` colors, `mechanik_wechsel.art` and `figur.farbe`. They are not complete `theme.json` files: `kanal`, `format`, `cover`, and the caption fields `an`, `y` and `groesse` still have to come from the base `theme.json`.
 - **`videos/LIESMICH.txt`** says that each finished video goes into its own folder `<date>-<topic>` with `video.mp4`, `cover.jpg` and `caption.txt`.
@@ -139,6 +140,32 @@ Icons take `size`, an optional `glow` (an X-ray style version) and `style`.
 
 **Previews:** `videos/kanal/vorschau/` has clips of the figures and the end sequence, same format as above: [fig-showmaster](videos/kanal/vorschau/fig-showmaster.mp4), [fig-spielleiter](videos/kanal/vorschau/fig-spielleiter.mp4), [fig-gestalt](videos/kanal/vorschau/fig-gestalt.mp4), [fig-denker](videos/kanal/vorschau/fig-denker.mp4), [du-kopf](videos/kanal/vorschau/du-kopf.mp4), [nachspann](videos/kanal/vorschau/nachspann.mp4). The first three match the concepts in `Figuren91.tsx`, `fig-denker` matches `Figur92.tsx`, `du-kopf` the cartoon face in `CoverNeu.tsx`.
 
+## `werkzeug/`: Python tools
+
+Command-line tools that drive the whole workflow. They use only the Python standard library plus `ffmpeg`/`ffprobe` and `npx remotion`. The local voices (Piper, Qwen3-TTS, faster-whisper) are installed into their own `werkzeug/.venv` by `stimme_einrichten.py`. `requirements.txt` lists no required packages.
+
+| File | What it does |
+|---|---|
+| `gemeinsam.py` | Shared helpers: package paths, `.env`, loading and checking `theme.json`, video folders, calling ffmpeg and Remotion, ElevenLabs API |
+| `check.py` | Start check: Python ≥ 3.11, Node ≥ 18, npx, ffmpeg, template installed, voice set up, `theme.json` valid (`--json`, `--online`) |
+| `stimme_einrichten.py` | One-time setup of the free local voices: Qwen3-TTS voice clone (`--qwen`, Apple-chip Mac and 64-bit Windows), voice from a description (`--qwen-design`), Piper as fallback; `--probe` writes test clips |
+| `stimmen.py` | Lists voices: local ones (`--lokal`) or the ones in your ElevenLabs account (`--deutsch`, `--probe <voice_id>`) |
+| `lokal.py` | Called by `vertonen.py`: speaks text locally (Piper or Qwen, sentence cache) and finds word timings with faster-whisper |
+| `vertonen.py` | Turns `skript.txt` into `voice.wav` (−16 LUFS, 48 kHz) and `woerter.json`; `{display|spoken}` for numbers, `[pause 1.6]` for intended silence |
+| `pausen.py` | Shortens speech pauses that are too long (after a sentence max 0.38 s, after a comma 0.22 s); word timings move along |
+| `neu.py` | Creates `Video.tsx` and `Cover.tsx` for a video from the template and rewrites `videos/register.ts` |
+| `suche.py` | Searches the building-block and sound catalogs by keyword (`--bausteine`, `--klaenge`, `--id`, `--uebersicht`) |
+| `klang.py` | Mixes voice, music bed and sound effects from `klaenge.json` (time by second or by spoken word, level, pan, pitch) |
+| `render.py` | Renders the video and normalizes the sound to −14 LUFS; mixes sounds when `klaenge.json` exists |
+| `pruefe.py` | Quality check of a finished video: length, voice from frame 0, pace, visual beats per second, longest still stretch, loudness, hard cuts, captions, placeholders, umlauts; writes contact sheets to `pruefung/` |
+| `cover.py` | Renders `cover.jpg` plus check images (feed size 280 px, 3:4 profile grid crop, safe zone) |
+| `look.py` | Applies a look from `looks/` to `theme.json` (keeps a backup, checks contrast); `--zurueck` restores it |
+| `probe.py` | Renders a test frame and a 5-second clip of the `Probe` composition in the current look |
+
+Workflow for one video: `vertonen.py` → `pausen.py` → `neu.py` → build the scenes → `render.py` → `pruefe.py` → `cover.py`.
+
+**Folder layout the tools expect.** They take the folder above `werkzeug/` as the package root and look for `vorlage/src/` (the Remotion code, which is what this `remotion/` folder holds), `vorlage/public/`, `videos/`, `theme.json`, `looks/`, `klaenge/katalog.json`, `bausteine/katalog.json`, `stimmen/klon/stimmen.json` and `.env`. In this repo the Remotion code is not under `vorlage/src/`, so the tools won't find it without moving things around.
+
 ## Missing files
 
 All imports between the uploaded files now resolve. Still missing:
@@ -147,3 +174,4 @@ All imports between the uploaded files now resolve. Still missing:
 - `_basis`, used by `hintergruende/` (`AKZENT`, `C`, `HELL`, `MONO`, `mix`, `zufall`)
 - a `package.json` with `remotion`, `@remotion/cli` and `@remotion/google-fonts`
 - `woerter.json` and the audio file for any real video built from the template
+- for the tools in `werkzeug/`: the catalogs `klaenge/katalog.json` and `bausteine/katalog.json`, the voice references in `stimmen/klon/` (`stimmen.json` plus WAVs), `.env.example`, and the `theme.json` fields the tools read on top of the ones above: `stimme` (`anbieter`, `voice_id`, `tempo`, …), `abspann`, `geraeusche`, `format.laenge_ziel_s` and `format.lautheit_lufs`
