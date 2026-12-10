@@ -415,12 +415,12 @@ Extremely short mono WAV files at 48 kHz, 50 to 94 ms each, for subtle UI feedba
 |---|---|---|
 | Tick | `tick.wav`, `tick2.wav`, `tick3.wav` | 50–61 ms |
 | Glass | `glass.wav`, `glass2.wav`, `glass3.wav` | 60–66 ms |
-| Crackle | `crackle.wav`, `crackle2.wav` | 63–72 ms |
-| Blip | `blip3.wav` | 70 ms |
+| Crackle | `crackle.wav`, `crackle2.wav`, `crackle3.wav` | 63–72 ms |
+| Blip | `blip.wav`, `blip2.wav`, `blip3.wav` | 63–81 ms |
 | Soft | `soft.wav`, `soft2.wav`, `soft3.wav` | 72–79 ms |
 | Double | `double.wav`, `double2.wav`, `double3.wav` | 91–94 ms |
 
-`crackle3.wav`, `blip.wav` and `blip2.wav` were not uploaded. Most names here also exist in other folders with different files.
+Most names here also exist in other folders with different files.
 
 ## Short ticks (`ticks-short/`)
 
@@ -433,6 +433,26 @@ The shortest sounds in `sfx/`, 32 to 55 ms each, as mono WAV files at 48 kHz. De
 | Ping | `ping.wav`, `ping2.wav`, `ping3.wav` | 39 ms |
 | Glass | `glass.wav`, `glass2.wav`, `glass3.wav` | 44 ms |
 | Air | `air.wav`, `air2.wav`, `air3.wav` | 55 ms |
+
+## Whooshes (`whooshes/`)
+
+Mono WAV files at 48 kHz, 0.65 to 1.7 seconds each. The names suggest whoosh and transition variants for cuts and scene changes. These are single files without variants.
+
+| File | Length |
+|---|---|
+| `short.wav` | 0.65 s |
+| `windy.wav` | 0.77 s |
+| `swell.wav` | 0.81 s |
+| `tonal.wav` | 0.81 s |
+| `cymbal.wav` | 0.90 s |
+| `dark.wav` | 0.92 s |
+| `gritty.wav` | 0.93 s |
+| `reverse.wav` | 1.06 s |
+| `long.wav` | 1.12 s |
+| `breath.wav` | 1.24 s |
+| `ring.wav` | 1.68 s |
+
+Short, swell, dark, gritty, reverse and long are different files from the ones with the same names in `sfx/`, `misc/` and `risers/`.
 
 ## Usage in an HTML animation
 
