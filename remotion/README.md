@@ -15,6 +15,7 @@ remotion/
   videos/register.ts  list of videos (written by a script, empty here)
   videos/_vorlage/    template for a new video (Video.tsx, Cover.tsx)
   videos/kanal/       illustrations, thumbnails, figures, end sequence
+  mitmach/vorschau/   preview clips of audience-interaction elements (no code yet)
   fonts/              four .woff2 font files
   hintergruende/      animated backgrounds, with preview clips in vorschau/
 ```
@@ -49,6 +50,12 @@ In the original project a script copies these two files into a new video folder 
 
 - `Video.tsx` is a ready-to-render skeleton in 8 beats (hook, source, turn, mechanism, transfer, rule, punchline, exit). Every "HIER" block is a placeholder. Timings come from word anchors in `woerter.json`, the voice-over's word timings, which a separate script produces next to the file.
 - `Cover.tsx` picks one of the three cover styles from `theme.json` → `cover.stil` (`frage`, `vergleich` or `nah`).
+
+## `mitmach/`: audience-interaction elements (previews only)
+
+`mitmach/vorschau/` holds 15 preview clips of elements that ask viewers to take part, such as comment, poll, quiz, true or false, pick A or B, guess, countdown, rating, reveal, follow, share, save and "part 2". Same format as the background previews: 5 seconds, 304×540, 30 fps, no sound. The code that draws these elements has not been uploaded yet.
+
+[kommentar](mitmach/vorschau/kommentar.mp4) · [umfrage](mitmach/vorschau/umfrage.mp4) · [quiz](mitmach/vorschau/quiz.mp4) · [wahr-falsch](mitmach/vorschau/wahr-falsch.mp4) · [waehle-ab](mitmach/vorschau/waehle-ab.mp4) · [schaetz](mitmach/vorschau/schaetz.mp4) · [rate-countdown](mitmach/vorschau/rate-countdown.mp4) · [stopp-rate](mitmach/vorschau/stopp-rate.mp4) · [bewertung](mitmach/vorschau/bewertung.mp4) · [enthuellung](mitmach/vorschau/enthuellung.mp4) · [community-frage](mitmach/vorschau/community-frage.mp4) · [folgen](mitmach/vorschau/folgen.mp4) · [teilen](mitmach/vorschau/teilen.mp4) · [speichern](mitmach/vorschau/speichern.mp4) · [teil2](mitmach/vorschau/teil2.mp4)
 
 ## `fonts/`
 
