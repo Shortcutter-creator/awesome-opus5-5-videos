@@ -103,6 +103,32 @@ function click() {
 }
 ```
 
+## Short hits (`hits/`)
+
+Short mono WAV files at 48 kHz. There are four types with three variants each, plus one rumble. Pick a variant at random, as with the clicks.
+
+| Type | Files | Length |
+|---|---|---|
+| Punch | `punch.wav`, `punch2.wav`, `punch3.wav` | 0.28 s |
+| Sub | `sub.wav`, `sub2.wav`, `sub3.wav` | 0.29 s |
+| Kick | `kick.wav`, `kick2.wav`, `kick3.wav` | 0.32 s |
+| Air | `air.wav`, `air2.wav`, `air3.wav` | 0.55 s |
+| Rumble | `rumble.wav` | 1.4 s |
+
+`hits/punch.wav` is a different file from `punch.wav` in the main folder.
+
+## Pops (`pops/`)
+
+Short, playful mono WAV files at 48 kHz. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Tiny | `tiny.wav`, `tiny2.wav`, `tiny3.wav` | 0.14 s |
+| Plink | `plink.wav`, `plink2.wav`, `plink3.wav` | 0.25 s |
+| Bubble | `bubble.wav`, `bubble2.wav`, `bubble3.wav` | 0.25–0.29 s |
+| Drop | `drop.wav`, `drop2.wav`, `drop3.wav` | 0.30–0.33 s |
+| Bloop | `bloop.wav`, `bloop2.wav`, `bloop3.wav` | 0.35–0.39 s |
+
 ## Usage in an HTML animation
 
 ```html
