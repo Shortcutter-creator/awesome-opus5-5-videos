@@ -422,6 +422,18 @@ Extremely short mono WAV files at 48 kHz, 50 to 94 ms each, for subtle UI feedba
 
 `crackle3.wav`, `blip.wav` and `blip2.wav` were not uploaded. Most names here also exist in other folders with different files.
 
+## Short ticks (`ticks-short/`)
+
+The shortest sounds in `sfx/`, 32 to 55 ms each, as mono WAV files at 48 kHz. Detent, ping and air share their type names with `ticks/` but are different, shorter files. Use them for rapid feedback such as scrolling through a list or dragging a slider. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Soft | `soft.wav`, `soft2.wav`, `soft3.wav` | 32 ms |
+| Detent | `detent.wav`, `detent2.wav`, `detent3.wav` | 36 ms |
+| Ping | `ping.wav`, `ping2.wav`, `ping3.wav` | 39 ms |
+| Glass | `glass.wav`, `glass2.wav`, `glass3.wav` | 44 ms |
+| Air | `air.wav`, `air2.wav`, `air3.wav` | 55 ms |
+
 ## Usage in an HTML animation
 
 ```html
