@@ -8,11 +8,14 @@ These files are a partial copy of a larger project. They don't build on their ow
 
 ```
 remotion/
+  remotion.config.ts  render settings (JPEG frames, overwrite output)
   index.ts            registers Root
   Root.tsx            compositions: "Probe" plus every video in videos/register.ts
   basis/              shared building blocks
   videos/register.ts  list of videos (written by a script, empty here)
+  videos/_vorlage/    template for a new video (Video.tsx, Cover.tsx)
   videos/kanal/       illustrations, thumbnails, figures, end sequence
+  fonts/              four .woff2 font files
   hintergruende/      animated backgrounds
 ```
 
@@ -35,6 +38,17 @@ Full-screen backgrounds. Each takes `t` (the current second) plus optional `farb
 | `lib.tsx` | Timing helpers (`ease`, `lin`, `pop`, `life`, `countUp`), word anchors from the voice-over (`at`, `endOf`), word-by-word captions (`Captions`, `makeChunks`), `Stage` background with optional dark "mechanism" switch, `Header`, `Card`, `Chip`, `SourceCard`, `Bar`, `Stamp`, `EndCard` |
 | `Cover.tsx` | Three cover styles (`CoverFrage`, `CoverVergleich`, `CoverNah`) kept inside a 3:4 safe zone for the Instagram grid |
 | `Probe.tsx` | Five-second look test showing every building block with the current theme |
+
+## `videos/_vorlage/`: template for a new video
+
+In the original project a script copies these two files into a new video folder and replaces `__THEMA__` with the topic. Both import `../../basis/`, so they work from any folder directly under `videos/`.
+
+- `Video.tsx` is a ready-to-render skeleton in 8 beats (hook, source, turn, mechanism, transfer, rule, punchline, exit). Every "HIER" block is a placeholder. Timings come from word anchors in `woerter.json`, the voice-over's word timings, which a separate script produces next to the file.
+- `Cover.tsx` picks one of the three cover styles from `theme.json` → `cover.stil` (`frage`, `vergleich` or `nah`).
+
+## `fonts/`
+
+`bricolage-grotesque-800-latin.woff2`, `bricolage-grotesque-800-latinext.woff2`, `instrument-sans-400-latin.woff2` and `jetbrains-mono-500-latin.woff2`. All three families are Google Fonts under the SIL Open Font License. None of the code here references these files; `basis/schriften.ts` loads its fonts through `@remotion/google-fonts` instead, and Instrument Sans isn't among its 14 fonts.
 
 ## `videos/kanal/`: illustrations, figures and covers
 
@@ -82,6 +96,7 @@ Icons take `size`, an optional `glow` (an X-ray style version) and `style`.
 
 All imports between the uploaded files now resolve. Still missing:
 
-- `theme.json`. `basis/theme.ts` loads it from `../../../theme.json`, so it sits outside this folder in the original project. It needs these fields: `kanal.name`, `kanal.einzeiler`, `kanal.handle`; `farben.hintergrund`, `flaeche`, `raster`, `text`, `text_leise`, `linie`, `negativ`, `positiv`, `markierung`, `akzent`, `dunkel_hintergrund`, `dunkel_akzent`, `dunkel_text`; `schrift.titel`, `text`, `mono`, `titel_gewicht`; `format.fps`, `breite`, `hoehe`; `mechanik_wechsel.art`; `untertitel` (`an`, `y`, `groesse`, `farbe`, `aktiv`, `pille`)
+- `theme.json`. `basis/theme.ts` loads it from `../../../theme.json`, so it sits outside this folder in the original project. It needs these fields: `kanal.name`, `kanal.einzeiler`, `kanal.handle`; `farben.hintergrund`, `flaeche`, `raster`, `text`, `text_leise`, `linie`, `negativ`, `positiv`, `markierung`, `akzent`, `dunkel_hintergrund`, `dunkel_akzent`, `dunkel_text`; `schrift.titel`, `text`, `mono`, `titel_gewicht`; `format.fps`, `breite`, `hoehe`; `mechanik_wechsel.art`; `cover.stil`; `untertitel` (`an`, `y`, `groesse`, `farbe`, `aktiv`, `pille`)
 - `_basis`, used by `hintergruende/` (`AKZENT`, `C`, `HELL`, `MONO`, `mix`, `zufall`)
-- a `package.json` with `remotion` and `@remotion/google-fonts`
+- a `package.json` with `remotion`, `@remotion/cli` and `@remotion/google-fonts`
+- `woerter.json` and the audio file for any real video built from the template
