@@ -366,16 +366,18 @@ Mono WAV files at 48 kHz of keyboard key presses, judging by their names. Use th
 
 ## Buttons (`buttons/`)
 
-Short mono WAV files at 48 kHz, 0.17 to 0.19 seconds each. The names don't say exactly what they are. Use them for button presses or steps through a flow.
+Short mono WAV files at 48 kHz, 0.12 to 0.2 seconds each. The names don't say exactly what they are. Use them for button presses or steps through a flow. There are six types with three variants each.
 
 | Type | Files | Length |
 |---|---|---|
-| Soft | `soft.wav`, `soft2.wav` | 0.17–0.18 s |
+| Blip | `blip.wav`, `blip2.wav`, `blip3.wav` | 0.12 s |
+| Soft | `soft.wav`, `soft2.wav`, `soft3.wav` | 0.17–0.18 s |
 | Step | `step.wav`, `step2.wav`, `step3.wav` | 0.17–0.19 s |
-| Boop | `boop3.wav` | 0.19 s |
 | Wide | `wide.wav`, `wide2.wav`, `wide3.wav` | 0.19 s |
+| Boop | `boop.wav`, `boop2.wav`, `boop3.wav` | 0.19 s |
+| Fall | `fall.wav`, `fall2.wav`, `fall3.wav` | 0.20 s |
 
-`soft3.wav`, `boop.wav` and `boop2.wav` were not uploaded. `buttons/soft*.wav` and `buttons/boop3.wav` are different files from `clicks/soft*.wav` and `blips/boop3.wav`.
+`buttons/soft*.wav`, `buttons/boop*.wav` and `buttons/blip.wav` are different files from the ones with the same names in `clicks/`, `blips/` and `sfx/`.
 
 ## Usage in an HTML animation
 
