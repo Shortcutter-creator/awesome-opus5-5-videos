@@ -1,0 +1,435 @@
+{
+ "cues": [
+  {
+   "klang": "hits/punch",
+   "pegel": -14,
+   "versatz": 0.0,
+   "t": 0.2
+  },
+  {
+   "klang": "dings/ding_2296",
+   "pegel": -17,
+   "versatz": 0.0,
+   "t": 0.2
+  },
+  {
+   "klang": "foley/small_bell",
+   "pegel": -19,
+   "versatz": 0.04,
+   "t": 0.2
+  },
+  {
+   "klang": "hits/punch",
+   "pegel": -14,
+   "versatz": 0.0,
+   "wort": "kostet"
+  },
+  {
+   "klang": "dings/ding_2296",
+   "pegel": -17,
+   "versatz": 0.0,
+   "wort": "kostet"
+  },
+  {
+   "klang": "foley/small_bell",
+   "pegel": -19,
+   "versatz": 0.04,
+   "wort": "kostet"
+  },
+  {
+   "klang": "hits/punch",
+   "pegel": -14,
+   "versatz": 0.0,
+   "wort": "jedes"
+  },
+  {
+   "klang": "dings/ding_2296",
+   "pegel": -17,
+   "versatz": 0.0,
+   "wort": "jedes"
+  },
+  {
+   "klang": "foley/small_bell",
+   "pegel": -19,
+   "versatz": 0.04,
+   "wort": "jedes"
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Hunderte",
+   "pegel": -13
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "reingefallen"
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "beginnt",
+   "pan": 0.5,
+   "versatz": -0.05
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "harmlosen"
+  },
+  {
+   "klang": "risers/air",
+   "wort": "kostenlos",
+   "ausrichtung": "start",
+   "pegel": -24
+  },
+  {
+   "klang": "taps/round",
+   "wort": "testen"
+  },
+  {
+   "klang": "accents/zip_ping",
+   "wort": "testen",
+   "versatz": 0.05
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Gratis",
+   "pan": -0.5,
+   "versatz": -0.05
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "rechtzeitig"
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Zahlungsdaten",
+   "versatz": -0.2
+  },
+  {
+   "klang": "typing/crisp",
+   "wort": "Zahlungsdaten",
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "typing/crisp2",
+   "wort": "Zahlungsdaten",
+   "ausrichtung": "start",
+   "versatz": 0.35
+  },
+  {
+   "klang": "typing/crisp3",
+   "wort": "Zahlungsdaten",
+   "ausrichtung": "start",
+   "versatz": 0.7
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "nichts",
+   "n": 1
+  },
+  {
+   "klang": "rolls/fastroll",
+   "wort": "vergisst",
+   "ausrichtung": "start",
+   "pegel": -24,
+   "laenge": 2.0
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "automatisch",
+   "pegel": -13
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Monat",
+   "n": 1,
+   "pan": 0.5
+  },
+  {
+   "klang": "swipes/flick",
+   "wort": "Monat",
+   "n": 2,
+   "pan": -0.5
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "Anbieter",
+   "pan": 0.4
+  },
+  {
+   "klang": "foley/domino",
+   "wort": "Kleine"
+  },
+  {
+   "klang": "foley/domino2",
+   "wort": "nichts",
+   "n": 2
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "aktiv"
+  },
+  {
+   "klang": "chimes/mid_wood",
+   "wort": "genau",
+   "n": 2
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "Rechnen",
+   "pan": -0.5,
+   "versatz": -0.05
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Drei"
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "vergessene"
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "Abos",
+   "n": 1
+  },
+  {
+   "klang": "ticks/ping",
+   "wort": "zehn"
+  },
+  {
+   "klang": "hits/punch",
+   "pegel": -14,
+   "versatz": 0.0,
+   "wort": "30",
+   "n": 2
+  },
+  {
+   "klang": "dings/ding_2296",
+   "pegel": -17,
+   "versatz": 0.0,
+   "wort": "30",
+   "n": 2
+  },
+  {
+   "klang": "foley/small_bell",
+   "pegel": -19,
+   "versatz": 0.04,
+   "wort": "30",
+   "n": 2
+  },
+  {
+   "klang": "rolls/standard",
+   "wort": "360",
+   "ausrichtung": "start",
+   "laenge": 0.9,
+   "pegel": -22
+  },
+  {
+   "klang": "hits/punch",
+   "pegel": -14,
+   "versatz": 0.9,
+   "wort": "360"
+  },
+  {
+   "klang": "dings/ding_2296",
+   "pegel": -17,
+   "versatz": 0.9,
+   "wort": "360"
+  },
+  {
+   "klang": "foley/small_bell",
+   "pegel": -19,
+   "versatz": 0.9400000000000001,
+   "wort": "360"
+  },
+  {
+   "klang": "glitch/scramble",
+   "wort": "Dinge"
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "allein",
+   "pan": 0.5
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "Vierte",
+   "pegel": -14
+  },
+  {
+   "klang": "shutter/quick",
+   "wort": "Vierte",
+   "versatz": 0.2
+  },
+  {
+   "klang": "risers/dark",
+   "wort": "kompliziert",
+   "ausrichtung": "start",
+   "pegel": -22
+  },
+  {
+   "klang": "buttons/blip",
+   "wort": "Versteckte"
+  },
+  {
+   "klang": "buttons/blip2",
+   "wort": "Klicks"
+  },
+  {
+   "klang": "glitch/mid",
+   "wort": "sicher"
+  },
+  {
+   "klang": "glitch/stutter",
+   "wort": "Rabatt"
+  },
+  {
+   "klang": "misc/deep",
+   "wort": "aufgibst"
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "gute"
+  },
+  {
+   "klang": "impacts/blast",
+   "wort": "Kündigungsbutton",
+   "pegel": -12
+  },
+  {
+   "klang": "glitch/crush",
+   "wort": "Kündigungsbutton",
+   "versatz": 0.1
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "2022"
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Bundesgerichtshof",
+   "pan": -0.4
+  },
+  {
+   "klang": "impacts/metal",
+   "wort": "entschieden",
+   "pegel": -12
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "entschieden",
+   "versatz": 0.3
+  },
+  {
+   "klang": "micro/crackle",
+   "wort": "Rabatt-Angebote",
+   "versatz": 0.25
+  },
+  {
+   "klang": "sweeps/up",
+   "wort": "Beste",
+   "pan": 0.4
+  },
+  {
+   "klang": "hits/kick",
+   "wort": "sofort",
+   "n": 1
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "sofort",
+   "n": 1
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "sofort",
+   "n": 1,
+   "versatz": 0.1
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Spieß",
+   "pan": -0.5
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Erstens"
+  },
+  {
+   "klang": "chimes/marimba2",
+   "wort": "Zweitens"
+  },
+  {
+   "klang": "chimes/marimba3",
+   "wort": "Drittens"
+  },
+  {
+   "klang": "dings/ding_1822",
+   "wort": "Abschluss"
+  },
+  {
+   "klang": "ticks/high",
+   "wort": "Erinnerung"
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "Kontoauszug"
+  },
+  {
+   "klang": "clicks/thock2",
+   "wort": "Store"
+  },
+  {
+   "klang": "clicks/thock3",
+   "wort": "Play"
+  },
+  {
+   "klang": "swishes/blade",
+   "wort": "fliegt",
+   "pan": 0.5
+  },
+  {
+   "klang": "swipes/glide",
+   "wort": "Nimm",
+   "pan": -0.4
+  },
+  {
+   "klang": "switches/off",
+   "wort": "check",
+   "versatz": 0.1
+  },
+  {
+   "klang": "switches/off2",
+   "wort": "check",
+   "versatz": 0.45
+  },
+  {
+   "klang": "switches/off3",
+   "wort": "check",
+   "versatz": 0.8
+  },
+  {
+   "klang": "dings/ding_2045",
+   "wort": "check",
+   "versatz": 0.9
+  },
+  {
+   "klang": "dings/ding_2167",
+   "wort": "check",
+   "versatz": 1.2
+  },
+  {
+   "klang": "dings/ding_22962",
+   "wort": "check",
+   "versatz": 1.5
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "Kommentare",
+   "versatz": -0.1
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "gefunden"
+  }
+ ]
+}
