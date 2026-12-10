@@ -512,6 +512,20 @@ Mono WAV files at 48 kHz named `m0` to `m5`, 1.7 to 2.5 seconds each. The names 
 | `m4.wav` | 1.8 s |
 | `m5.wav` | 1.7 s |
 
+## Short clicks (`clicks-short/`)
+
+Extremely short mono WAV files at 48 kHz, 37 to 62 ms each, for crisp UI clicks. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Tink | `tink.wav`, `tink2.wav`, `tink3.wav` | 37 ms |
+| Snap | `snap.wav`, `snap2.wav`, `snap3.wav` | 47 ms |
+| Soft | `soft.wav`, `soft2.wav`, `soft3.wav` | 53 ms |
+| Mouse | `mouse.wav`, `mouse2.wav`, `mouse3.wav` | 54 ms |
+| Glass | `glass.wav`, `glass2.wav`, `glass3.wav` | 62 ms |
+
+Tink, snap, soft and glass are different files from the ones with the same names in `clicks/`, `ticks-short/` and other folders.
+
 ## Usage in an HTML animation
 
 ```html
