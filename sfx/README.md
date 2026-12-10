@@ -159,12 +159,14 @@ function tick() {
 
 ## Chimes (`chimes/`)
 
-Short melodic mono WAV files at 48 kHz for success states, notifications and rewards. There are five instrument types with three variants each, plus one extra file.
+Short melodic mono WAV files at 48 kHz for success states, notifications and rewards. There are seven types with three variants each, plus one extra file.
 
 | Type | Files | Length |
 |---|---|---|
+| Mid wood | `mid_wood.wav`, `mid_wood2.wav`, `mid_wood3.wav` | 0.32 s |
 | Celesta | `celesta.wav`, `celesta2.wav`, `celesta3.wav` | 0.40–0.41 s |
 | Glockenspiel | `glock.wav`, `glock2.wav`, `glock3.wav` | 0.41–0.45 s |
+| Mid tine | `mid_tine.wav`, `mid_tine2.wav`, `mid_tine3.wav` | 0.43 s |
 | Flourish | `flourish.wav`, `flourish2.wav`, `flourish3.wav` | 0.49–0.53 s |
 | Pluck | `pluck.wav`, `pluck2.wav`, `pluck3.wav` | 0.49–0.52 s |
 | Marimba | `marimba.wav`, `marimba2.wav`, `marimba3.wav` | 0.56–0.61 s |
@@ -496,6 +498,19 @@ Mono WAV files at 48 kHz, 1.7 to 2.1 seconds each, for highlights, sparkles and 
 | `soft_bloom.wav` | 1.85 s |
 | `whoosh_glass.wav` | 1.91 s |
 | `reverse_bloom.wav` | 2.13 s |
+
+## M series (`m-series/`)
+
+Mono WAV files at 48 kHz named `m0` to `m5`, 1.7 to 2.5 seconds each. The names don't say what they are. They are a different set from `m0.wav` to `m4.wav` in the main `sfx/` folder, with different files and lengths.
+
+| File | Length |
+|---|---|
+| `m0.wav` | 2.3 s |
+| `m1.wav` | 2.0 s |
+| `m2.wav` | 1.8 s |
+| `m3.wav` | 2.5 s |
+| `m4.wav` | 1.8 s |
+| `m5.wav` | 1.7 s |
 
 ## Usage in an HTML animation
 
