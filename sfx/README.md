@@ -587,6 +587,23 @@ Short mono WAV files at 48 kHz of switches, judging by their names. Use `on` and
 | Latch | `latch.wav`, `latch2.wav`, `latch3.wav` | 0.21–0.22 s |
 | Rocker | `rocker.wav`, `rocker2.wav`, `rocker3.wav` | 0.23–0.24 s |
 
+## Voices (`voices/`)
+
+Mono WAV files at 24 kHz, named after first names. They are probably one voice sample per speaker. The files have not been listened to, so the content is not described here.
+
+| File | Length |
+|---|---|
+| `lena.wav` | 6.8 s |
+| `max.wav` | 7.3 s |
+| `ben.wav` | 7.5 s |
+| `mara.wav` | 7.8 s |
+| `jonas.wav` | 7.9 s |
+| `klaus.wav` | 8.5 s |
+| `hannes.wav` | 9.6 s |
+| `dylan.wav` | 12.6 s |
+
+These files use 24 kHz, unlike the rest of `sfx/`, which uses 48 kHz. Browsers resample automatically.
+
 ## Usage in an HTML animation
 
 ```html
