@@ -9,6 +9,9 @@ These files are a partial copy of a larger project. They don't build on their ow
 ```
 remotion/
   remotion.config.ts  render settings (JPEG frames, overwrite output)
+  REGELBUCH.md        rulebook for building a video (German)
+  BAUKASTEN.md        quick reference for building a scene (German)
+  looks/              four ready-made looks for theme.json
   index.ts            registers Root
   Root.tsx            compositions: "Probe" plus every video in videos/register.ts
   basis/              shared building blocks, with preview clips in vorschau/
@@ -34,6 +37,13 @@ Full-screen backgrounds. Each takes `t` (the current second) plus optional `farb
 **Previews:** `hintergruende/vorschau/` has a 5-second clip of each background, rendered at 304×540 (a scaled-down 9:16), 30 fps, no sound. Each file is named after its component without the `Hg` prefix, in lower case (`karo.mp4` shows `HgKaro`).
 
 [papier](hintergruende/vorschau/papier.mp4) · [karo](hintergruende/vorschau/karo.mp4) · [liniert](hintergruende/vorschau/liniert.mp4) · [punktraster](hintergruende/vorschau/punktraster.mp4) · [blaupause](hintergruende/vorschau/blaupause.mp4) · [verlauf](hintergruende/vorschau/verlauf.mp4) · [spotlight](hintergruende/vorschau/spotlight.mp4) · [vignette](hintergruende/vorschau/vignette.mp4) · [filmkorn](hintergruende/vorschau/filmkorn.mp4) · [streifen](hintergruende/vorschau/streifen.mp4) · [himmel](hintergruende/vorschau/himmel.mp4) · [nachthimmel](hintergruende/vorschau/nachthimmel.mp4) · [kreidetafel](hintergruende/vorschau/kreidetafel.mp4) · [korkwand](hintergruende/vorschau/korkwand.mp4) · [schreibtisch](hintergruende/vorschau/schreibtisch.mp4)
+
+## Rulebook, reference and looks
+
+- **`REGELBUCH.md`** is the rulebook Claude reads before building a video: format (1080×1920, 30 fps, 60–80 s), the 8-beat script structure, hook types, sourcing rules (every number needs a source in `quellen.md`), language and pacing, layout zones, cover rules, caption and the review checklist. It refers to Python tools under `werkzeug/` (`vertonen.py`, `neu.py`, `render.py`, `pruefe.py`, `cover.py`, …) that are not in this repo.
+- **`BAUKASTEN.md`** is the short reference for filling the template: data from `woerter.json`, timing helpers, components from `basis/lib`, layout, proven patterns and how to pick sound effects per visual event.
+- **`looks/`** holds four looks: `neutral` (paper white, ink, blue), `papier` (kraft paper, terracotta, Fraunces titles, dark explanation part), `nacht` (dark grey, cool blue, frame switch) and `pop` (vanilla yellow, pink, Bricolage Grotesque). Each sets `farben`, `schrift`, `untertitel` colors, `mechanik_wechsel.art` and `figur.farbe`. They are not complete `theme.json` files: `kanal`, `format`, `cover`, and the caption fields `an`, `y` and `groesse` still have to come from the base `theme.json`.
+- **`videos/LIESMICH.txt`** says that each finished video goes into its own folder `<date>-<topic>` with `video.mp4`, `cover.jpg` and `caption.txt`.
 
 ## `basis/`: shared building blocks
 
@@ -133,7 +143,7 @@ Icons take `size`, an optional `glow` (an X-ray style version) and `style`.
 
 All imports between the uploaded files now resolve. Still missing:
 
-- `theme.json`. `basis/theme.ts` loads it from `../../../theme.json`, so it sits outside this folder in the original project. It needs these fields: `kanal.name`, `kanal.einzeiler`, `kanal.handle`; `farben.hintergrund`, `flaeche`, `raster`, `text`, `text_leise`, `linie`, `negativ`, `positiv`, `markierung`, `akzent`, `dunkel_hintergrund`, `dunkel_akzent`, `dunkel_text`; `schrift.titel`, `text`, `mono`, `titel_gewicht`; `format.fps`, `breite`, `hoehe`; `mechanik_wechsel.art`; `cover.stil`; `untertitel` (`an`, `y`, `groesse`, `farbe`, `aktiv`, `pille`)
+- `theme.json` (the files in `looks/` cover only part of it). `basis/theme.ts` loads it from `../../../theme.json`, so it sits outside this folder in the original project. It needs these fields: `kanal.name`, `kanal.einzeiler`, `kanal.handle`; `farben.hintergrund`, `flaeche`, `raster`, `text`, `text_leise`, `linie`, `negativ`, `positiv`, `markierung`, `akzent`, `dunkel_hintergrund`, `dunkel_akzent`, `dunkel_text`; `schrift.titel`, `text`, `mono`, `titel_gewicht`; `format.fps`, `breite`, `hoehe`; `mechanik_wechsel.art`; `cover.stil`; `untertitel` (`an`, `y`, `groesse`, `farbe`, `aktiv`, `pille`)
 - `_basis`, used by `hintergruende/` (`AKZENT`, `C`, `HELL`, `MONO`, `mix`, `zufall`)
 - a `package.json` with `remotion`, `@remotion/cli` and `@remotion/google-fonts`
 - `woerter.json` and the audio file for any real video built from the template
