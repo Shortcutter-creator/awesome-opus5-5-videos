@@ -2,7 +2,19 @@
 
 React components for [Remotion](https://www.remotion.dev/) videos in portrait format (1080×1920): animated backgrounds, illustrations, figures and a thumbnail system. Code comments and names are in German.
 
-These files are a partial copy of a larger project. They don't build on their own yet, because some of the files they import are missing (see below).
+These files are a partial copy of a larger project. They don't build on their own yet, because a few files are missing (see below).
+
+## Layout
+
+```
+remotion/
+  index.ts            registers Root
+  Root.tsx            compositions: "Probe" plus every video in videos/register.ts
+  basis/              shared building blocks
+  videos/register.ts  list of videos (written by a script, empty here)
+  videos/kanal/       illustrations, thumbnails, figures, end sequence
+  hintergruende/      animated backgrounds
+```
 
 ## `hintergruende/`: backgrounds and stages
 
@@ -14,7 +26,17 @@ Full-screen backgrounds. Each takes `t` (the current second) plus optional `farb
 | `buehnen.tsx` | `HgVerlauf` (drifting gradient), `HgSpotlight` (spotlight with dust), `HgVignette` and `HgFilmkorn` (overlays), `HgStreifen` (moving diagonal stripes) |
 | `welten.tsx` | `HgHimmel` (sky with clouds), `HgNachthimmel` (night sky, moon, shooting star), `HgKreidetafel` (chalkboard), `HgKorkwand` (cork board with notes), `HgSchreibtisch` (desk from above) |
 
-## `kanal/`: illustrations, figures and covers
+## `basis/`: shared building blocks
+
+| File | Contents |
+|---|---|
+| `theme.ts` | Reads colors, fonts and format from `theme.json`. Exports the palette `C`, fonts `HEAD`/`TEXT`/`MONO`, `FPS`, `W`, `H`, and color helpers `rgba`, `mische`, `hell`, `kontrast`, `lesbar` |
+| `schriften.ts` | Loads one of 14 bundled Google Fonts (via `@remotion/google-fonts`) by the name set in `theme.json` |
+| `lib.tsx` | Timing helpers (`ease`, `lin`, `pop`, `life`, `countUp`), word anchors from the voice-over (`at`, `endOf`), word-by-word captions (`Captions`, `makeChunks`), `Stage` background with optional dark "mechanism" switch, `Header`, `Card`, `Chip`, `SourceCard`, `Bar`, `Stamp`, `EndCard` |
+| `Cover.tsx` | Three cover styles (`CoverFrage`, `CoverVergleich`, `CoverNah`) kept inside a 3:4 safe zone for the Instagram grid |
+| `Probe.tsx` | Five-second look test showing every building block with the current theme |
+
+## `videos/kanal/`: illustrations, figures and covers
 
 Icons take `size`, an optional `glow` (an X-ray style version) and `style`.
 
@@ -58,12 +80,8 @@ Icons take `size`, an optional `glow` (an X-ray style version) and `style`.
 
 ## Missing files
 
-All imports between the files in `kanal/` now resolve. These shared files are still missing:
+All imports between the uploaded files now resolve. Still missing:
 
-- `_basis` (used by `hintergruende/`): `AKZENT`, `C`, `HELL`, `MONO`, `mix`, `zufall`
-- `basis/lib` (used by `kanal/`): `C` (colors), `HEAD` and `MONO` (fonts), `Chip`, `Stamp`, `ease`, `pop`
-- `basis/theme` (used by `CoverNeu.tsx` and the `Thumbs` files): `THEME`
-
-Some files also import from the `remotion` package itself.
-
-`hintergruende/` imports `../_basis`, so `_basis` belongs one level above it. `kanal/` imports `../../basis/lib`, so `basis/` belongs two levels above it.
+- `theme.json`. `basis/theme.ts` loads it from `../../../theme.json`, so it sits outside this folder in the original project. It needs these fields: `kanal.name`, `kanal.einzeiler`, `kanal.handle`; `farben.hintergrund`, `flaeche`, `raster`, `text`, `text_leise`, `linie`, `negativ`, `positiv`, `markierung`, `akzent`, `dunkel_hintergrund`, `dunkel_akzent`, `dunkel_text`; `schrift.titel`, `text`, `mono`, `titel_gewicht`; `format.fps`, `breite`, `hoehe`; `mechanik_wechsel.art`; `untertitel` (`an`, `y`, `groesse`, `farbe`, `aktiv`, `pille`)
+- `_basis`, used by `hintergruende/` (`AKZENT`, `C`, `HELL`, `MONO`, `mix`, `zufall`)
+- a `package.json` with `remotion` and `@remotion/google-fonts`
