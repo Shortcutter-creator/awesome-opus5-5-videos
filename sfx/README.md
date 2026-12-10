@@ -554,6 +554,20 @@ A third set of mono WAV files at 48 kHz named `m0` to `m5`, 3.6 to 4.4 seconds e
 | `m4.wav` | 4.2 s |
 | `m5.wav` | 4.4 s |
 
+## Surface taps (`surface-taps/`)
+
+Short mono WAV files at 48 kHz, 120 to 153 ms each, of taps and knocks on different surfaces, judging by their names. The set is similar to `knocks/` but slightly longer. There are five types with three variants each.
+
+| Type | Files | Length |
+|---|---|---|
+| Finger | `finger.wav`, `finger2.wav`, `finger3.wav` | 121 ms |
+| Soft | `soft.wav`, `soft2.wav`, `soft3.wav` | 130 ms |
+| Table | `table.wav`, `table2.wav`, `table3.wav` | 135 ms |
+| Knuckle | `knuckle.wav`, `knuckle2.wav`, `knuckle3.wav` | 152 ms |
+| Glass | `glass.wav`, `glass2.wav`, `glass3.wav` | 153 ms |
+
+Finger, soft and glass are different files from the ones with the same names in `knocks/` and other folders.
+
 ## Usage in an HTML animation
 
 ```html
