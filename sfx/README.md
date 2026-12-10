@@ -59,6 +59,27 @@ Mono WAV files at 48 kHz, about 1 to 2.4 seconds each. The names give no hint of
 
 `soft_1.wav` and `soft_2.wav` were both uploaded as `soft.wav` but are different files.
 
+## Impacts and air
+
+Mono WAV files at 48 kHz.
+
+| File | Length | Description |
+|---|---|---|
+| `808.wav` | 2.05 s | 808 bass hit |
+| `deep.wav` | 2.05 s | Deep hit |
+| `gritty.wav` | 2.15 s | Gritty hit |
+| `long.wav` | 2.1 s | Long hit |
+| `pro.wav` | 2.1 s | Hit, "pro" variant |
+| `punch.wav` | 1.0 s | Punch |
+| `reverse.wav` | 1.5 s | Reversed sound |
+| `thump.wav` | 1.05 s | Thump |
+| `thump_airy.wav` | 0.9 s | Airy thump |
+| `thump_deep.wav` | 1.35 s | Deep thump |
+| `swell.wav` | 1.35 s | Swell |
+| `cape.wav` | 1.35 s | Cape flap |
+| `gust.wav` | 1.9 s | Wind gust |
+| `jet.wav` | 1.65 s | Jet fly-by |
+
 ## Usage in an HTML animation
 
 ```html
