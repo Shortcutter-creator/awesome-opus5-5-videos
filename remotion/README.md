@@ -45,7 +45,7 @@ Full-screen backgrounds. Each takes `t` (the current second) plus optional `farb
 | `Cover.tsx` | Three cover styles (`CoverFrage`, `CoverVergleich`, `CoverNah`) kept inside a 3:4 safe zone for the Instagram grid |
 | `Probe.tsx` | Five-second look test showing every building block with the current theme |
 
-**Previews:** `basis/vorschau/` has 5-second clips (304×540, 30 fps, no sound) of the building blocks. Going by the names: [buehne](basis/vorschau/buehne.mp4), [chips](basis/vorschau/chips.mp4), [balken](basis/vorschau/balken.mp4), [quellenkarte](basis/vorschau/quellenkarte.mp4), [stempel](basis/vorschau/stempel.mp4), [endkarte](basis/vorschau/endkarte.mp4), [roentgen-wechsel](basis/vorschau/roentgen-wechsel.mp4) show `Stage`, `Chip`, `Bar`, `SourceCard`, `Stamp`, `EndCard` and the dark switch (`mech`/`Wechsel`).
+**Previews:** `basis/vorschau/` has 5-second clips (304×540, 30 fps, no sound) of the building blocks. Going by the names: [buehne](basis/vorschau/buehne.mp4), [chips](basis/vorschau/chips.mp4), [balken](basis/vorschau/balken.mp4), [quellenkarte](basis/vorschau/quellenkarte.mp4), [stempel](basis/vorschau/stempel.mp4), [endkarte](basis/vorschau/endkarte.mp4), [roentgen-wechsel](basis/vorschau/roentgen-wechsel.mp4), [zaehler](basis/vorschau/zaehler.mp4), [untertitel](basis/vorschau/untertitel.mp4) show `Stage`, `Chip`, `Bar`, `SourceCard`, `Stamp`, `EndCard`, the dark switch (`mech`/`Wechsel`), a counting number (`countUp`) and the word-by-word captions (`Captions`).
 
 ## `videos/_vorlage/`: template for a new video
 
