@@ -1,0 +1,23 @@
+# Schläger und Ball · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Wenn du das in {5|fünf} Sekunden löst, bist du schlauer als {90|neunzig} Prozent.
+Klingt einfach.
+Ist es nicht.
+Bereit? [pause 0.5]
+Ein Schläger und ein Ball kosten zusammen {1,10 Euro.|einen Euro zehn.}
+Der Schläger kostet einen Euro mehr als der Ball.
+Wie viel kostet der Ball? [pause 5.3]
+Du hast {10|zehn} Cent gesagt, oder? [pause 0.7]
+Falsch.
+Das sagen fast alle.
+Rechne nach: Kostet der Ball {10|zehn} Cent, kostet der Schläger {1,10 Euro.|einen Euro zehn.}
+Zusammen wären das {1,20 Euro.|einen Euro zwanzig.}
+Die richtige Antwort lautet: [pause 0.5]
+{5|fünf} Cent!
+Der Schläger kostet dann {1,05 Euro.|einen Euro fünf.}
+Zusammen genau {1,10 Euro.|einen Euro zehn.}
+Dein Gehirn nimmt die schnelle Abkürzung, statt nachzudenken.
+Selbst an Elite-Unis wie Harvard und dem {MIT|M I T} hat ungefähr die Hälfte der Studierenden falsch geantwortet.
+Noch eins für dich: Seerosen verdoppeln sich jeden Tag.
+Nach {48|achtundvierzig} Tagen ist der See voll.
+Wann war er halb voll?
+Schreib's in die Kommentare!

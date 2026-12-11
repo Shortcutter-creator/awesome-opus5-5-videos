@@ -1,0 +1,401 @@
+{
+ "cues": [
+  {
+   "klang": "hits/sub",
+   "pegel": -13,
+   "versatz": 0.0,
+   "t": 0.25
+  },
+  {
+   "klang": "hits/kick",
+   "pegel": -16,
+   "versatz": 0.2,
+   "t": 0.25
+  },
+  {
+   "klang": "hits/sub",
+   "pegel": -13,
+   "versatz": 0.0,
+   "t": 1.1
+  },
+  {
+   "klang": "hits/kick",
+   "pegel": -16,
+   "versatz": 0.2,
+   "t": 1.1
+  },
+  {
+   "klang": "hits/sub",
+   "pegel": -13,
+   "versatz": 0.0,
+   "t": 1.95
+  },
+  {
+   "klang": "hits/kick",
+   "pegel": -16,
+   "versatz": 0.2,
+   "t": 1.95
+  },
+  {
+   "klang": "hits/sub",
+   "pegel": -13,
+   "versatz": 0.0,
+   "t": 2.8
+  },
+  {
+   "klang": "hits/kick",
+   "pegel": -16,
+   "versatz": 0.2,
+   "t": 2.8
+  },
+  {
+   "klang": "impacts/punch",
+   "t": 0.2,
+   "pegel": -12
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "90"
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Klingt",
+   "pan": 0.5,
+   "versatz": -0.05
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "Ist",
+   "n": 1
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "Bereit"
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Ein",
+   "pan": -0.4,
+   "versatz": -0.05
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Schläger",
+   "n": 1
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Ball",
+   "n": 1
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "zusammen",
+   "n": 1
+  },
+  {
+   "klang": "chimes/marimba2",
+   "wort": "mehr"
+  },
+  {
+   "klang": "risers/tension",
+   "wort": "Wie",
+   "ausrichtung": "start",
+   "pegel": -24
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 0.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 0.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 0.75,
+   "pegel": -20
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 1.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 1.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 1.75,
+   "pegel": -20
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 2.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 2.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 2.75,
+   "pegel": -20
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 3.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 3.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 3.75,
+   "pegel": -20
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 4.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 4.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "Ball",
+   "n": 3,
+   "ende": true,
+   "versatz": 4.75,
+   "pegel": -20
+  },
+  {
+   "klang": "glitch/crush",
+   "wort": "Falsch",
+   "pegel": -12
+  },
+  {
+   "klang": "misc/deep",
+   "wort": "Falsch",
+   "pegel": -14
+  },
+  {
+   "klang": "glitch/stutter",
+   "wort": "Falsch",
+   "versatz": 0.1
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "10",
+   "n": 1
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "alle"
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "Rechne",
+   "pan": -0.5,
+   "versatz": -0.05
+  },
+  {
+   "klang": "ticks/ping",
+   "wort": "10",
+   "n": 2
+  },
+  {
+   "klang": "ticks/ping2",
+   "wort": "1,10",
+   "n": 2
+  },
+  {
+   "klang": "buttons/fall",
+   "wort": "1,20"
+  },
+  {
+   "klang": "glitch/hit2",
+   "wort": "1,20",
+   "ende": true,
+   "versatz": 0.05
+  },
+  {
+   "klang": "risers/snatch",
+   "wort": "richtige",
+   "ausrichtung": "start",
+   "pegel": -22
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "5",
+   "n": 2,
+   "pegel": -12
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "5",
+   "n": 2
+  },
+  {
+   "klang": "ticks/ping3",
+   "wort": "1,05"
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "1,10",
+   "n": 3,
+   "ende": true,
+   "versatz": 0.05
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "1,10",
+   "n": 3,
+   "ende": true,
+   "versatz": 0.1
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "1,10",
+   "n": 3,
+   "ende": true,
+   "versatz": 0.2
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "Dein",
+   "pan": 0.4
+  },
+  {
+   "klang": "swishes/blade",
+   "wort": "Abkürzung",
+   "pan": 0.5
+  },
+  {
+   "klang": "accents/spark",
+   "wort": "Abkürzung",
+   "versatz": 0.15
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "nachzudenken",
+   "pan": -0.4
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Selbst",
+   "pan": 0.3
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Harvard"
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Hälfte",
+   "pegel": -13
+  },
+  {
+   "klang": "shutter/quick",
+   "wort": "falsch",
+   "n": 2,
+   "versatz": 0.3
+  },
+  {
+   "klang": "swipes/glide",
+   "wort": "Noch",
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "verdoppeln"
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "jeden"
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "Tag"
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "48"
+  },
+  {
+   "klang": "pops/tiny2",
+   "wort": "Tagen"
+  },
+  {
+   "klang": "chimes/glock",
+   "wort": "voll",
+   "n": 1
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "halb"
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "Schreib's"
+  },
+  {
+   "klang": "blips/tink",
+   "wort": "Kommentare"
+  }
+ ]
+}
