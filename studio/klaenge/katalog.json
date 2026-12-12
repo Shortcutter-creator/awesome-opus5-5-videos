@@ -6691,6 +6691,104 @@
     "kalimba_sanft"
    ],
    "beschreibung_en": "sanft, freundlich – für Gefühls- und Feiertagsthemen"
+  },
+  {
+   "id": "einzeln/synth_fall",
+   "gruppe": "Fall & Bass",
+   "datei": "klaenge/einzeln/synth_fall.wav",
+   "dauer": 4.0389375,
+   "spitze_s": 0.148,
+   "spitze_db": -1.38,
+   "varianten": 1,
+   "art": [
+    "einzeln",
+    "synth_fall"
+   ],
+   "beschreibung_en": "falling synth sweep"
+  },
+  {
+   "id": "einzeln/swell",
+   "gruppe": "Riser & Spannung",
+   "datei": "klaenge/einzeln/swell.wav",
+   "dauer": 1.3546875,
+   "spitze_s": 0.435,
+   "spitze_db": -1.14,
+   "varianten": 1,
+   "art": [
+    "einzeln",
+    "swell"
+   ],
+   "beschreibung_en": "rising swell"
+  },
+  {
+   "id": "einzeln/sub_sink",
+   "gruppe": "Fall & Bass",
+   "datei": "klaenge/einzeln/sub_sink.wav",
+   "dauer": 1.787125,
+   "spitze_s": 0.073,
+   "spitze_db": -1.1,
+   "varianten": 1,
+   "art": [
+    "einzeln",
+    "sub_sink"
+   ],
+   "beschreibung_en": "sinking sub-bass hit"
+  },
+  {
+   "id": "einzeln/swell_sting",
+   "gruppe": "Glanz & Sting",
+   "datei": "klaenge/einzeln/swell_sting.wav",
+   "dauer": 1.3,
+   "spitze_s": 0.467,
+   "spitze_db": -1.54,
+   "varianten": 1,
+   "art": [
+    "einzeln",
+    "swell_sting"
+   ],
+   "beschreibung_en": "swell into a sting"
+  },
+  {
+   "id": "einzeln/sweep_hit",
+   "gruppe": "Einschlag & Hit",
+   "datei": "klaenge/einzeln/sweep_hit.wav",
+   "dauer": 1.07,
+   "spitze_s": 0.321,
+   "spitze_db": -1.02,
+   "varianten": 1,
+   "art": [
+    "einzeln",
+    "sweep_hit"
+   ],
+   "beschreibung_en": "sweep into a hit"
+  },
+  {
+   "id": "einzeln/air_fall",
+   "gruppe": "Whoosh & Wischer",
+   "datei": "klaenge/einzeln/air_fall.wav",
+   "dauer": 2.0600833333333335,
+   "spitze_s": 0.107,
+   "spitze_db": -2.44,
+   "varianten": 1,
+   "art": [
+    "einzeln",
+    "air_fall"
+   ],
+   "beschreibung_en": "falling air whoosh"
+  },
+  {
+   "id": "einzeln/tape",
+   "gruppe": "Fall & Bass",
+   "datei": "klaenge/einzeln/tape.wav",
+   "dauer": 1.6302916666666667,
+   "spitze_s": 0.098,
+   "spitze_db": -1.27,
+   "varianten": 1,
+   "art": [
+    "einzeln",
+    "tape"
+   ],
+   "beschreibung_en": "tape stop"
   }
  ]
 }
