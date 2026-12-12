@@ -284,5 +284,8 @@
    "pegel": -18,
    "wort": "Folg"
   }
- ]
+ ],
+ "bett": {
+  "klang": "musikbett/pizzicato_frech"
+ }
 }

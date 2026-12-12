@@ -392,9 +392,9 @@ export const Video: React.FC = () => {
         <Szene t={t} a={S6} b={S7}><Musik t={t} /></Szene>
         <Szene t={t} a={S7} b={S8}><Kasse t={t} /></Szene>
         <Szene t={t} a={S8} b={S9}><Liste t={t} /></Szene>
-        <Szene t={t} a={S9} b={ENDE + 0.6}><Frage t={t} /></Szene>
+        <Szene t={t} a={S9} b={A("Folg")}><Frage t={t} /></Szene>
       </div>
-      <EndCard t={t} a={ENDE + 0.45} top={720} />
+      <EndCard t={t} a={A("Folg")} top={720} />
       <Captions t={t} chunks={CHUNKS} />
     </Stage>
   );
