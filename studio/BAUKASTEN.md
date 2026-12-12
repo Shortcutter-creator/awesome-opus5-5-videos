@@ -50,6 +50,32 @@ Zonen wie im Regelbuch (Bühne und Layout): Kopfzeile y ≈ 190 · **Inhalt y 26
 - `Card` ist absolut positioniert: Lage und Größe über `style` (`left/right/top/height` oder `left/top/width/height`). Breit = `left: 90, right: 90`. `SourceCard` sitzt standardmäßig bei `top: 270`, `left/right: 120`; mit `top` verschieben.
 - Diagramme und Zeichnungen groß anlegen (ganze Inhaltsbreite) und Schrift darin ≥ 24 px bei 390 px Handybreite (also ≥ 66 px im 1080er-Bild für Achsen, ≥ 58 px für Chips).
 
+## 4b · Figuren-Szenen (Pflicht für jedes neue Video)
+
+Jedes Video erzählt seine Alltagssituation **mit Figuren in echten Szenen**, nicht nur mit Karten und Zahlen. Bausteine: `src/basis/figuren.tsx` und `src/basis/kulissen.tsx`. Ansicht aller Posen und Kulissen: `npx remotion still src/index.ts Figuren-0 out.png` (0–5, Code in `src/probe/FigurenProbe.tsx`).
+
+```tsx
+import { Figur, Sprechblase } from "../../basis/figuren";
+import { BODEN, Szene, Einkaufswagen, Handy, Geschenk, Tasse, Zettel, Tuete, Geldschein, Karte, Stuhl } from "../../basis/kulissen";
+
+<Szene t={t} kulisse="supermarkt" kamera={{ a: aWort, zoom: 1.12, y: -60 }}
+  drueber={<Sprechblase t={t} a={A("teuer")} b={A("Kasse")} x={720} y={520} text="So teuer?!" links />}>
+  <Einkaufswagen x={560} y={BODEN} s={0.9} voll={ease(t, A("vollem"), A("vollem") + 1)} t={t} />
+  <Figur t={t} x={330} y={BODEN} s={1.15} look="du" pose="gehen" />
+  <Figur t={t} x={780} y={BODEN} s={1.15} look="verkaeuferin" richtung={-1}
+    vonPose="stehen" pose="zeigen" k={ease(t, A("hinten"), A("hinten") + 0.3)} gefuehl="lachen" spricht={t > A("Milch") && t < A("hinten") + 0.5} />
+</Szene>
+```
+
+- **Besetzung** (`look`): `du` (Hauptfigur, pinkes Shirt, immer der Zuschauer), `freundin`, `kumpel`, `oma`, `kind`, `chef`, `verkaeuferin`. Dieselben Figuren in jedem Video, damit man sie wiedererkennt. Eigene Looks als Objekt (`Look`) möglich.
+- **Posen** (`pose`): stehen, gehen, zeigen, jubeln, denken, schulter, schock, halten, winken, sitzen (mit `Stuhl`), handy, huefte. **Wechsel auf ein Wort:** `vonPose` + `pose` + `k={ease(t, a, a + 0.3)}`.
+- **Gefühle** (`gefuehl`): neutral, froh, lachen, traurig, schock, zweifel, wuetend, verliebt, muede, stolz. Das Gesicht muss zur Aussage passen; Gefühl auf das Schlüsselwort wechseln.
+- `spricht` bewegt den Mund (an, solange die Figur „redet“), `blick` −1..1, `richtung={-1}` spiegelt (zum Gegenüber schauen), `haelt={<Handy />}` legt ein Requisit in die vordere Hand.
+- **Kulissen** (`kulisse`): supermarkt, laden, kueche, wohnzimmer, weihnachten, schlafzimmer, buero, strasse, leer. Boden bei `BODEN` (1280), Füße dort, Größe `s` 1.0–1.3 (zwei Figuren nebeneinander bei x ≈ 330 und 760).
+- **Kamera:** `kamera={{ a, zoom, x, y, dauer }}` fährt einmal weich heran (0,3–0,5 s) – auf ein Schlüsselwort, z. B. Zoom aufs schockierte Gesicht. Zählt als Bild-Beat.
+- **Infos über der Szene statt statt der Szene:** Zahlen, Quellen, Chips und Stempel liegen als HTML über der Szene (`drueber` oder danach im JSX), die Figuren spielen weiter. Reine Grafik-Szenen ohne Figur nur kurz (Zahl groß, Quelle, Liste) und höchstens 40 % der Laufzeit.
+- **Bild-Beats mit Figuren:** Posenwechsel allein ist klein. Je Szene zusätzlich: Sprechblase, Requisit poppt, Kamerafahrt, Figur tritt auf/ab (x animieren mit `pose="gehen"`), Szenenwechsel in eine andere Kulisse.
+
 ## 5 · Muster, die nachweislich gut aussehen
 Aus der Starter-Vorschau „Ein Satz, drei Pakete“ (nur Starter-Bausteine):
 

@@ -12,6 +12,7 @@ Die Regeln stammen aus vielen echten Folgen eines Erklärkanals: Jede Regel steh
 |---|---|
 | Format | 1080 × 1920, 30 fps, Hochformat |
 | Länge | 55–65 s (Ziel ~60 s) |
+| Bild | Figuren in echten Alltagsszenen (Kulisse + Besetzung aus `basis/figuren.tsx`), Hauptfigur „du“; Karten und Zahlen nur als Beiwerk über der Szene |
 | Ton | Stimme vorne, darunter passende Geräusche je Bild-Ereignis + leises Musikbett, jedes Video ein anderes (9 eigene Betten, Gruppe „Musikbett“; BAUKASTEN § 9) |
 | Untertitel | Eingebrannt, Wort für Wort, 2–4 Wörter sichtbar |
 | Animation | Remotion, flaches 2D |

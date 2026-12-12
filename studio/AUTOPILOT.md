@@ -16,6 +16,7 @@ Ziel des Inhabers: Follower-Wachstum (Wunsch: 10.000 in vier Wochen). Reichweite
   - Ist es beim Einplanen schon weniger als 10 Minuten vor dem Termin oder danach, `mode: shareNow`. Ist ein Slot-B-Video erst nach 15:00 fertig, trotzdem posten (shareNow), aber das Slot-A-Video desselben Tages nicht vor 18:00.
 - Stimme: Qwen3-Stimmklon „Max“ (theme.json). Länge 55–65 s, Ziel 60 s (Vorgabe des Inhabers).
 - **Im Video nie den Kanalnamen (golden.diaryy, Handle) und nie das Thema als Titel/Kopfzeile zeigen oder sagen** (Vorgabe des Inhabers). `Header` und `EndCard` sind entsprechend umgebaut; keine eigenen Titel-, Themen- oder Kanal-Einblendungen bauen. Die Bildunterschrift (caption.txt) darf das Thema nennen.
+- **Figuren-Szenen sind Pflicht** (Vorgabe des Inhabers): Jedes Video spielt die Alltagssituation mit Figuren in echten Kulissen nach (BAUKASTEN § 4b, `basis/figuren.tsx`, `basis/kulissen.tsx`). Hauptfigur ist immer `du`. Mindestens 60 % der Laufzeit Szenen mit Figur, mindestens 3 Kulissen- oder Szenenwechsel, Gefühle und Posen wechseln auf Schlüsselwörter. Zahlen und Quellen liegen über der Szene. Im Prüfschritt auf dem Kontaktbogen kontrollieren, dass Figuren zu sehen sind und nichts verdeckt wird (Untertitel bei y 1360 unter den Füßen).
 - Ton: Stimme vorne, Geräusche je Bild-Ereignis, **leise Hintergrundmusik, jedes Mal eine andere**. Es gibt 9 eigene, lizenzfreie Musikbetten (`python3 werkzeug/suche.py --klaenge musikbett` bzw. Gruppe „Musikbett“ in `klaenge/katalog.json`, Beschreibung sagt die Stimmung). In `klaenge.json` immer `"bett": {"klang": "musikbett/<name>"}` setzen: passend zur Stimmung und **nicht dieselbe wie in den letzten 3 Videos** (Spalte „Musik“ in `log.md`). Ohne Eintrag wählt `klang.py` automatisch wechselnd. Lautheit −14 LUFS.
 - Pipeline: `studio/` (Paketordner). Regeln: `studio/REGELBUCH.md` und `studio/BAUKASTEN.md` vor dem ersten Schritt lesen.
 
@@ -44,7 +45,7 @@ In jeder Sitzung ist der Ponytail-Skill aktiv (Hooks in `.claude/settings.json`)
    werkzeug/.venv/bin/python werkzeug/vertonen.py videos/<ordner>
    werkzeug/.venv/bin/python werkzeug/pausen.py videos/<ordner>
    python3 werkzeug/neu.py videos/<ordner>
-   (Video.tsx Szene für Szene bauen; Vorbilder: produktionen/*/animation/Video.tsx)
+   (Video.tsx Szene für Szene bauen: Figuren-Szenen nach BAUKASTEN § 4b, Muster `vorlage/src/probe/FigurenProbe.tsx`; Takt, Klänge und Infokarten wie in produktionen/*/animation/Video.tsx – die älteren Produktionen haben noch keine Figuren, darin nicht stehen bleiben)
    (klaenge.json schreiben: jedes Bild-Ereignis ein Klang, mindestens 10 verschiedene; Suche: python3 werkzeug/suche.py --klaenge <Stichwort>)
    python3 werkzeug/render.py videos/<ordner>
    python3 werkzeug/pruefe.py videos/<ordner>
