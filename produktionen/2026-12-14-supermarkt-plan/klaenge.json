@@ -1,0 +1,288 @@
+{
+ "cues": [
+  {
+   "klang": "whooshes/short",
+   "t": 0.05,
+   "pegel": -16
+  },
+  {
+   "klang": "impacts/punch",
+   "t": 0.4,
+   "pegel": -13
+  },
+  {
+   "klang": "pops/bloop",
+   "t": 0.55
+  },
+  {
+   "klang": "swishes/whip",
+   "pan": 0.5,
+   "versatz": -0.1,
+   "wort": "kommst"
+  },
+  {
+   "klang": "pops/bubble",
+   "versatz": 0.15,
+   "pegel": -18,
+   "wort": "kommst"
+  },
+  {
+   "klang": "pops/bubble2",
+   "versatz": 0.24,
+   "pegel": -18,
+   "wort": "kommst"
+  },
+  {
+   "klang": "pops/bubble3",
+   "versatz": 0.32999999999999996,
+   "pegel": -18,
+   "wort": "kommst"
+  },
+  {
+   "klang": "pops/plink",
+   "versatz": 0.42000000000000004,
+   "pegel": -18,
+   "wort": "kommst"
+  },
+  {
+   "klang": "pops/plink2",
+   "versatz": 0.51,
+   "pegel": -18,
+   "wort": "kommst"
+  },
+  {
+   "klang": "pops/plink3",
+   "versatz": 0.6,
+   "pegel": -18,
+   "wort": "kommst"
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "Wagen"
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "Zufall"
+  },
+  {
+   "klang": "impacts/deep",
+   "pegel": -12,
+   "wort": "Plan"
+  },
+  {
+   "klang": "shutter/snap",
+   "versatz": 0.05,
+   "wort": "Plan"
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "hinten"
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Butter"
+  },
+  {
+   "klang": "risers/air",
+   "ausrichtung": "start",
+   "pegel": -24,
+   "wort": "Warum"
+  },
+  {
+   "klang": "rolls/fastroll",
+   "ausrichtung": "start",
+   "pegel": -24,
+   "laenge": 1.2,
+   "wort": "vorbeiläufst"
+  },
+  {
+   "klang": "dings/ding_2296",
+   "versatz": 0.5,
+   "wort": "vorbeiläufst"
+  },
+  {
+   "klang": "swishes/tight",
+   "pan": -0.5,
+   "versatz": -0.05,
+   "wort": "Vorne"
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "Brot"
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "pan": 0.3,
+   "wort": "hält"
+  },
+  {
+   "klang": "swipes/paper",
+   "pan": 0.5,
+   "wort": "Regal"
+  },
+  {
+   "klang": "taps/round",
+   "wort": "teuren"
+  },
+  {
+   "klang": "ticks/ping",
+   "wort": "Augenhöhe"
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "Günstige"
+  },
+  {
+   "klang": "clicks/tink2",
+   "wort": "unten",
+   "n": 1
+  },
+  {
+   "klang": "impacts/classic",
+   "pegel": -14,
+   "wort": "kaum"
+  },
+  {
+   "klang": "swishes/zing",
+   "pan": -0.5,
+   "versatz": -0.05,
+   "wort": "sogar"
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "Studie"
+  },
+  {
+   "klang": "chimes/glock",
+   "wort": "langsame"
+  },
+  {
+   "klang": "chimes/glock2",
+   "wort": "schnelle"
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "kauften"
+  },
+  {
+   "klang": "rolls/data",
+   "ausrichtung": "start",
+   "pegel": -24,
+   "versatz": -0.3,
+   "laenge": 0.5,
+   "wort": "38"
+  },
+  {
+   "klang": "hits/punch2",
+   "versatz": 0.15,
+   "wort": "38"
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Umsatz"
+  },
+  {
+   "klang": "whooshes/breath",
+   "versatz": -0.1,
+   "wort": "Kasse"
+  },
+  {
+   "klang": "foley/small_bell",
+   "versatz": 0.1,
+   "wort": "Kasse"
+  },
+  {
+   "klang": "pops/tiny",
+   "versatz": 0.0,
+   "pegel": -20,
+   "wort": "Süßigkeiten"
+  },
+  {
+   "klang": "pops/tiny2",
+   "versatz": 0.08,
+   "pegel": -20,
+   "wort": "Süßigkeiten"
+  },
+  {
+   "klang": "pops/tiny3",
+   "versatz": 0.16,
+   "pegel": -20,
+   "wort": "Süßigkeiten"
+  },
+  {
+   "klang": "pops/drop2",
+   "versatz": 0.24,
+   "pegel": -20,
+   "wort": "Süßigkeiten"
+  },
+  {
+   "klang": "pops/drop3",
+   "versatz": 0.32,
+   "pegel": -20,
+   "wort": "Süßigkeiten"
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "warten"
+  },
+  {
+   "klang": "ticks/detent2",
+   "versatz": 0.35,
+   "wort": "warten"
+  },
+  {
+   "klang": "swishes/bright",
+   "pan": 0.4,
+   "versatz": -0.05,
+   "wort": "Also"
+  },
+  {
+   "klang": "typing/crisp",
+   "versatz": 0.2,
+   "wort": "Einkaufszettel"
+  },
+  {
+   "klang": "chimes/mid_wood",
+   "versatz": 0.3,
+   "wort": "Einkaufszettel"
+  },
+  {
+   "klang": "chimes/mid_wood2",
+   "versatz": 0.3,
+   "wort": "Schau"
+  },
+  {
+   "klang": "chimes/mid_wood3",
+   "versatz": 0.3,
+   "wort": "direkt"
+  },
+  {
+   "klang": "accents/zip_ping",
+   "versatz": 0.3,
+   "wort": "Milch",
+   "n": 3
+  },
+  {
+   "klang": "chimes/flourish",
+   "versatz": 0.35,
+   "pegel": -18,
+   "wort": "Milch",
+   "n": 3
+  },
+  {
+   "klang": "swishes/whip",
+   "pan": -0.5,
+   "versatz": -0.05,
+   "wort": "Welchen"
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "Kommentare"
+  },
+  {
+   "klang": "chimes/up4",
+   "pegel": -18,
+   "wort": "Folg"
+  }
+ ]
+}
