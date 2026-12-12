@@ -11,7 +11,7 @@ Die Regeln stammen aus vielen echten Folgen eines Erklärkanals: Jede Regel steh
 | Eigenschaft | Wert |
 |---|---|
 | Format | 1080 × 1920, 30 fps, Hochformat |
-| Länge | 60–80 s (Ziel ~70 s) |
+| Länge | 55–65 s (Ziel ~60 s) |
 | Ton | Stimme vorne, darunter passende Geräusche je Bild-Ereignis + leises Musikbett (BAUKASTEN § 9) |
 | Untertitel | Eingebrannt, Wort für Wort, 2–4 Wörter sichtbar |
 | Animation | Remotion, flaches 2D |
@@ -130,7 +130,7 @@ Zu jeder Studie und jeder Zahl gehört im Bild eine kleine Quellenkarte: eine Ze
 
 ## 3 · Skript-Formel: 8 Takte
 
-Jedes Skript folgt derselben Abfolge. Die Wiederholung ist gewollt, sie macht den Kanal wiedererkennbar. Gesamtlänge 60–80 s. Rechne am Ende nach gemessener Dauer, nicht nach Wortzahl.
+Jedes Skript folgt derselben Abfolge. Die Wiederholung ist gewollt, sie macht den Kanal wiedererkennbar. Gesamtlänge 55–65 s (Ziel ~60 s). Rechne am Ende nach gemessener Dauer, nicht nach Wortzahl.
 
 `skript.txt`: eine Zeile je Satzgruppe, Zahlen als `{Anzeige|Sprechform}` (siehe Abschnitt 4).
 
@@ -145,7 +145,7 @@ Jedes Skript folgt derselben Abfolge. Die Wiederholung ist gewollt, sie macht de
 | 7 | Pointe | 1 Satz | Merksatz zum Mitnehmen |
 | 8 | Abgang | 5–8 s | Teilen-Satz, Folgen-Einladung |
 
-Die Zeitfenster sind Richtwerte für ein ~70-s-Video. Bei kürzeren oder längeren Videos verschieben sie sich proportional; der Hook bleibt bei 0–3 s und die Wende liegt vor der Hälfte.
+Die Zeitfenster sind Richtwerte für ein ~60-s-Video (auf 60 s gestaucht). Bei kürzeren oder längeren Videos verschieben sie sich proportional; der Hook bleibt bei 0–3 s und die Wende liegt vor der Hälfte.
 
 ### 1 · Hook (0–3 s)
 Siehe Abschnitt 1. Ein bis zwei kurze Sätze.
@@ -187,7 +187,7 @@ Siehe Abschnitt 7.
 Wenn das Thema eine belegte Geschichte hat, kommt sie vor die Pointe (Takt 6/7). Wenn es sich eignet, baut Takt 4 eine Mitrate-Pause ein (Abschnitt 6).
 
 ### Länge
-- **Ziel ~70 s, 60–80 s erlaubt.** Warum: Erfahrung aus den Folgen: Bis Sekunde 90 springen zu viele Zuschauer ab. Skript danach bemessen, nicht strecken.
+- **Ziel ~60 s, 55–65 s erlaubt (Vorgabe des Kanalinhabers).** Warum: Erfahrung aus den Folgen: Bis Sekunde 90 springen zu viele Zuschauer ab. Skript danach bemessen, nicht strecken.
 - Ist die Sprechzeit zu kurz, füge **ein bis zwei belegte Sätze** hinzu (Detail, Zahl, Beispiel), statt langsamer zu sprechen oder einen Nachspann zu dehnen.
 - Ist sie zu lang, streiche ganze Sätze im Skript, nicht die Pausen. Nachträgliches Kürzen ohne Neuvertonung geht an den leisesten Stellen, aber Wortzeiten müssen mitwandern (Abschnitt 5, Anker).
 - Deutsch braucht rund 15 % mehr Silben als Englisch. Beim Nachbau eines englischen Vorbilds das Skript straffen, nicht das Tempo hochziehen.
@@ -560,7 +560,7 @@ Pfad der `video.mp4`, Länge, Ergebnis von `pruefe.py` (alle Zeilen), was du in 
 | Kein Beleg für Zitat oder Zahl | Nicht veröffentlichbar | Streichen oder ehrlich umformulieren |
 | Karte mit falscher Form oder erfundener "Kreuzung" | Fehler fällt sofort auf | Echte Daten, Elemente aus eigener Liste |
 | Scheinbar harmlose Luxusbeispiele ohne Zahl im Übertrag | Nicht nachvollziehbar | Zwei bis drei Alltagsbetriebe mit Euro-Preis |
-| Zu lange Videos (über 90 s) | Abbruch | Ziel ~70 s |
+| Zu lange Videos (über 90 s) | Abbruch | Ziel ~60 s |
 | Viele Prüfrunden auf Perfektion | Zeitverlust | Höchstens 5, Rest ehrlich nennen |
 | Bausteine oder Vorlage verändert | Bricht andere Videos | Neues im Ordner des Videos |
 
