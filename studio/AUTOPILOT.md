@@ -16,7 +16,7 @@ Ziel des Inhabers: Follower-Wachstum (Wunsch: 10.000 in vier Wochen). Reichweite
   - Ist es beim Einplanen schon weniger als 10 Minuten vor dem Termin oder danach, `mode: shareNow`. Ist ein Slot-B-Video erst nach 15:00 fertig, trotzdem posten (shareNow), aber das Slot-A-Video desselben Tages nicht vor 18:00.
 - Stimme: Qwen3-Stimmklon „Max“ (theme.json). Länge 55–65 s, Ziel 60 s (Vorgabe des Inhabers).
 - **Im Video nie den Kanalnamen (golden.diaryy, Handle) und nie das Thema als Titel/Kopfzeile zeigen oder sagen** (Vorgabe des Inhabers). `Header` und `EndCard` sind entsprechend umgebaut; keine eigenen Titel-, Themen- oder Kanal-Einblendungen bauen. Die Bildunterschrift (caption.txt) darf das Thema nennen.
-- Ton: kein Musikbett, Geräusche −3 dB (`geraeusche.klaenge_db`), Lautheit −16 LUFS. So bleibt Platz für einen TikTok-Sound. In `klaenge.json` kein `bett` eintragen.
+- Ton: Stimme vorne, Geräusche je Bild-Ereignis, **leise Hintergrundmusik, jedes Mal eine andere**. Es gibt 9 eigene, lizenzfreie Musikbetten (`python3 werkzeug/suche.py --klaenge musikbett` bzw. Gruppe „Musikbett“ in `klaenge/katalog.json`, Beschreibung sagt die Stimmung). In `klaenge.json` immer `"bett": {"klang": "musikbett/<name>"}` setzen: passend zur Stimmung und **nicht dieselbe wie in den letzten 3 Videos** (Spalte „Musik“ in `log.md`). Ohne Eintrag wählt `klang.py` automatisch wechselnd. Lautheit −14 LUFS.
 - Pipeline: `studio/` (Paketordner). Regeln: `studio/REGELBUCH.md` und `studio/BAUKASTEN.md` vor dem ersten Schritt lesen.
 
 ## Ponytail-Modus
@@ -58,7 +58,7 @@ In jeder Sitzung ist der Ponytail-Skill aktiv (Hooks in `.claude/settings.json`)
     - TikTok: `create_post` mit `channelId` TikTok, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` 18:00, `text` = caption.txt, `assets: [{video:{id}}]`, `metadata.tiktok: {isAiGenerated: true}`.
     - Instagram: gleiches Asset, `metadata.instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`.
     - Bei Fehler einmal mit korrigierten Feldern wiederholen, dann aufgeben und im Log vermerken.
-12. **Protokoll.** Zeile in `studio/plan/log.md` (Datum mit Slot, z. B. `Mo 14.12.2026 B`, Ordner, Format, Hook, Post-IDs), Thema in `themen.md` auf `gepostet` setzen. Committen, pushen.
+12. **Protokoll.** Zeile in `studio/plan/log.md` (Datum mit Slot, z. B. `Mo 14.12.2026 B`, Ordner, Format, Hook, Musik, Post-IDs), Thema in `themen.md` auf `gepostet` setzen. Committen, pushen.
 
 ## Parallel laufende Läufe
 

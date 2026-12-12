@@ -6,7 +6,7 @@ render.py ruft das automatisch auf, sobald videos/<ordner>/klaenge.json existier
 
 klaenge.json (Beispiel, alle Felder außer „klang“ und Zeit sind freiwillig):
 {
-  "bett": {"klang": "musikbett/bett_loop", "lautstaerke": 0.19, "wort": "160"},
+  "bett": {"klang": "musikbett/bett_loop", "lautstaerke": 0.19, "wort": "160"},   # klang: eine id der Gruppe „Musikbett“ oder "wechsel"
   "cues": [
     {"klang": "pro_impact/short", "wort": "160", "pegel": -12},
     {"klang": "mallet/marimba", "wort": "50", "n": 2, "ton": "D4"},
@@ -125,6 +125,14 @@ def plane(ordner: Path) -> tuple[list[dict], dict | None]:
         bett["klang"] = g.get("bett") or "musikbett/bett_loop"
     if bett:
         bid = bett.get("klang", "musikbett/bett_loop")
+        if bid == "wechsel":  # jedes Video eine andere Musik: aus Datum + Slug gewählt, damit Nachbarvideos verschieden klingen
+            betten = sorted(k for k, v in kat.items() if v.get("gruppe") == "Musikbett")
+            try:
+                tag = __import__("datetime").date.fromisoformat(ordner.name[:10]).toordinal()
+            except ValueError:
+                tag = 0
+            bid = betten[(tag * 3 + __import__("zlib").crc32(ordner.name.encode())) % len(betten)]
+            print(f"Musikbett (Wechsel): {bid}")
         if bid not in kat:
             raise SystemExit(f"klaenge.json: Musikbett „{bid}“ gibt es nicht.")
         start = zeitpunkt(bett, ws) if ("t" in bett or "wort" in bett) else ws[0]["s"]
