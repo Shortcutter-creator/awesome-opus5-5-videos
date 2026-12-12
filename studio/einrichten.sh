@@ -16,4 +16,5 @@ fi
 if [ ! -f stimmen/qwen3-pytorch-base/model.safetensors ] || [ ! -x werkzeug/.venv/bin/python ]; then
   python3 werkzeug/stimme_einrichten.py --qwen || echo "WARN: Stimme einrichten fehlgeschlagen"
 fi
+[ -f vorlage/src/videos/register.ts ] || (cd werkzeug && python3 -c "import neu; neu.register_schreiben()")
 echo "studio bereit"

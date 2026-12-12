@@ -8,3 +8,4 @@ videos/*/
 !videos/.gitkeep
 vorlage/src/videos/2*/
 vorlage/public/videos/
+vorlage/src/videos/register.ts
