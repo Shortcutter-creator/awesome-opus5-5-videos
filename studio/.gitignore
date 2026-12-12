@@ -1,8 +1,8 @@
-vorlage/node_modules/
+vorlage/node_modules
 vorlage/out/
-werkzeug/.venv/
+werkzeug/.venv
 werkzeug/__pycache__/
-stimmen/qwen3-pytorch-base/
+stimmen/qwen3-pytorch-base
 stimmen/qwen3-*/
 videos/*/
 !videos/.gitkeep
