@@ -17,6 +17,10 @@ Ziel des Inhabers: Follower-Wachstum (Wunsch: 10.000 in vier Wochen). Reichweite
 - Stimme: Qwen3-Stimmklon „Max“ (theme.json). Länge 55–65 s, Ziel 60 s (Vorgabe des Inhabers).
 - Pipeline: `studio/` (Paketordner). Regeln: `studio/REGELBUCH.md` und `studio/BAUKASTEN.md` vor dem ersten Schritt lesen.
 
+## Ponytail-Modus
+
+In jeder Sitzung ist der Ponytail-Skill aktiv (Hooks in `.claude/settings.json`). Er gilt für die Code-Qualität: keine unnötigen Hilfsfunktionen oder Abstraktionen in Video.tsx und Werkzeugen. Er gilt **nicht** für die Videos: Szenen, Animationen, Klänge und Effekte bleiben so reichhaltig, wie REGELBUCH und BAUKASTEN es verlangen (jedes Bild-Ereignis ein Klang, Bild-Beats, kein Durchhänger). Kein Prüfschritt wird wegen Ponytail ausgelassen.
+
 ## Was nicht erlaubt ist
 
 - Keine fremden Videos, Bilder, Musik oder Tonspuren herunterladen oder einbauen. Trends dürfen Themen und Formate anregen, das Material ist immer selbst animiert, die Klänge kommen aus `sfx/`.
