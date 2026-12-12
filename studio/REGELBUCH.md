@@ -12,7 +12,7 @@ Die Regeln stammen aus vielen echten Folgen eines Erklärkanals: Jede Regel steh
 |---|---|
 | Format | 1080 × 1920, 30 fps, Hochformat |
 | Länge | 55–65 s (Ziel ~60 s) |
-| Ton | Stimme vorne, darunter passende Geräusche je Bild-Ereignis + leises Musikbett (BAUKASTEN § 9) |
+| Ton | Stimme vorne, darunter passende Geräusche je Bild-Ereignis, **kein Musikbett** (Platz für einen TikTok-Sound, den der Inhaber in der App dazulegt; Geräusche −3 dB, Lautheit −16 LUFS über theme.json) |
 | Untertitel | Eingebrannt, Wort für Wort, 2–4 Wörter sichtbar |
 | Animation | Remotion, flaches 2D |
 | Ergebnis | `videos/<JJJJ-MM-TT>-<slug>/` mit `skript.txt`, `quellen.md`, `caption.txt`, `video.mp4`, `cover.jpg` |
@@ -515,7 +515,7 @@ In der ersten Stunde antworten. Fragen und Inhaltliches zuerst; auf Lob reichen 
 5. Korrigieren, neu rendern, wiederholen. **Höchstens 5 Runden.** Dann bewusst ablehnen oder dem Nutzer die Restschwäche nennen.
 
 ### Was `pruefe.py` misst
-Länge, erster Satz fertig ≤ 3 s, Stimme ab Frame 0, Silben pro Sekunde, Bild-Beats pro Sekunde, längste Ruhe, Lautheit (Ziel `format.lautheit_lufs`, −14 LUFS), Wort-Anker, Vorkommen der acht Takte.
+Länge, erster Satz fertig ≤ 3 s, Stimme ab Frame 0, Silben pro Sekunde, Bild-Beats pro Sekunde, längste Ruhe, Lautheit (Ziel `format.lautheit_lufs`, −16 LUFS), Wort-Anker, Vorkommen der acht Takte.
 
 ### Keine Messwert-Tricks
 **Verboten:** periodisches Aufleuchten, Flackern, Stroboskop-Effekte, Pulsieren nur, damit der Detektor anschlägt. Der Detektor misst Frame-Differenzen, er bewertet nicht die Qualität. Gibt es eine Ruhephase, mach sie durch ein **echtes Ereignis auf einem Wort** lebendiger (Kamerafahrt, Aufhellen einer Karte, ein Objekt, das etwas tut). Wenn das nicht möglich ist, verfehle den Messpunkt knapp. Im dunklen Erklärteil darf die Messung mehr Ruhe zeigen, wenn dort sichtbar etwas arbeitet; die Sichtprüfung entscheidet.

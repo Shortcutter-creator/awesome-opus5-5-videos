@@ -53,7 +53,7 @@
       55,
       65
     ],
-    "lautheit_lufs": -14
+    "lautheit_lufs": -16
   },
   "mechanik_wechsel": {
     "art": "dunkel"
@@ -63,6 +63,7 @@
   },
   "geraeusche": {
     "an": true,
-    "bett": ""
+    "bett": "",
+    "klaenge_db": -3
   }
 }

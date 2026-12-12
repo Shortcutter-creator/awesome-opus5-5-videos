@@ -92,6 +92,7 @@ def plane(ordner: Path) -> tuple[list[dict], dict | None]:
     ws = json.loads((ordner / "woerter.json").read_text(encoding="utf-8"))["words"]
     gezaehlt: dict[str, int] = {}
     cues = []
+    trim = float((lade_theme().get("geraeusche") or {}).get("klaenge_db", 0))  # Platz für einen späteren Plattform-Sound
     for cue in plan.get("cues", []):
         kid = str(cue.get("klang", "")).removesuffix(".wav")
         if kid not in kat:
@@ -114,7 +115,7 @@ def plane(ordner: Path) -> tuple[list[dict], dict | None]:
         pegel = min(float(cue.get("pegel", STANDARD_PEGEL.get(k["gruppe"], -20))), DECKEL)
         t = zeitpunkt(cue, ws)
         versatz = (k["spitze_s"] / faktor) if cue.get("ausrichtung", "spitze") == "spitze" else 0.0
-        cues.append({"id": kid, "datei": datei, "t": t, "start": t - versatz, "db": pegel - k["spitze_db"], "faktor": faktor,
+        cues.append({"id": kid, "datei": datei, "t": t, "start": t - versatz, "db": pegel + trim - k["spitze_db"], "faktor": faktor,
                      "pan": max(-1.0, min(1.0, float(cue.get("pan", 0)))), "laenge": cue.get("laenge"), "pegel": pegel})
     g = lade_theme().get("geraeusche") or {}
     bett = plan.get("bett", {} if g.get("bett", "musikbett/bett_loop") else None)

@@ -15,6 +15,7 @@ Ziel des Inhabers: Follower-Wachstum (Wunsch: 10.000 in vier Wochen). Reichweite
   - **Slot A** = Lauf, der ab 08:00 Uhr startet. Jeden Tag. Veröffentlichung 18:00 Uhr, `dueAt` = `<datum>T18:00:00+01:00`.
   - Ist es beim Einplanen schon weniger als 10 Minuten vor dem Termin oder danach, `mode: shareNow`. Ist ein Slot-B-Video erst nach 15:00 fertig, trotzdem posten (shareNow), aber das Slot-A-Video desselben Tages nicht vor 18:00.
 - Stimme: Qwen3-Stimmklon „Max“ (theme.json). Länge 55–65 s, Ziel 60 s (Vorgabe des Inhabers).
+- Ton: kein Musikbett, Geräusche −3 dB (`geraeusche.klaenge_db`), Lautheit −16 LUFS. So bleibt Platz für einen TikTok-Sound. In `klaenge.json` kein `bett` eintragen.
 - Pipeline: `studio/` (Paketordner). Regeln: `studio/REGELBUCH.md` und `studio/BAUKASTEN.md` vor dem ersten Schritt lesen.
 
 ## Ponytail-Modus
