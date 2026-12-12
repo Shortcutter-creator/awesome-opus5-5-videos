@@ -182,32 +182,8 @@ export const ScanBar = Wechsel;
 // ---------------------------------------------------------------------------
 // Kopfzeile, Karten, Chips
 // ---------------------------------------------------------------------------
-/** Kopfzeile: links der Kanalname, rechts das Thema. `fall` ist der alte Name von `thema`. */
-export const Header: React.FC<{ t: number; a: number; thema?: string; fall?: string; nr?: string; x?: number }> = ({ t, a, thema, fall, x = 0 }) => {
-  const p = ease(t, a, a + 0.4);
-  return (
-    <div
-      style={{
-        position: "absolute",
-        top: 190,
-        left: 96,
-        right: 96,
-        display: "flex",
-        justifyContent: "space-between",
-        fontFamily: MONO,
-        fontSize: 26,
-        letterSpacing: 3,
-        color: x > 0.5 ? C.glow : C.ink,
-        opacity: p,
-        transform: `translateY(${(1 - p) * -16}px)`,
-        textTransform: "uppercase",
-      }}
-    >
-      <b style={{ fontWeight: 700 }}>{THEME.kanal.name}</b>
-      <span style={{ opacity: 0.75 }}>{thema ?? fall ?? ""}</span>
-    </div>
-  );
-};
+/** Kopfzeile: abgeschaltet. Vorgabe des Inhabers: weder Kanalname noch Thema im Video. Bleibt als No-op, damit ältere Videos ohne Änderung laufen. */
+export const Header: React.FC<{ t: number; a: number; thema?: string; fall?: string; nr?: string; x?: number }> = () => null;
 
 export const Card: React.FC<{ style?: React.CSSProperties; dark?: boolean; children?: React.ReactNode }> = ({ style, dark, children }) => (
   <div
@@ -335,19 +311,14 @@ export const Stamp: React.FC<{ t: number; a: number; text: string; x: number; y:
 // ---------------------------------------------------------------------------
 // Abschluss
 // ---------------------------------------------------------------------------
-/** Schlichte End-Karte mit Kanalname, Einzeiler und Folgen-Hinweis (aus theme.json → kanal). */
+/** End-Karte ohne Kanalname und ohne Thema (Vorgabe des Inhabers): nur ein Folgen-Knopf. */
 export const EndCard: React.FC<{ t: number; a: number; top?: number }> = ({ t, a, top = 1000 }) => {
   const p = pop(t, a, 160, 14);
-  const p2 = ease(t, a + 0.25, a + 0.6);
   if (t < a) return null;
   return (
-    <div style={{ position: "absolute", left: 90, right: 90, top, display: "flex", flexDirection: "column", alignItems: "center", opacity: Math.min(1, p), textAlign: "center" }}>
-      <div style={{ fontFamily: HEAD, fontWeight: TITEL_GEWICHT, fontSize: 112, letterSpacing: -3, lineHeight: 1, color: C.ink, transform: `scale(${0.85 + 0.15 * p})` }}>
-        {THEME.kanal.name}
-      </div>
-      <div style={{ fontFamily: MONO, fontSize: 28, letterSpacing: 3, color: C.muted, marginTop: 14, opacity: p2, textTransform: "uppercase" }}>{THEME.kanal.einzeiler}</div>
-      <div style={{ marginTop: 34, opacity: p2, transform: `translateY(${(1 - p2) * 20}px)` }}>
-        <Chip text={`Folgen  ·  ${THEME.kanal.handle}`} size={32} style={{ padding: "14px 30px", boxShadow: `6px 6px 0 ${C.accent}`, textTransform: "none" }} />
+    <div style={{ position: "absolute", left: 90, right: 90, top, display: "flex", justifyContent: "center", opacity: Math.min(1, p) }}>
+      <div style={{ transform: `scale(${0.85 + 0.15 * p})` }}>
+        <Chip text="+  Folgen" size={44} style={{ padding: "18px 44px", boxShadow: `6px 6px 0 ${C.accent}`, textTransform: "none" }} />
       </div>
     </div>
   );

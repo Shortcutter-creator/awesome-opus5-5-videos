@@ -37,26 +37,8 @@ export const CoverZeile: React.FC<{ text: string; farbe?: string; size?: number;
   </div>
 );
 
-/** Kleines Kanal-Badge oben in der Safe-Zone. */
-const Badge: React.FC<{ dunkel?: boolean }> = ({ dunkel }) => (
-  <div style={{ position: "absolute", top: SAFE.oben + 40, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
-    <span
-      style={{
-        fontFamily: MONO,
-        fontWeight: 700,
-        fontSize: 30,
-        letterSpacing: 5,
-        textTransform: "uppercase",
-        color: dunkel ? C.darkText : C.ink,
-        border: `3px solid ${dunkel ? rgba(C.darkText, 0.5) : C.ink}`,
-        borderRadius: 999,
-        padding: "8px 26px",
-      }}
-    >
-      {THEME.kanal.name}
-    </span>
-  </div>
-);
+/** Kanal-Badge abgeschaltet (Vorgabe des Inhabers: kein Kanalname). */
+const Badge: React.FC<{ dunkel?: boolean }> = () => null;
 
 /**
  * Stil „frage“: direkte Frage groß auf dunklem Grund, darunter das Hauptobjekt.

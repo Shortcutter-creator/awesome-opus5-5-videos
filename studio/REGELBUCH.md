@@ -391,6 +391,8 @@ Gesamter Abspann **5–8 s** (`abspann.dauer_max_s`). Warum: Wer bis zum Ende sc
 - Der Standardsatz steht in `theme.json → abspann.teilen_satz`; passe den Empfänger an das Thema an.
 
 ### Folgen-Einladung
+
+**Kanalinhaber-Vorgabe:** Kanalname und Thema erscheinen nie im Video, weder als Kopfzeile, Titel, Einblendung noch gesprochen. Folgen-Einladung ohne Namen („Folg mir für mehr …“).
 - Warm und persönlich, in eigenen Worten: "Und wenn dir so etwas gefällt, folg mir gerne. Hier erkläre ich dir jeden Tag, was hinter den Dingen steckt, die du täglich benutzt."
 - Der Standardsatz steht in `theme.json → abspann.folgen_satz`.
 - Auch als Wette oder Mutprobe möglich ("Schaffst du es nicht, musst du mir folgen") – wenn es zum Thema passt.
