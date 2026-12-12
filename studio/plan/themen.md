@@ -12,7 +12,7 @@ Formate:
 
 | # | Termin | Format | Thema | Hook-Idee | Status |
 |---|---|---|---|---|---|
-| 1 | Mo 14.12. | falle | Supermarkt-Psychologie: warum die Milch ganz hinten steht | „Der Supermarkt hat einen Plan für deinen Einkauf. Und du läufst ihn jeden Tag ab.“ | offen |
+| 1 | Mo 14.12. | falle | Supermarkt-Psychologie: warum die Milch ganz hinten steht | „Der Supermarkt hat einen Plan für deinen Einkauf. Und du läufst ihn jeden Tag ab.“ | eingeplant (vorproduziert am 12.12.) |
 | 2 | Di 15.12. | kopf | Geschenke: Warum teure Geschenke nicht mehr Freude machen (Flynn & Adams 2009) | „Dein teures Geschenk freut ihn weniger, als du denkst.“ | offen |
 | 3 | Mi 16.12. | raetsel | Seerosen-Rätsel (CRT-Frage 3, Frederick 2005) | „Nur jeder Zweite löst diese Frage richtig.“ | offen |
 | 4 | Do 17.12. | warum | Warum fühlt sich die Woche vor Weihnachten so kurz an? (Zeitwahrnehmung) | „Diese Woche ist nicht kürzer. Dein Kopf lügt dich an.“ | offen |
