@@ -1,0 +1,10 @@
+vorlage/node_modules/
+vorlage/out/
+werkzeug/.venv/
+werkzeug/__pycache__/
+stimmen/qwen3-pytorch-base/
+stimmen/qwen3-*/
+videos/*/
+!videos/.gitkeep
+vorlage/src/videos/2*/
+vorlage/public/videos/

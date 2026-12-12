@@ -1,0 +1,6570 @@
+{
+"klaenge": [
+{
+"id": "accents/reverse_bloom",
+"gruppe": "Glanz & Sting",
+"datei": "klaenge/accents/reverse_bloom.wav",
+"dauer": 2.1270625,
+"spitze_s": 0.382,
+"spitze_db": -2.09,
+"varianten": 1,
+"art": [
+"accents",
+"reverse_bloom"
+],
+"beschreibung_en": "accents reverse_bloom"
+},
+{
+"id": "accents/soft_bloom",
+"gruppe": "Glanz & Sting",
+"datei": "klaenge/accents/soft_bloom.wav",
+"dauer": 1.8500416666666666,
+"spitze_s": 0.307,
+"spitze_db": -1.13,
+"varianten": 1,
+"art": [
+"accents",
+"soft_bloom"
+],
+"beschreibung_en": "accents soft_bloom"
+},
+{
+"id": "accents/spark",
+"gruppe": "Glanz & Sting",
+"datei": "klaenge/accents/spark.wav",
+"dauer": 1.84,
+"spitze_s": 0.008,
+"spitze_db": -1.71,
+"varianten": 1,
+"art": [
+"accents",
+"spark"
+],
+"beschreibung_en": "accents spark"
+},
+{
+"id": "accents/whoosh_glass",
+"gruppe": "Glanz & Sting",
+"datei": "klaenge/accents/whoosh_glass.wav",
+"dauer": 1.9116458333333333,
+"spitze_s": 0.203,
+"spitze_db": -1.08,
+"varianten": 1,
+"art": [
+"accents",
+"whoosh_glass"
+],
+"beschreibung_en": "accents whoosh_glass"
+},
+{
+"id": "accents/zip_ping",
+"gruppe": "Glanz & Sting",
+"datei": "klaenge/accents/zip_ping.wav",
+"dauer": 1.6559375,
+"spitze_s": 0.178,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"accents",
+"zip_ping"
+],
+"beschreibung_en": "accents zip_ping"
+},
+{
+"id": "blips/bloop",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/bloop.wav",
+"dauer": 0.12304166666666666,
+"spitze_s": 0.005,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"bloop"
+],
+"beschreibung_en": "blips bloop"
+},
+{
+"id": "blips/bloop2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/bloop2.wav",
+"dauer": 0.11825,
+"spitze_s": 0.006,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"bloop2"
+],
+"beschreibung_en": "blips bloop2"
+},
+{
+"id": "blips/bloop3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/bloop3.wav",
+"dauer": 0.11925,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"bloop3"
+],
+"beschreibung_en": "blips bloop3"
+},
+{
+"id": "blips/boop",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/boop.wav",
+"dauer": 0.114125,
+"spitze_s": 0.001,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"boop"
+],
+"beschreibung_en": "blips boop"
+},
+{
+"id": "blips/boop2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/boop2.wav",
+"dauer": 0.1156875,
+"spitze_s": 0.001,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"boop2"
+],
+"beschreibung_en": "blips boop2"
+},
+{
+"id": "blips/boop3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/boop3.wav",
+"dauer": 0.11975,
+"spitze_s": 0.001,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"boop3"
+],
+"beschreibung_en": "blips boop3"
+},
+{
+"id": "blips/chirp",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/chirp.wav",
+"dauer": 0.162,
+"spitze_s": 0.037,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"chirp"
+],
+"beschreibung_en": "blips chirp"
+},
+{
+"id": "blips/chirp2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/chirp2.wav",
+"dauer": 0.1625,
+"spitze_s": 0.038,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"blips",
+"chirp2"
+],
+"beschreibung_en": "blips chirp2"
+},
+{
+"id": "blips/chirp3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/chirp3.wav",
+"dauer": 0.16297916666666667,
+"spitze_s": 0.038,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"blips",
+"chirp3"
+],
+"beschreibung_en": "blips chirp3"
+},
+{
+"id": "blips/double",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/double.wav",
+"dauer": 0.1571875,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"double"
+],
+"beschreibung_en": "blips double"
+},
+{
+"id": "blips/double2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/double2.wav",
+"dauer": 0.15145833333333333,
+"spitze_s": 0.001,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"double2"
+],
+"beschreibung_en": "blips double2"
+},
+{
+"id": "blips/double3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/double3.wav",
+"dauer": 0.15808333333333333,
+"spitze_s": 0.001,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"double3"
+],
+"beschreibung_en": "blips double3"
+},
+{
+"id": "blips/thup",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/thup.wav",
+"dauer": 0.09908333333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"thup"
+],
+"beschreibung_en": "blips thup"
+},
+{
+"id": "blips/thup2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/thup2.wav",
+"dauer": 0.10516666666666667,
+"spitze_s": 0.005,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"thup2"
+],
+"beschreibung_en": "blips thup2"
+},
+{
+"id": "blips/thup3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/thup3.wav",
+"dauer": 0.10047916666666666,
+"spitze_s": 0.004,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"thup3"
+],
+"beschreibung_en": "blips thup3"
+},
+{
+"id": "blips/tink",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/tink.wav",
+"dauer": 0.09304166666666666,
+"spitze_s": 0.001,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"tink"
+],
+"beschreibung_en": "blips tink"
+},
+{
+"id": "blips/tink2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/tink2.wav",
+"dauer": 0.08427083333333334,
+"spitze_s": 0.001,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"tink2"
+],
+"beschreibung_en": "blips tink2"
+},
+{
+"id": "blips/tink3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/blips/tink3.wav",
+"dauer": 0.09172916666666667,
+"spitze_s": 0.001,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"blips",
+"tink3"
+],
+"beschreibung_en": "blips tink3"
+},
+{
+"id": "buttons/blip",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/blip.wav",
+"dauer": 0.11772916666666666,
+"spitze_s": 0.015,
+"spitze_db": -2.37,
+"varianten": 1,
+"art": [
+"buttons",
+"blip"
+],
+"beschreibung_en": "buttons blip"
+},
+{
+"id": "buttons/blip2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/blip2.wav",
+"dauer": 0.11847916666666666,
+"spitze_s": 0.014,
+"spitze_db": -3.18,
+"varianten": 1,
+"art": [
+"buttons",
+"blip2"
+],
+"beschreibung_en": "buttons blip2"
+},
+{
+"id": "buttons/blip3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/blip3.wav",
+"dauer": 0.1156875,
+"spitze_s": 0.014,
+"spitze_db": -3.66,
+"varianten": 1,
+"art": [
+"buttons",
+"blip3"
+],
+"beschreibung_en": "buttons blip3"
+},
+{
+"id": "buttons/boop",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/boop.wav",
+"dauer": 0.19491666666666665,
+"spitze_s": 0.029,
+"spitze_db": -1.59,
+"varianten": 1,
+"art": [
+"buttons",
+"boop"
+],
+"beschreibung_en": "buttons boop"
+},
+{
+"id": "buttons/boop2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/boop2.wav",
+"dauer": 0.1925625,
+"spitze_s": 0.026,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"buttons",
+"boop2"
+],
+"beschreibung_en": "buttons boop2"
+},
+{
+"id": "buttons/boop3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/boop3.wav",
+"dauer": 0.18877083333333333,
+"spitze_s": 0.023,
+"spitze_db": -1.12,
+"varianten": 1,
+"art": [
+"buttons",
+"boop3"
+],
+"beschreibung_en": "buttons boop3"
+},
+{
+"id": "buttons/fall",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/fall.wav",
+"dauer": 0.2043125,
+"spitze_s": 0.02,
+"spitze_db": -1.86,
+"varianten": 1,
+"art": [
+"buttons",
+"fall"
+],
+"beschreibung_en": "buttons fall"
+},
+{
+"id": "buttons/fall2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/fall2.wav",
+"dauer": 0.20064583333333333,
+"spitze_s": 0.018,
+"spitze_db": -1.3,
+"varianten": 1,
+"art": [
+"buttons",
+"fall2"
+],
+"beschreibung_en": "buttons fall2"
+},
+{
+"id": "buttons/fall3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/fall3.wav",
+"dauer": 0.198625,
+"spitze_s": 0.019,
+"spitze_db": -1.07,
+"varianten": 1,
+"art": [
+"buttons",
+"fall3"
+],
+"beschreibung_en": "buttons fall3"
+},
+{
+"id": "buttons/soft",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/soft.wav",
+"dauer": 0.18045833333333333,
+"spitze_s": 0.042,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"buttons",
+"soft"
+],
+"beschreibung_en": "buttons soft"
+},
+{
+"id": "buttons/soft2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/soft2.wav",
+"dauer": 0.17102083333333334,
+"spitze_s": 0.036,
+"spitze_db": -1.18,
+"varianten": 1,
+"art": [
+"buttons",
+"soft2"
+],
+"beschreibung_en": "buttons soft2"
+},
+{
+"id": "buttons/soft3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/soft3.wav",
+"dauer": 0.18022916666666666,
+"spitze_s": 0.023,
+"spitze_db": -1.05,
+"varianten": 1,
+"art": [
+"buttons",
+"soft3"
+],
+"beschreibung_en": "buttons soft3"
+},
+{
+"id": "buttons/step",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/step.wav",
+"dauer": 0.187125,
+"spitze_s": 0.045,
+"spitze_db": -1.35,
+"varianten": 1,
+"art": [
+"buttons",
+"step"
+],
+"beschreibung_en": "buttons step"
+},
+{
+"id": "buttons/step2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/step2.wav",
+"dauer": 0.1714375,
+"spitze_s": 0.025,
+"spitze_db": -1.07,
+"varianten": 1,
+"art": [
+"buttons",
+"step2"
+],
+"beschreibung_en": "buttons step2"
+},
+{
+"id": "buttons/step3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/step3.wav",
+"dauer": 0.17883333333333334,
+"spitze_s": 0.03,
+"spitze_db": -1.11,
+"varianten": 1,
+"art": [
+"buttons",
+"step3"
+],
+"beschreibung_en": "buttons step3"
+},
+{
+"id": "buttons/wide",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/wide.wav",
+"dauer": 0.19039583333333332,
+"spitze_s": 0.042,
+"spitze_db": -1.2,
+"varianten": 1,
+"art": [
+"buttons",
+"wide"
+],
+"beschreibung_en": "buttons wide"
+},
+{
+"id": "buttons/wide2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/wide2.wav",
+"dauer": 0.18922916666666667,
+"spitze_s": 0.045,
+"spitze_db": -1.19,
+"varianten": 1,
+"art": [
+"buttons",
+"wide2"
+],
+"beschreibung_en": "buttons wide2"
+},
+{
+"id": "buttons/wide3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/buttons/wide3.wav",
+"dauer": 0.18858333333333333,
+"spitze_s": 0.047,
+"spitze_db": -2.11,
+"varianten": 1,
+"art": [
+"buttons",
+"wide3"
+],
+"beschreibung_en": "buttons wide3"
+},
+{
+"id": "chimes/celesta",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/celesta.wav",
+"dauer": 0.41402083333333334,
+"spitze_s": 0.026,
+"spitze_db": -5.24,
+"varianten": 1,
+"art": [
+"chimes",
+"celesta"
+],
+"beschreibung_en": "chimes celesta"
+},
+{
+"id": "chimes/celesta2",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/celesta2.wav",
+"dauer": 0.3999375,
+"spitze_s": 0.04,
+"spitze_db": -5.06,
+"varianten": 1,
+"art": [
+"chimes",
+"celesta2"
+],
+"beschreibung_en": "chimes celesta2"
+},
+{
+"id": "chimes/celesta3",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/celesta3.wav",
+"dauer": 0.41191666666666665,
+"spitze_s": 0.031,
+"spitze_db": -4.86,
+"varianten": 1,
+"art": [
+"chimes",
+"celesta3"
+],
+"beschreibung_en": "chimes celesta3"
+},
+{
+"id": "chimes/flourish",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/flourish.wav",
+"dauer": 0.5043125,
+"spitze_s": 0.049,
+"spitze_db": -1.43,
+"varianten": 1,
+"art": [
+"chimes",
+"flourish"
+],
+"beschreibung_en": "chimes flourish"
+},
+{
+"id": "chimes/flourish2",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/flourish2.wav",
+"dauer": 0.5281875,
+"spitze_s": 0.05,
+"spitze_db": -1.47,
+"varianten": 1,
+"art": [
+"chimes",
+"flourish2"
+],
+"beschreibung_en": "chimes flourish2"
+},
+{
+"id": "chimes/flourish3",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/flourish3.wav",
+"dauer": 0.4901041666666667,
+"spitze_s": 0.051,
+"spitze_db": -1.52,
+"varianten": 1,
+"art": [
+"chimes",
+"flourish3"
+],
+"beschreibung_en": "chimes flourish3"
+},
+{
+"id": "chimes/glock",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/glock.wav",
+"dauer": 0.41233333333333333,
+"spitze_s": 0.01,
+"spitze_db": -1.31,
+"varianten": 1,
+"art": [
+"chimes",
+"glock"
+],
+"beschreibung_en": "chimes glock"
+},
+{
+"id": "chimes/glock2",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/glock2.wav",
+"dauer": 0.44285416666666666,
+"spitze_s": 0.017,
+"spitze_db": -1.66,
+"varianten": 1,
+"art": [
+"chimes",
+"glock2"
+],
+"beschreibung_en": "chimes glock2"
+},
+{
+"id": "chimes/glock3",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/glock3.wav",
+"dauer": 0.44679166666666664,
+"spitze_s": 0.002,
+"spitze_db": -1.24,
+"varianten": 1,
+"art": [
+"chimes",
+"glock3"
+],
+"beschreibung_en": "chimes glock3"
+},
+{
+"id": "chimes/marimba",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/marimba.wav",
+"dauer": 0.56425,
+"spitze_s": 0.008,
+"spitze_db": -2.46,
+"varianten": 1,
+"art": [
+"chimes",
+"marimba"
+],
+"beschreibung_en": "chimes marimba"
+},
+{
+"id": "chimes/marimba2",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/marimba2.wav",
+"dauer": 0.610625,
+"spitze_s": 0.047,
+"spitze_db": -2.38,
+"varianten": 1,
+"art": [
+"chimes",
+"marimba2"
+],
+"beschreibung_en": "chimes marimba2"
+},
+{
+"id": "chimes/marimba3",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/marimba3.wav",
+"dauer": 0.6105,
+"spitze_s": 0.016,
+"spitze_db": -2.86,
+"varianten": 1,
+"art": [
+"chimes",
+"marimba3"
+],
+"beschreibung_en": "chimes marimba3"
+},
+{
+"id": "chimes/mid_tine",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/mid_tine.wav",
+"dauer": 0.425,
+"spitze_s": 0.039,
+"spitze_db": -1.13,
+"varianten": 1,
+"art": [
+"chimes",
+"mid_tine"
+],
+"beschreibung_en": "chimes mid_tine"
+},
+{
+"id": "chimes/mid_tine2",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/mid_tine2.wav",
+"dauer": 0.425,
+"spitze_s": 0.039,
+"spitze_db": -2.17,
+"varianten": 1,
+"art": [
+"chimes",
+"mid_tine2"
+],
+"beschreibung_en": "chimes mid_tine2"
+},
+{
+"id": "chimes/mid_tine3",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/mid_tine3.wav",
+"dauer": 0.425,
+"spitze_s": 0.035,
+"spitze_db": -1.17,
+"varianten": 1,
+"art": [
+"chimes",
+"mid_tine3"
+],
+"beschreibung_en": "chimes mid_tine3"
+},
+{
+"id": "chimes/mid_wood",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/mid_wood.wav",
+"dauer": 0.317,
+"spitze_s": 0.032,
+"spitze_db": -2.2,
+"varianten": 1,
+"art": [
+"chimes",
+"mid_wood"
+],
+"beschreibung_en": "chimes mid_wood"
+},
+{
+"id": "chimes/mid_wood2",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/mid_wood2.wav",
+"dauer": 0.317,
+"spitze_s": 0.038,
+"spitze_db": -1.42,
+"varianten": 1,
+"art": [
+"chimes",
+"mid_wood2"
+],
+"beschreibung_en": "chimes mid_wood2"
+},
+{
+"id": "chimes/mid_wood3",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/mid_wood3.wav",
+"dauer": 0.317,
+"spitze_s": 0.034,
+"spitze_db": -1.92,
+"varianten": 1,
+"art": [
+"chimes",
+"mid_wood3"
+],
+"beschreibung_en": "chimes mid_wood3"
+},
+{
+"id": "chimes/pluck",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/pluck.wav",
+"dauer": 0.49435416666666665,
+"spitze_s": 0.06,
+"spitze_db": -1.23,
+"varianten": 1,
+"art": [
+"chimes",
+"pluck"
+],
+"beschreibung_en": "chimes pluck"
+},
+{
+"id": "chimes/pluck2",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/pluck2.wav",
+"dauer": 0.5218125,
+"spitze_s": 0.06,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"chimes",
+"pluck2"
+],
+"beschreibung_en": "chimes pluck2"
+},
+{
+"id": "chimes/pluck3",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/pluck3.wav",
+"dauer": 0.50375,
+"spitze_s": 0.046,
+"spitze_db": -1.05,
+"varianten": 1,
+"art": [
+"chimes",
+"pluck3"
+],
+"beschreibung_en": "chimes pluck3"
+},
+{
+"id": "chimes/up4",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/chimes/up4.wav",
+"dauer": 0.748625,
+"spitze_s": 0.334,
+"spitze_db": -2.54,
+"varianten": 1,
+"art": [
+"chimes",
+"up4"
+],
+"beschreibung_en": "chimes up4"
+},
+{
+"id": "clicks/double",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/double.wav",
+"dauer": 0.10320833333333333,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"double"
+],
+"beschreibung_en": "clicks double"
+},
+{
+"id": "clicks/double2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/double2.wav",
+"dauer": 0.10320833333333333,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"double2"
+],
+"beschreibung_en": "clicks double2"
+},
+{
+"id": "clicks/double3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/double3.wav",
+"dauer": 0.10320833333333333,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"double3"
+],
+"beschreibung_en": "clicks double3"
+},
+{
+"id": "clicks/snap",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/snap.wav",
+"dauer": 0.06214583333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"snap"
+],
+"beschreibung_en": "clicks snap"
+},
+{
+"id": "clicks/snap2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/snap2.wav",
+"dauer": 0.06214583333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"snap2"
+],
+"beschreibung_en": "clicks snap2"
+},
+{
+"id": "clicks/snap3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/snap3.wav",
+"dauer": 0.06214583333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"snap3"
+],
+"beschreibung_en": "clicks snap3"
+},
+{
+"id": "clicks/soft",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/soft.wav",
+"dauer": 0.09377083333333333,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"soft"
+],
+"beschreibung_en": "clicks soft"
+},
+{
+"id": "clicks/soft2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/soft2.wav",
+"dauer": 0.09377083333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"soft2"
+],
+"beschreibung_en": "clicks soft2"
+},
+{
+"id": "clicks/soft3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/soft3.wav",
+"dauer": 0.09377083333333333,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"soft3"
+],
+"beschreibung_en": "clicks soft3"
+},
+{
+"id": "clicks/thock",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/thock.wav",
+"dauer": 0.10258333333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"thock"
+],
+"beschreibung_en": "clicks thock"
+},
+{
+"id": "clicks/thock2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/thock2.wav",
+"dauer": 0.10258333333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"thock2"
+],
+"beschreibung_en": "clicks thock2"
+},
+{
+"id": "clicks/thock3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/thock3.wav",
+"dauer": 0.10258333333333333,
+"spitze_s": 0.007,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"clicks",
+"thock3"
+],
+"beschreibung_en": "clicks thock3"
+},
+{
+"id": "clicks/tink",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/tink.wav",
+"dauer": 0.06945833333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"tink"
+],
+"beschreibung_en": "clicks tink"
+},
+{
+"id": "clicks/tink2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/tink2.wav",
+"dauer": 0.06945833333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"tink2"
+],
+"beschreibung_en": "clicks tink2"
+},
+{
+"id": "clicks/tink3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks/tink3.wav",
+"dauer": 0.06945833333333333,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks",
+"tink3"
+],
+"beschreibung_en": "clicks tink3"
+},
+{
+"id": "clicks-short/glass",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/glass.wav",
+"dauer": 0.06175,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"glass"
+],
+"beschreibung_en": "clicks-short glass"
+},
+{
+"id": "clicks-short/glass2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/glass2.wav",
+"dauer": 0.06175,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"glass2"
+],
+"beschreibung_en": "clicks-short glass2"
+},
+{
+"id": "clicks-short/glass3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/glass3.wav",
+"dauer": 0.06175,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"glass3"
+],
+"beschreibung_en": "clicks-short glass3"
+},
+{
+"id": "clicks-short/mouse",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/mouse.wav",
+"dauer": 0.0536875,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"mouse"
+],
+"beschreibung_en": "clicks-short mouse"
+},
+{
+"id": "clicks-short/mouse2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/mouse2.wav",
+"dauer": 0.0536875,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"mouse2"
+],
+"beschreibung_en": "clicks-short mouse2"
+},
+{
+"id": "clicks-short/mouse3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/mouse3.wav",
+"dauer": 0.0536875,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"mouse3"
+],
+"beschreibung_en": "clicks-short mouse3"
+},
+{
+"id": "clicks-short/snap",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/snap.wav",
+"dauer": 0.047,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"snap"
+],
+"beschreibung_en": "clicks-short snap"
+},
+{
+"id": "clicks-short/snap2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/snap2.wav",
+"dauer": 0.047,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"snap2"
+],
+"beschreibung_en": "clicks-short snap2"
+},
+{
+"id": "clicks-short/snap3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/snap3.wav",
+"dauer": 0.047,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"snap3"
+],
+"beschreibung_en": "clicks-short snap3"
+},
+{
+"id": "clicks-short/soft",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/soft.wav",
+"dauer": 0.0531875,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"soft"
+],
+"beschreibung_en": "clicks-short soft"
+},
+{
+"id": "clicks-short/soft2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/soft2.wav",
+"dauer": 0.0531875,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"soft2"
+],
+"beschreibung_en": "clicks-short soft2"
+},
+{
+"id": "clicks-short/soft3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/soft3.wav",
+"dauer": 0.0531875,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"soft3"
+],
+"beschreibung_en": "clicks-short soft3"
+},
+{
+"id": "clicks-short/tink",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/tink.wav",
+"dauer": 0.03729166666666667,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"tink"
+],
+"beschreibung_en": "clicks-short tink"
+},
+{
+"id": "clicks-short/tink2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/tink2.wav",
+"dauer": 0.03729166666666667,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"tink2"
+],
+"beschreibung_en": "clicks-short tink2"
+},
+{
+"id": "clicks-short/tink3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/clicks-short/tink3.wav",
+"dauer": 0.03729166666666667,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"clicks-short",
+"tink3"
+],
+"beschreibung_en": "clicks-short tink3"
+},
+{
+"id": "dings/ding_1822",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_1822.wav",
+"dauer": 0.26,
+"spitze_s": 0.004,
+"spitze_db": -1.09,
+"varianten": 1,
+"art": [
+"dings",
+"ding_1822"
+],
+"beschreibung_en": "dings ding_1822"
+},
+{
+"id": "dings/ding_18222",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_18222.wav",
+"dauer": 0.26,
+"spitze_s": 0.002,
+"spitze_db": -1.05,
+"varianten": 1,
+"art": [
+"dings",
+"ding_18222"
+],
+"beschreibung_en": "dings ding_18222"
+},
+{
+"id": "dings/ding_18223",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_18223.wav",
+"dauer": 0.26,
+"spitze_s": 0.002,
+"spitze_db": -1.07,
+"varianten": 1,
+"art": [
+"dings",
+"ding_18223"
+],
+"beschreibung_en": "dings ding_18223"
+},
+{
+"id": "dings/ding_1930",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_1930.wav",
+"dauer": 0.27,
+"spitze_s": 0.012,
+"spitze_db": -1.03,
+"varianten": 1,
+"art": [
+"dings",
+"ding_1930"
+],
+"beschreibung_en": "dings ding_1930"
+},
+{
+"id": "dings/ding_19302",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_19302.wav",
+"dauer": 0.27,
+"spitze_s": 0.013,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"dings",
+"ding_19302"
+],
+"beschreibung_en": "dings ding_19302"
+},
+{
+"id": "dings/ding_19303",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_19303.wav",
+"dauer": 0.27,
+"spitze_s": 0.012,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"dings",
+"ding_19303"
+],
+"beschreibung_en": "dings ding_19303"
+},
+{
+"id": "dings/ding_2045",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_2045.wav",
+"dauer": 0.36,
+"spitze_s": 0.004,
+"spitze_db": -1.06,
+"varianten": 1,
+"art": [
+"dings",
+"ding_2045"
+],
+"beschreibung_en": "dings ding_2045"
+},
+{
+"id": "dings/ding_20452",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_20452.wav",
+"dauer": 0.36,
+"spitze_s": 0.004,
+"spitze_db": -1.09,
+"varianten": 1,
+"art": [
+"dings",
+"ding_20452"
+],
+"beschreibung_en": "dings ding_20452"
+},
+{
+"id": "dings/ding_20453",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_20453.wav",
+"dauer": 0.36,
+"spitze_s": 0.003,
+"spitze_db": -1.09,
+"varianten": 1,
+"art": [
+"dings",
+"ding_20453"
+],
+"beschreibung_en": "dings ding_20453"
+},
+{
+"id": "dings/ding_2167",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_2167.wav",
+"dauer": 0.3,
+"spitze_s": 0.011,
+"spitze_db": -1.2,
+"varianten": 1,
+"art": [
+"dings",
+"ding_2167"
+],
+"beschreibung_en": "dings ding_2167"
+},
+{
+"id": "dings/ding_21672",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_21672.wav",
+"dauer": 0.3,
+"spitze_s": 0.014,
+"spitze_db": -1.23,
+"varianten": 1,
+"art": [
+"dings",
+"ding_21672"
+],
+"beschreibung_en": "dings ding_21672"
+},
+{
+"id": "dings/ding_21673",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_21673.wav",
+"dauer": 0.3,
+"spitze_s": 0.011,
+"spitze_db": -1.19,
+"varianten": 1,
+"art": [
+"dings",
+"ding_21673"
+],
+"beschreibung_en": "dings ding_21673"
+},
+{
+"id": "dings/ding_2296",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_2296.wav",
+"dauer": 0.26,
+"spitze_s": 0.008,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"dings",
+"ding_2296"
+],
+"beschreibung_en": "dings ding_2296"
+},
+{
+"id": "dings/ding_22962",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_22962.wav",
+"dauer": 0.26,
+"spitze_s": 0.005,
+"spitze_db": -1.04,
+"varianten": 1,
+"art": [
+"dings",
+"ding_22962"
+],
+"beschreibung_en": "dings ding_22962"
+},
+{
+"id": "dings/ding_22963",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/dings/ding_22963.wav",
+"dauer": 0.26,
+"spitze_s": 0.005,
+"spitze_db": -1.06,
+"varianten": 1,
+"art": [
+"dings",
+"ding_22963"
+],
+"beschreibung_en": "dings ding_22963"
+},
+{
+"id": "foley/bamboo_swish",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/bamboo_swish.wav",
+"dauer": 0.47702083333333334,
+"spitze_s": 0.13,
+"spitze_db": -1.06,
+"varianten": 1,
+"art": [
+"foley",
+"bamboo_swish"
+],
+"beschreibung_en": "foley bamboo_swish"
+},
+{
+"id": "foley/bamboo_swish2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/bamboo_swish2.wav",
+"dauer": 0.47702083333333334,
+"spitze_s": 0.13,
+"spitze_db": -1.15,
+"varianten": 1,
+"art": [
+"foley",
+"bamboo_swish2"
+],
+"beschreibung_en": "foley bamboo_swish2"
+},
+{
+"id": "foley/bamboo_swish3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/bamboo_swish3.wav",
+"dauer": 0.47702083333333334,
+"spitze_s": 0.131,
+"spitze_db": -1.08,
+"varianten": 1,
+"art": [
+"foley",
+"bamboo_swish3"
+],
+"beschreibung_en": "foley bamboo_swish3"
+},
+{
+"id": "foley/bamboo_tok",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/bamboo_tok.wav",
+"dauer": 0.17002083333333334,
+"spitze_s": 0.011,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"bamboo_tok"
+],
+"beschreibung_en": "foley bamboo_tok"
+},
+{
+"id": "foley/bamboo_tok2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/bamboo_tok2.wav",
+"dauer": 0.17002083333333334,
+"spitze_s": 0.01,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"bamboo_tok2"
+],
+"beschreibung_en": "foley bamboo_tok2"
+},
+{
+"id": "foley/bamboo_tok3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/bamboo_tok3.wav",
+"dauer": 0.17002083333333334,
+"spitze_s": 0.01,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"bamboo_tok3"
+],
+"beschreibung_en": "foley bamboo_tok3"
+},
+{
+"id": "foley/domino",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/domino.wav",
+"dauer": 0.13904166666666667,
+"spitze_s": 0.008,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"domino"
+],
+"beschreibung_en": "foley domino"
+},
+{
+"id": "foley/domino2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/domino2.wav",
+"dauer": 0.13904166666666667,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"domino2"
+],
+"beschreibung_en": "foley domino2"
+},
+{
+"id": "foley/domino3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/domino3.wav",
+"dauer": 0.13904166666666667,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"domino3"
+],
+"beschreibung_en": "foley domino3"
+},
+{
+"id": "foley/finger_phone",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/finger_phone.wav",
+"dauer": 0.331,
+"spitze_s": 0.011,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"finger_phone"
+],
+"beschreibung_en": "foley finger_phone"
+},
+{
+"id": "foley/finger_phone2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/finger_phone2.wav",
+"dauer": 0.331,
+"spitze_s": 0.011,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"finger_phone2"
+],
+"beschreibung_en": "foley finger_phone2"
+},
+{
+"id": "foley/finger_phone3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/finger_phone3.wav",
+"dauer": 0.331,
+"spitze_s": 0.011,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"finger_phone3"
+],
+"beschreibung_en": "foley finger_phone3"
+},
+{
+"id": "foley/finger_wood",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/finger_wood.wav",
+"dauer": 0.339,
+"spitze_s": 0.011,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"finger_wood"
+],
+"beschreibung_en": "foley finger_wood"
+},
+{
+"id": "foley/finger_wood2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/finger_wood2.wav",
+"dauer": 0.339,
+"spitze_s": 0.011,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"finger_wood2"
+],
+"beschreibung_en": "foley finger_wood2"
+},
+{
+"id": "foley/finger_wood3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/finger_wood3.wav",
+"dauer": 0.339,
+"spitze_s": 0.006,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"finger_wood3"
+],
+"beschreibung_en": "foley finger_wood3"
+},
+{
+"id": "foley/fingertip_book",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/fingertip_book.wav",
+"dauer": 0.375,
+"spitze_s": 0.005,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"fingertip_book"
+],
+"beschreibung_en": "foley fingertip_book"
+},
+{
+"id": "foley/fingertip_book2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/fingertip_book2.wav",
+"dauer": 0.375,
+"spitze_s": 0.012,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"fingertip_book2"
+],
+"beschreibung_en": "foley fingertip_book2"
+},
+{
+"id": "foley/fingertip_book3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/fingertip_book3.wav",
+"dauer": 0.375,
+"spitze_s": 0.012,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"fingertip_book3"
+],
+"beschreibung_en": "foley fingertip_book3"
+},
+{
+"id": "foley/floss_lid",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/floss_lid.wav",
+"dauer": 0.13202083333333334,
+"spitze_s": 0.006,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"foley",
+"floss_lid"
+],
+"beschreibung_en": "foley floss_lid"
+},
+{
+"id": "foley/floss_lid2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/floss_lid2.wav",
+"dauer": 0.13202083333333334,
+"spitze_s": 0.006,
+"spitze_db": -1.03,
+"varianten": 1,
+"art": [
+"foley",
+"floss_lid2"
+],
+"beschreibung_en": "foley floss_lid2"
+},
+{
+"id": "foley/floss_lid3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/floss_lid3.wav",
+"dauer": 0.13202083333333334,
+"spitze_s": 0.006,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"floss_lid3"
+],
+"beschreibung_en": "foley floss_lid3"
+},
+{
+"id": "foley/lip_pop",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/lip_pop.wav",
+"dauer": 0.221,
+"spitze_s": 0.011,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"lip_pop"
+],
+"beschreibung_en": "foley lip_pop"
+},
+{
+"id": "foley/lip_pop2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/lip_pop2.wav",
+"dauer": 0.221,
+"spitze_s": 0.012,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"lip_pop2"
+],
+"beschreibung_en": "foley lip_pop2"
+},
+{
+"id": "foley/lip_pop3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/lip_pop3.wav",
+"dauer": 0.221,
+"spitze_s": 0.011,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"lip_pop3"
+],
+"beschreibung_en": "foley lip_pop3"
+},
+{
+"id": "foley/mouth_plop",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/mouth_plop.wav",
+"dauer": 0.2808333333333333,
+"spitze_s": 0.015,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"mouth_plop"
+],
+"beschreibung_en": "foley mouth_plop"
+},
+{
+"id": "foley/mouth_plop2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/mouth_plop2.wav",
+"dauer": 0.2567291666666667,
+"spitze_s": 0.015,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"mouth_plop2"
+],
+"beschreibung_en": "foley mouth_plop2"
+},
+{
+"id": "foley/mouth_plop3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/mouth_plop3.wav",
+"dauer": 0.2808333333333333,
+"spitze_s": 0.015,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"mouth_plop3"
+],
+"beschreibung_en": "foley mouth_plop3"
+},
+{
+"id": "foley/small_bell",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/small_bell.wav",
+"dauer": 1.6600208333333333,
+"spitze_s": 0.062,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"foley",
+"small_bell"
+],
+"beschreibung_en": "foley small_bell"
+},
+{
+"id": "foley/switch_flip",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/switch_flip.wav",
+"dauer": 0.18502083333333333,
+"spitze_s": 0.035,
+"spitze_db": -2.38,
+"varianten": 1,
+"art": [
+"foley",
+"switch_flip"
+],
+"beschreibung_en": "foley switch_flip"
+},
+{
+"id": "foley/switch_flip2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/switch_flip2.wav",
+"dauer": 0.18502083333333333,
+"spitze_s": 0.034,
+"spitze_db": -1.52,
+"varianten": 1,
+"art": [
+"foley",
+"switch_flip2"
+],
+"beschreibung_en": "foley switch_flip2"
+},
+{
+"id": "foley/switch_flip3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/foley/switch_flip3.wav",
+"dauer": 0.18502083333333333,
+"spitze_s": 0.036,
+"spitze_db": -2.46,
+"varianten": 1,
+"art": [
+"foley",
+"switch_flip3"
+],
+"beschreibung_en": "foley switch_flip3"
+},
+{
+"id": "glitch/crush",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/crush.wav",
+"dauer": 0.54,
+"spitze_s": 0.402,
+"spitze_db": -2.0,
+"varianten": 1,
+"art": [
+"glitch",
+"crush"
+],
+"beschreibung_en": "glitch crush"
+},
+{
+"id": "glitch/crush2",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/crush2.wav",
+"dauer": 0.54,
+"spitze_s": 0.394,
+"spitze_db": -3.2,
+"varianten": 1,
+"art": [
+"glitch",
+"crush2"
+],
+"beschreibung_en": "glitch crush2"
+},
+{
+"id": "glitch/crush3",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/crush3.wav",
+"dauer": 0.54,
+"spitze_s": 0.408,
+"spitze_db": -3.32,
+"varianten": 1,
+"art": [
+"glitch",
+"crush3"
+],
+"beschreibung_en": "glitch crush3"
+},
+{
+"id": "glitch/data",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/data.wav",
+"dauer": 0.49,
+"spitze_s": 0.426,
+"spitze_db": -1.98,
+"varianten": 1,
+"art": [
+"glitch",
+"data"
+],
+"beschreibung_en": "glitch data"
+},
+{
+"id": "glitch/data2",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/data2.wav",
+"dauer": 0.49,
+"spitze_s": 0.426,
+"spitze_db": -1.37,
+"varianten": 1,
+"art": [
+"glitch",
+"data2"
+],
+"beschreibung_en": "glitch data2"
+},
+{
+"id": "glitch/data3",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/data3.wav",
+"dauer": 0.49,
+"spitze_s": 0.426,
+"spitze_db": -1.49,
+"varianten": 1,
+"art": [
+"glitch",
+"data3"
+],
+"beschreibung_en": "glitch data3"
+},
+{
+"id": "glitch/dropout",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/dropout.wav",
+"dauer": 0.74,
+"spitze_s": 0.649,
+"spitze_db": -4.36,
+"varianten": 1,
+"art": [
+"glitch",
+"dropout"
+],
+"beschreibung_en": "glitch dropout"
+},
+{
+"id": "glitch/hit",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/hit.wav",
+"dauer": 0.34,
+"spitze_s": 0.17,
+"spitze_db": -1.88,
+"varianten": 1,
+"art": [
+"glitch",
+"hit"
+],
+"beschreibung_en": "glitch hit"
+},
+{
+"id": "glitch/hit2",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/hit2.wav",
+"dauer": 0.34,
+"spitze_s": 0.158,
+"spitze_db": -4.41,
+"varianten": 1,
+"art": [
+"glitch",
+"hit2"
+],
+"beschreibung_en": "glitch hit2"
+},
+{
+"id": "glitch/hit3",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/hit3.wav",
+"dauer": 0.34,
+"spitze_s": 0.273,
+"spitze_db": -2.68,
+"varianten": 1,
+"art": [
+"glitch",
+"hit3"
+],
+"beschreibung_en": "glitch hit3"
+},
+{
+"id": "glitch/mid",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/mid.wav",
+"dauer": 0.24502083333333333,
+"spitze_s": 0.033,
+"spitze_db": -2.01,
+"varianten": 1,
+"art": [
+"glitch",
+"mid"
+],
+"beschreibung_en": "glitch mid"
+},
+{
+"id": "glitch/mid2",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/mid2.wav",
+"dauer": 0.24502083333333333,
+"spitze_s": 0.038,
+"spitze_db": -1.68,
+"varianten": 1,
+"art": [
+"glitch",
+"mid2"
+],
+"beschreibung_en": "glitch mid2"
+},
+{
+"id": "glitch/mid3",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/mid3.wav",
+"dauer": 0.24502083333333333,
+"spitze_s": 0.033,
+"spitze_db": -1.13,
+"varianten": 1,
+"art": [
+"glitch",
+"mid3"
+],
+"beschreibung_en": "glitch mid3"
+},
+{
+"id": "glitch/scramble",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/scramble.wav",
+"dauer": 0.59,
+"spitze_s": 0.534,
+"spitze_db": -3.19,
+"varianten": 1,
+"art": [
+"glitch",
+"scramble"
+],
+"beschreibung_en": "glitch scramble"
+},
+{
+"id": "glitch/scramble2",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/scramble2.wav",
+"dauer": 0.59,
+"spitze_s": 0.297,
+"spitze_db": -2.34,
+"varianten": 1,
+"art": [
+"glitch",
+"scramble2"
+],
+"beschreibung_en": "glitch scramble2"
+},
+{
+"id": "glitch/scramble3",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/scramble3.wav",
+"dauer": 0.59,
+"spitze_s": 0.536,
+"spitze_db": -2.61,
+"varianten": 1,
+"art": [
+"glitch",
+"scramble3"
+],
+"beschreibung_en": "glitch scramble3"
+},
+{
+"id": "glitch/stutter",
+"gruppe": "Glitch & Digital",
+"datei": "klaenge/glitch/stutter.wav",
+"dauer": 0.64,
+"spitze_s": 0.383,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"glitch",
+"stutter"
+],
+"beschreibung_en": "glitch stutter"
+},
+{
+"id": "hits/air",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/air.wav",
+"dauer": 0.5492916666666666,
+"spitze_s": 0.043,
+"spitze_db": -2.24,
+"varianten": 1,
+"art": [
+"hits",
+"air"
+],
+"beschreibung_en": "hits air"
+},
+{
+"id": "hits/air2",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/air2.wav",
+"dauer": 0.5492916666666666,
+"spitze_s": 0.034,
+"spitze_db": -4.41,
+"varianten": 1,
+"art": [
+"hits",
+"air2"
+],
+"beschreibung_en": "hits air2"
+},
+{
+"id": "hits/air3",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/air3.wav",
+"dauer": 0.5492916666666666,
+"spitze_s": 0.043,
+"spitze_db": -3.89,
+"varianten": 1,
+"art": [
+"hits",
+"air3"
+],
+"beschreibung_en": "hits air3"
+},
+{
+"id": "hits/kick",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/kick.wav",
+"dauer": 0.325,
+"spitze_s": 0.004,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"hits",
+"kick"
+],
+"beschreibung_en": "hits kick"
+},
+{
+"id": "hits/kick2",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/kick2.wav",
+"dauer": 0.325,
+"spitze_s": 0.012,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"hits",
+"kick2"
+],
+"beschreibung_en": "hits kick2"
+},
+{
+"id": "hits/kick3",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/kick3.wav",
+"dauer": 0.315,
+"spitze_s": 0.009,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"hits",
+"kick3"
+],
+"beschreibung_en": "hits kick3"
+},
+{
+"id": "hits/punch",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/punch.wav",
+"dauer": 0.28229166666666666,
+"spitze_s": 0.05,
+"spitze_db": -1.15,
+"varianten": 1,
+"art": [
+"hits",
+"punch"
+],
+"beschreibung_en": "hits punch"
+},
+{
+"id": "hits/punch2",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/punch2.wav",
+"dauer": 0.28229166666666666,
+"spitze_s": 0.062,
+"spitze_db": -1.35,
+"varianten": 1,
+"art": [
+"hits",
+"punch2"
+],
+"beschreibung_en": "hits punch2"
+},
+{
+"id": "hits/punch3",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/punch3.wav",
+"dauer": 0.28229166666666666,
+"spitze_s": 0.058,
+"spitze_db": -1.21,
+"varianten": 1,
+"art": [
+"hits",
+"punch3"
+],
+"beschreibung_en": "hits punch3"
+},
+{
+"id": "hits/rumble",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/rumble.wav",
+"dauer": 1.4,
+"spitze_s": 0.073,
+"spitze_db": -2.91,
+"varianten": 1,
+"art": [
+"hits",
+"rumble"
+],
+"beschreibung_en": "hits rumble"
+},
+{
+"id": "hits/sub",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/sub.wav",
+"dauer": 0.28579166666666667,
+"spitze_s": 0.022,
+"spitze_db": -1.22,
+"varianten": 1,
+"art": [
+"hits",
+"sub"
+],
+"beschreibung_en": "hits sub"
+},
+{
+"id": "hits/sub2",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/sub2.wav",
+"dauer": 0.28579166666666667,
+"spitze_s": 0.024,
+"spitze_db": -1.3,
+"varianten": 1,
+"art": [
+"hits",
+"sub2"
+],
+"beschreibung_en": "hits sub2"
+},
+{
+"id": "hits/sub3",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/hits/sub3.wav",
+"dauer": 0.28579166666666667,
+"spitze_s": 0.013,
+"spitze_db": -1.34,
+"varianten": 1,
+"art": [
+"hits",
+"sub3"
+],
+"beschreibung_en": "hits sub3"
+},
+{
+"id": "impacts/blast",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/impacts/blast.wav",
+"dauer": 5.759354166666666,
+"spitze_s": 0.022,
+"spitze_db": -2.81,
+"varianten": 1,
+"art": [
+"impacts",
+"blast"
+],
+"beschreibung_en": "impacts blast"
+},
+{
+"id": "impacts/classic",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/impacts/classic.wav",
+"dauer": 4.797083333333333,
+"spitze_s": 0.115,
+"spitze_db": -1.6,
+"varianten": 1,
+"art": [
+"impacts",
+"classic"
+],
+"beschreibung_en": "impacts classic"
+},
+{
+"id": "impacts/deep",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/impacts/deep.wav",
+"dauer": 6.204729166666667,
+"spitze_s": 0.084,
+"spitze_db": -1.85,
+"varianten": 1,
+"art": [
+"impacts",
+"deep"
+],
+"beschreibung_en": "impacts deep"
+},
+{
+"id": "impacts/metal",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/impacts/metal.wav",
+"dauer": 5.022479166666667,
+"spitze_s": 0.029,
+"spitze_db": -1.57,
+"varianten": 1,
+"art": [
+"impacts",
+"metal"
+],
+"beschreibung_en": "impacts metal"
+},
+{
+"id": "impacts/punch",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/impacts/punch.wav",
+"dauer": 2.8450208333333333,
+"spitze_s": 0.039,
+"spitze_db": -1.8,
+"varianten": 1,
+"art": [
+"impacts",
+"punch"
+],
+"beschreibung_en": "impacts punch"
+},
+{
+"id": "impacts/swell",
+"gruppe": "Einschlag & Hit",
+"datei": "klaenge/impacts/swell.wav",
+"dauer": 6.232395833333333,
+"spitze_s": 0.615,
+"spitze_db": -1.52,
+"varianten": 1,
+"art": [
+"impacts",
+"swell"
+],
+"beschreibung_en": "impacts swell"
+},
+{
+"id": "keys/lubed",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/lubed.wav",
+"dauer": 0.4244791666666667,
+"spitze_s": 0.074,
+"spitze_db": -1.07,
+"varianten": 1,
+"art": [
+"keys",
+"lubed"
+],
+"beschreibung_en": "keys lubed"
+},
+{
+"id": "keys/lubed2",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/lubed2.wav",
+"dauer": 0.4249375,
+"spitze_s": 0.074,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"keys",
+"lubed2"
+],
+"beschreibung_en": "keys lubed2"
+},
+{
+"id": "keys/lubed3",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/lubed3.wav",
+"dauer": 0.4260625,
+"spitze_s": 0.074,
+"spitze_db": -1.02,
+"varianten": 1,
+"art": [
+"keys",
+"lubed3"
+],
+"beschreibung_en": "keys lubed3"
+},
+{
+"id": "keys/medium",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/medium.wav",
+"dauer": 0.42654166666666665,
+"spitze_s": 0.102,
+"spitze_db": -1.02,
+"varianten": 1,
+"art": [
+"keys",
+"medium"
+],
+"beschreibung_en": "keys medium"
+},
+{
+"id": "keys/medium2",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/medium2.wav",
+"dauer": 0.4530625,
+"spitze_s": 0.102,
+"spitze_db": -1.06,
+"varianten": 1,
+"art": [
+"keys",
+"medium2"
+],
+"beschreibung_en": "keys medium2"
+},
+{
+"id": "keys/medium3",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/medium3.wav",
+"dauer": 0.49995833333333334,
+"spitze_s": 0.102,
+"spitze_db": -1.03,
+"varianten": 1,
+"art": [
+"keys",
+"medium3"
+],
+"beschreibung_en": "keys medium3"
+},
+{
+"id": "keys/thock",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/thock.wav",
+"dauer": 0.4540625,
+"spitze_s": 0.013,
+"spitze_db": -3.72,
+"varianten": 1,
+"art": [
+"keys",
+"thock"
+],
+"beschreibung_en": "keys thock"
+},
+{
+"id": "keys/thock2",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/thock2.wav",
+"dauer": 0.4537291666666667,
+"spitze_s": 0.013,
+"spitze_db": -2.94,
+"varianten": 1,
+"art": [
+"keys",
+"thock2"
+],
+"beschreibung_en": "keys thock2"
+},
+{
+"id": "keys/thock3",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/thock3.wav",
+"dauer": 0.45485416666666667,
+"spitze_s": 0.013,
+"spitze_db": -2.75,
+"varianten": 1,
+"art": [
+"keys",
+"thock3"
+],
+"beschreibung_en": "keys thock3"
+},
+{
+"id": "keys/thock_space",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/thock_space.wav",
+"dauer": 0.3900208333333333,
+"spitze_s": 0.02,
+"spitze_db": -5.57,
+"varianten": 1,
+"art": [
+"keys",
+"thock_space"
+],
+"beschreibung_en": "keys thock_space"
+},
+{
+"id": "keys/thock_space2",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/thock_space2.wav",
+"dauer": 0.3900208333333333,
+"spitze_s": 0.019,
+"spitze_db": -3.26,
+"varianten": 1,
+"art": [
+"keys",
+"thock_space2"
+],
+"beschreibung_en": "keys thock_space2"
+},
+{
+"id": "keys/thock_space3",
+"gruppe": "Tastatur",
+"datei": "klaenge/keys/thock_space3.wav",
+"dauer": 0.3900208333333333,
+"spitze_s": 0.019,
+"spitze_db": -3.56,
+"varianten": 1,
+"art": [
+"keys",
+"thock_space3"
+],
+"beschreibung_en": "keys thock_space3"
+},
+{
+"id": "knocks/double",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/double.wav",
+"dauer": 0.1180625,
+"spitze_s": 0.011,
+"spitze_db": -2.54,
+"varianten": 1,
+"art": [
+"knocks",
+"double"
+],
+"beschreibung_en": "knocks double"
+},
+{
+"id": "knocks/double2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/double2.wav",
+"dauer": 0.1180625,
+"spitze_s": 0.01,
+"spitze_db": -2.85,
+"varianten": 1,
+"art": [
+"knocks",
+"double2"
+],
+"beschreibung_en": "knocks double2"
+},
+{
+"id": "knocks/double3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/double3.wav",
+"dauer": 0.1180625,
+"spitze_s": 0.014,
+"spitze_db": -2.47,
+"varianten": 1,
+"art": [
+"knocks",
+"double3"
+],
+"beschreibung_en": "knocks double3"
+},
+{
+"id": "knocks/finger",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/finger.wav",
+"dauer": 0.08952083333333333,
+"spitze_s": 0.011,
+"spitze_db": -2.45,
+"varianten": 1,
+"art": [
+"knocks",
+"finger"
+],
+"beschreibung_en": "knocks finger"
+},
+{
+"id": "knocks/finger2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/finger2.wav",
+"dauer": 0.08952083333333333,
+"spitze_s": 0.012,
+"spitze_db": -2.48,
+"varianten": 1,
+"art": [
+"knocks",
+"finger2"
+],
+"beschreibung_en": "knocks finger2"
+},
+{
+"id": "knocks/finger3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/finger3.wav",
+"dauer": 0.08952083333333333,
+"spitze_s": 0.011,
+"spitze_db": -2.3,
+"varianten": 1,
+"art": [
+"knocks",
+"finger3"
+],
+"beschreibung_en": "knocks finger3"
+},
+{
+"id": "knocks/glass",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/glass.wav",
+"dauer": 0.09810416666666667,
+"spitze_s": 0.011,
+"spitze_db": -2.71,
+"varianten": 1,
+"art": [
+"knocks",
+"glass"
+],
+"beschreibung_en": "knocks glass"
+},
+{
+"id": "knocks/glass2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/glass2.wav",
+"dauer": 0.09810416666666667,
+"spitze_s": 0.011,
+"spitze_db": -3.51,
+"varianten": 1,
+"art": [
+"knocks",
+"glass2"
+],
+"beschreibung_en": "knocks glass2"
+},
+{
+"id": "knocks/glass3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/glass3.wav",
+"dauer": 0.09810416666666667,
+"spitze_s": 0.01,
+"spitze_db": -2.43,
+"varianten": 1,
+"art": [
+"knocks",
+"glass3"
+],
+"beschreibung_en": "knocks glass3"
+},
+{
+"id": "knocks/knock",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/knock.wav",
+"dauer": 0.08602083333333334,
+"spitze_s": 0.012,
+"spitze_db": -2.14,
+"varianten": 1,
+"art": [
+"knocks",
+"knock"
+],
+"beschreibung_en": "knocks knock"
+},
+{
+"id": "knocks/knock2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/knock2.wav",
+"dauer": 0.08602083333333334,
+"spitze_s": 0.009,
+"spitze_db": -2.35,
+"varianten": 1,
+"art": [
+"knocks",
+"knock2"
+],
+"beschreibung_en": "knocks knock2"
+},
+{
+"id": "knocks/knock3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/knock3.wav",
+"dauer": 0.08602083333333334,
+"spitze_s": 0.013,
+"spitze_db": -1.85,
+"varianten": 1,
+"art": [
+"knocks",
+"knock3"
+],
+"beschreibung_en": "knocks knock3"
+},
+{
+"id": "knocks/soft",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/soft.wav",
+"dauer": 0.09829166666666667,
+"spitze_s": 0.02,
+"spitze_db": -2.92,
+"varianten": 1,
+"art": [
+"knocks",
+"soft"
+],
+"beschreibung_en": "knocks soft"
+},
+{
+"id": "knocks/soft2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/soft2.wav",
+"dauer": 0.09829166666666667,
+"spitze_s": 0.021,
+"spitze_db": -2.94,
+"varianten": 1,
+"art": [
+"knocks",
+"soft2"
+],
+"beschreibung_en": "knocks soft2"
+},
+{
+"id": "knocks/soft3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/knocks/soft3.wav",
+"dauer": 0.09829166666666667,
+"spitze_s": 0.015,
+"spitze_db": -3.17,
+"varianten": 1,
+"art": [
+"knocks",
+"soft3"
+],
+"beschreibung_en": "knocks soft3"
+},
+{
+"id": "m-series/m0",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series/m0.wav",
+"dauer": 2.3,
+"spitze_s": 0.003,
+"spitze_db": -1.03,
+"varianten": 1,
+"art": [
+"m-series",
+"m0"
+],
+"beschreibung_en": "m-series m0"
+},
+{
+"id": "m-series/m1",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series/m1.wav",
+"dauer": 2.0,
+"spitze_s": 0.007,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"m-series",
+"m1"
+],
+"beschreibung_en": "m-series m1"
+},
+{
+"id": "m-series/m2",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series/m2.wav",
+"dauer": 1.8,
+"spitze_s": 0.003,
+"spitze_db": -1.04,
+"varianten": 1,
+"art": [
+"m-series",
+"m2"
+],
+"beschreibung_en": "m-series m2"
+},
+{
+"id": "m-series/m3",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series/m3.wav",
+"dauer": 2.5,
+"spitze_s": 0.007,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"m-series",
+"m3"
+],
+"beschreibung_en": "m-series m3"
+},
+{
+"id": "m-series/m4",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series/m4.wav",
+"dauer": 1.8,
+"spitze_s": 0.002,
+"spitze_db": -1.04,
+"varianten": 1,
+"art": [
+"m-series",
+"m4"
+],
+"beschreibung_en": "m-series m4"
+},
+{
+"id": "m-series/m5",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series/m5.wav",
+"dauer": 1.7,
+"spitze_s": 0.004,
+"spitze_db": -1.09,
+"varianten": 1,
+"art": [
+"m-series",
+"m5"
+],
+"beschreibung_en": "m-series m5"
+},
+{
+"id": "m-series-long/m0",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series-long/m0.wav",
+"dauer": 4.2,
+"spitze_s": 0.744,
+"spitze_db": -4.09,
+"varianten": 1,
+"art": [
+"m-series-long",
+"m0"
+],
+"beschreibung_en": "m-series-long m0"
+},
+{
+"id": "m-series-long/m1",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series-long/m1.wav",
+"dauer": 4.0,
+"spitze_s": 0.499,
+"spitze_db": -5.32,
+"varianten": 1,
+"art": [
+"m-series-long",
+"m1"
+],
+"beschreibung_en": "m-series-long m1"
+},
+{
+"id": "m-series-long/m2",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series-long/m2.wav",
+"dauer": 4.2,
+"spitze_s": 0.031,
+"spitze_db": -3.9,
+"varianten": 1,
+"art": [
+"m-series-long",
+"m2"
+],
+"beschreibung_en": "m-series-long m2"
+},
+{
+"id": "m-series-long/m3",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series-long/m3.wav",
+"dauer": 3.6,
+"spitze_s": 0.605,
+"spitze_db": -4.6,
+"varianten": 1,
+"art": [
+"m-series-long",
+"m3"
+],
+"beschreibung_en": "m-series-long m3"
+},
+{
+"id": "m-series-long/m4",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series-long/m4.wav",
+"dauer": 4.2,
+"spitze_s": 0.784,
+"spitze_db": -4.89,
+"varianten": 1,
+"art": [
+"m-series-long",
+"m4"
+],
+"beschreibung_en": "m-series-long m4"
+},
+{
+"id": "m-series-long/m5",
+"gruppe": "Töne & Glocken",
+"datei": "klaenge/m-series-long/m5.wav",
+"dauer": 4.4,
+"spitze_s": 0.989,
+"spitze_db": -4.38,
+"varianten": 1,
+"art": [
+"m-series-long",
+"m5"
+],
+"beschreibung_en": "m-series-long m5"
+},
+{
+"id": "micro/blip",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/blip.wav",
+"dauer": 0.08085416666666667,
+"spitze_s": 0.006,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"blip"
+],
+"beschreibung_en": "micro blip"
+},
+{
+"id": "micro/blip2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/blip2.wav",
+"dauer": 0.06314583333333333,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"blip2"
+],
+"beschreibung_en": "micro blip2"
+},
+{
+"id": "micro/blip3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/blip3.wav",
+"dauer": 0.0695,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"blip3"
+],
+"beschreibung_en": "micro blip3"
+},
+{
+"id": "micro/crackle",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/crackle.wav",
+"dauer": 0.0721875,
+"spitze_s": 0.009,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"crackle"
+],
+"beschreibung_en": "micro crackle"
+},
+{
+"id": "micro/crackle2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/crackle2.wav",
+"dauer": 0.06314583333333333,
+"spitze_s": 0.008,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"crackle2"
+],
+"beschreibung_en": "micro crackle2"
+},
+{
+"id": "micro/crackle3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/crackle3.wav",
+"dauer": 0.0695,
+"spitze_s": 0.006,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"crackle3"
+],
+"beschreibung_en": "micro crackle3"
+},
+{
+"id": "micro/double",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/double.wav",
+"dauer": 0.09158333333333334,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"double"
+],
+"beschreibung_en": "micro double"
+},
+{
+"id": "micro/double2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/double2.wav",
+"dauer": 0.0913125,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"double2"
+],
+"beschreibung_en": "micro double2"
+},
+{
+"id": "micro/double3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/double3.wav",
+"dauer": 0.0943125,
+"spitze_s": 0.008,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"double3"
+],
+"beschreibung_en": "micro double3"
+},
+{
+"id": "micro/glass",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/glass.wav",
+"dauer": 0.0645,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"glass"
+],
+"beschreibung_en": "micro glass"
+},
+{
+"id": "micro/glass2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/glass2.wav",
+"dauer": 0.059541666666666666,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"glass2"
+],
+"beschreibung_en": "micro glass2"
+},
+{
+"id": "micro/glass3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/glass3.wav",
+"dauer": 0.06552083333333333,
+"spitze_s": 0.008,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"glass3"
+],
+"beschreibung_en": "micro glass3"
+},
+{
+"id": "micro/soft",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/soft.wav",
+"dauer": 0.07160416666666666,
+"spitze_s": 0.009,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"soft"
+],
+"beschreibung_en": "micro soft"
+},
+{
+"id": "micro/soft2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/soft2.wav",
+"dauer": 0.07216666666666667,
+"spitze_s": 0.01,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"soft2"
+],
+"beschreibung_en": "micro soft2"
+},
+{
+"id": "micro/soft3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/soft3.wav",
+"dauer": 0.07941666666666666,
+"spitze_s": 0.008,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"soft3"
+],
+"beschreibung_en": "micro soft3"
+},
+{
+"id": "micro/tick",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/tick.wav",
+"dauer": 0.06066666666666667,
+"spitze_s": 0.006,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"tick"
+],
+"beschreibung_en": "micro tick"
+},
+{
+"id": "micro/tick2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/tick2.wav",
+"dauer": 0.049625,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"tick2"
+],
+"beschreibung_en": "micro tick2"
+},
+{
+"id": "micro/tick3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/micro/tick3.wav",
+"dauer": 0.05460416666666667,
+"spitze_s": 0.007,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"micro",
+"tick3"
+],
+"beschreibung_en": "micro tick3"
+},
+{
+"id": "misc/air",
+"gruppe": "Fall & Bass",
+"datei": "klaenge/misc/air.wav",
+"dauer": 0.8476041666666667,
+"spitze_s": 0.173,
+"spitze_db": -4.38,
+"varianten": 1,
+"art": [
+"misc",
+"air"
+],
+"beschreibung_en": "misc air"
+},
+{
+"id": "misc/burst",
+"gruppe": "Fall & Bass",
+"datei": "klaenge/misc/burst.wav",
+"dauer": 0.8684583333333333,
+"spitze_s": 0.361,
+"spitze_db": -4.04,
+"varianten": 1,
+"art": [
+"misc",
+"burst"
+],
+"beschreibung_en": "misc burst"
+},
+{
+"id": "misc/chirp",
+"gruppe": "Fall & Bass",
+"datei": "klaenge/misc/chirp.wav",
+"dauer": 0.4073333333333333,
+"spitze_s": 0.075,
+"spitze_db": -1.18,
+"varianten": 1,
+"art": [
+"misc",
+"chirp"
+],
+"beschreibung_en": "misc chirp"
+},
+{
+"id": "misc/chirp2",
+"gruppe": "Fall & Bass",
+"datei": "klaenge/misc/chirp2.wav",
+"dauer": 0.4073333333333333,
+"spitze_s": 0.08,
+"spitze_db": -1.92,
+"varianten": 1,
+"art": [
+"misc",
+"chirp2"
+],
+"beschreibung_en": "misc chirp2"
+},
+{
+"id": "misc/chirp3",
+"gruppe": "Fall & Bass",
+"datei": "klaenge/misc/chirp3.wav",
+"dauer": 0.4073333333333333,
+"spitze_s": 0.075,
+"spitze_db": -1.9,
+"varianten": 1,
+"art": [
+"misc",
+"chirp3"
+],
+"beschreibung_en": "misc chirp3"
+},
+{
+"id": "misc/deep",
+"gruppe": "Fall & Bass",
+"datei": "klaenge/misc/deep.wav",
+"dauer": 1.3147916666666666,
+"spitze_s": 0.213,
+"spitze_db": -4.93,
+"varianten": 1,
+"art": [
+"misc",
+"deep"
+],
+"beschreibung_en": "misc deep"
+},
+{
+"id": "misc/rumble",
+"gruppe": "Fall & Bass",
+"datei": "klaenge/misc/rumble.wav",
+"dauer": 0.993,
+"spitze_s": 0.619,
+"spitze_db": -7.2,
+"varianten": 1,
+"art": [
+"misc",
+"rumble"
+],
+"beschreibung_en": "misc rumble"
+},
+{
+"id": "misc/short",
+"gruppe": "Fall & Bass",
+"datei": "klaenge/misc/short.wav",
+"dauer": 0.6667916666666667,
+"spitze_s": 0.18,
+"spitze_db": -6.17,
+"varianten": 1,
+"art": [
+"misc",
+"short"
+],
+"beschreibung_en": "misc short"
+},
+{
+"id": "misc/swell",
+"gruppe": "Fall & Bass",
+"datei": "klaenge/misc/swell.wav",
+"dauer": 1.118,
+"spitze_s": 0.457,
+"spitze_db": -6.0,
+"varianten": 1,
+"art": [
+"misc",
+"swell"
+],
+"beschreibung_en": "misc swell"
+},
+{
+"id": "mouse/desk",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/desk.wav",
+"dauer": 0.22370833333333334,
+"spitze_s": 0.022,
+"spitze_db": -4.07,
+"varianten": 1,
+"art": [
+"mouse",
+"desk"
+],
+"beschreibung_en": "mouse desk"
+},
+{
+"id": "mouse/desk2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/desk2.wav",
+"dauer": 0.23360416666666667,
+"spitze_s": 0.016,
+"spitze_db": -1.58,
+"varianten": 1,
+"art": [
+"mouse",
+"desk2"
+],
+"beschreibung_en": "mouse desk2"
+},
+{
+"id": "mouse/desk3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/desk3.wav",
+"dauer": 0.2632083333333333,
+"spitze_s": 0.027,
+"spitze_db": -2.29,
+"varianten": 1,
+"art": [
+"mouse",
+"desk3"
+],
+"beschreibung_en": "mouse desk3"
+},
+{
+"id": "mouse/double",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/double.wav",
+"dauer": 0.156125,
+"spitze_s": 0.002,
+"spitze_db": -1.35,
+"varianten": 1,
+"art": [
+"mouse",
+"double"
+],
+"beschreibung_en": "mouse double"
+},
+{
+"id": "mouse/double2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/double2.wav",
+"dauer": 0.15641666666666668,
+"spitze_s": 0.003,
+"spitze_db": -1.32,
+"varianten": 1,
+"art": [
+"mouse",
+"double2"
+],
+"beschreibung_en": "mouse double2"
+},
+{
+"id": "mouse/double3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/double3.wav",
+"dauer": 0.15472916666666667,
+"spitze_s": 0.056,
+"spitze_db": -1.35,
+"varianten": 1,
+"art": [
+"mouse",
+"double3"
+],
+"beschreibung_en": "mouse double3"
+},
+{
+"id": "mouse/plastic",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/plastic.wav",
+"dauer": 0.15314583333333334,
+"spitze_s": 0.051,
+"spitze_db": -1.25,
+"varianten": 1,
+"art": [
+"mouse",
+"plastic"
+],
+"beschreibung_en": "mouse plastic"
+},
+{
+"id": "mouse/plastic2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/plastic2.wav",
+"dauer": 0.15020833333333333,
+"spitze_s": 0.051,
+"spitze_db": -1.22,
+"varianten": 1,
+"art": [
+"mouse",
+"plastic2"
+],
+"beschreibung_en": "mouse plastic2"
+},
+{
+"id": "mouse/plastic3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/plastic3.wav",
+"dauer": 0.152875,
+"spitze_s": 0.051,
+"spitze_db": -1.23,
+"varianten": 1,
+"art": [
+"mouse",
+"plastic3"
+],
+"beschreibung_en": "mouse plastic3"
+},
+{
+"id": "mouse/snap",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/snap.wav",
+"dauer": 0.13354166666666667,
+"spitze_s": 0.041,
+"spitze_db": -1.27,
+"varianten": 1,
+"art": [
+"mouse",
+"snap"
+],
+"beschreibung_en": "mouse snap"
+},
+{
+"id": "mouse/snap2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/snap2.wav",
+"dauer": 0.13539583333333333,
+"spitze_s": 0.041,
+"spitze_db": -1.22,
+"varianten": 1,
+"art": [
+"mouse",
+"snap2"
+],
+"beschreibung_en": "mouse snap2"
+},
+{
+"id": "mouse/snap3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/snap3.wav",
+"dauer": 0.1375,
+"spitze_s": 0.041,
+"spitze_db": -1.23,
+"varianten": 1,
+"art": [
+"mouse",
+"snap3"
+],
+"beschreibung_en": "mouse snap3"
+},
+{
+"id": "mouse/wood",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/wood.wav",
+"dauer": 0.153625,
+"spitze_s": 0.014,
+"spitze_db": -1.18,
+"varianten": 1,
+"art": [
+"mouse",
+"wood"
+],
+"beschreibung_en": "mouse wood"
+},
+{
+"id": "mouse/wood2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/wood2.wav",
+"dauer": 0.15889583333333332,
+"spitze_s": 0.014,
+"spitze_db": -1.16,
+"varianten": 1,
+"art": [
+"mouse",
+"wood2"
+],
+"beschreibung_en": "mouse wood2"
+},
+{
+"id": "mouse/wood3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/mouse/wood3.wav",
+"dauer": 0.16045833333333334,
+"spitze_s": 0.014,
+"spitze_db": -1.13,
+"varianten": 1,
+"art": [
+"mouse",
+"wood3"
+],
+"beschreibung_en": "mouse wood3"
+},
+{
+"id": "numbered/0",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/0.wav",
+"dauer": 0.2,
+"spitze_s": 0.004,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"0"
+],
+"beschreibung_en": "numbered 0"
+},
+{
+"id": "numbered/02",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/02.wav",
+"dauer": 0.2,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"02"
+],
+"beschreibung_en": "numbered 02"
+},
+{
+"id": "numbered/03",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/03.wav",
+"dauer": 0.2,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"03"
+],
+"beschreibung_en": "numbered 03"
+},
+{
+"id": "numbered/1",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/1.wav",
+"dauer": 0.15,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"1"
+],
+"beschreibung_en": "numbered 1"
+},
+{
+"id": "numbered/12",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/12.wav",
+"dauer": 0.15,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"12"
+],
+"beschreibung_en": "numbered 12"
+},
+{
+"id": "numbered/13",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/13.wav",
+"dauer": 0.15,
+"spitze_s": 0.002,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"numbered",
+"13"
+],
+"beschreibung_en": "numbered 13"
+},
+{
+"id": "numbered/2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/2.wav",
+"dauer": 0.25,
+"spitze_s": 0.01,
+"spitze_db": -1.03,
+"varianten": 1,
+"art": [
+"numbered",
+"2"
+],
+"beschreibung_en": "numbered 2"
+},
+{
+"id": "numbered/22",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/22.wav",
+"dauer": 0.25,
+"spitze_s": 0.008,
+"spitze_db": -1.04,
+"varianten": 1,
+"art": [
+"numbered",
+"22"
+],
+"beschreibung_en": "numbered 22"
+},
+{
+"id": "numbered/23",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/23.wav",
+"dauer": 0.25,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"23"
+],
+"beschreibung_en": "numbered 23"
+},
+{
+"id": "numbered/3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/3.wav",
+"dauer": 0.16,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"3"
+],
+"beschreibung_en": "numbered 3"
+},
+{
+"id": "numbered/32",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/32.wav",
+"dauer": 0.16,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"32"
+],
+"beschreibung_en": "numbered 32"
+},
+{
+"id": "numbered/33",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/33.wav",
+"dauer": 0.16,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"33"
+],
+"beschreibung_en": "numbered 33"
+},
+{
+"id": "numbered/4",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/4.wav",
+"dauer": 0.22,
+"spitze_s": 0.005,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"numbered",
+"4"
+],
+"beschreibung_en": "numbered 4"
+},
+{
+"id": "numbered/42",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/42.wav",
+"dauer": 0.22,
+"spitze_s": 0.002,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"numbered",
+"42"
+],
+"beschreibung_en": "numbered 42"
+},
+{
+"id": "numbered/43",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/numbered/43.wav",
+"dauer": 0.22,
+"spitze_s": 0.003,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"numbered",
+"43"
+],
+"beschreibung_en": "numbered 43"
+},
+{
+"id": "pops/bloop",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/bloop.wav",
+"dauer": 0.37254166666666666,
+"spitze_s": 0.029,
+"spitze_db": -1.2,
+"varianten": 1,
+"art": [
+"pops",
+"bloop"
+],
+"beschreibung_en": "pops bloop"
+},
+{
+"id": "pops/bloop2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/bloop2.wav",
+"dauer": 0.38997916666666665,
+"spitze_s": 0.017,
+"spitze_db": -1.25,
+"varianten": 1,
+"art": [
+"pops",
+"bloop2"
+],
+"beschreibung_en": "pops bloop2"
+},
+{
+"id": "pops/bloop3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/bloop3.wav",
+"dauer": 0.34879166666666667,
+"spitze_s": 0.019,
+"spitze_db": -1.24,
+"varianten": 1,
+"art": [
+"pops",
+"bloop3"
+],
+"beschreibung_en": "pops bloop3"
+},
+{
+"id": "pops/bubble",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/bubble.wav",
+"dauer": 0.28939583333333335,
+"spitze_s": 0.034,
+"spitze_db": -1.75,
+"varianten": 1,
+"art": [
+"pops",
+"bubble"
+],
+"beschreibung_en": "pops bubble"
+},
+{
+"id": "pops/bubble2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/bubble2.wav",
+"dauer": 0.29472916666666665,
+"spitze_s": 0.042,
+"spitze_db": -1.52,
+"varianten": 1,
+"art": [
+"pops",
+"bubble2"
+],
+"beschreibung_en": "pops bubble2"
+},
+{
+"id": "pops/bubble3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/bubble3.wav",
+"dauer": 0.24772916666666667,
+"spitze_s": 0.032,
+"spitze_db": -1.67,
+"varianten": 1,
+"art": [
+"pops",
+"bubble3"
+],
+"beschreibung_en": "pops bubble3"
+},
+{
+"id": "pops/drop",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/drop.wav",
+"dauer": 0.334125,
+"spitze_s": 0.061,
+"spitze_db": -1.4,
+"varianten": 1,
+"art": [
+"pops",
+"drop"
+],
+"beschreibung_en": "pops drop"
+},
+{
+"id": "pops/drop2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/drop2.wav",
+"dauer": 0.333375,
+"spitze_s": 0.062,
+"spitze_db": -1.05,
+"varianten": 1,
+"art": [
+"pops",
+"drop2"
+],
+"beschreibung_en": "pops drop2"
+},
+{
+"id": "pops/drop3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/drop3.wav",
+"dauer": 0.29970833333333335,
+"spitze_s": 0.022,
+"spitze_db": -1.37,
+"varianten": 1,
+"art": [
+"pops",
+"drop3"
+],
+"beschreibung_en": "pops drop3"
+},
+{
+"id": "pops/plink",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/plink.wav",
+"dauer": 0.25654166666666667,
+"spitze_s": 0.03,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"pops",
+"plink"
+],
+"beschreibung_en": "pops plink"
+},
+{
+"id": "pops/plink2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/plink2.wav",
+"dauer": 0.2577083333333333,
+"spitze_s": 0.033,
+"spitze_db": -1.29,
+"varianten": 1,
+"art": [
+"pops",
+"plink2"
+],
+"beschreibung_en": "pops plink2"
+},
+{
+"id": "pops/plink3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/plink3.wav",
+"dauer": 0.24947916666666667,
+"spitze_s": 0.031,
+"spitze_db": -1.2,
+"varianten": 1,
+"art": [
+"pops",
+"plink3"
+],
+"beschreibung_en": "pops plink3"
+},
+{
+"id": "pops/tiny",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/tiny.wav",
+"dauer": 0.14225,
+"spitze_s": 0.01,
+"spitze_db": -1.19,
+"varianten": 1,
+"art": [
+"pops",
+"tiny"
+],
+"beschreibung_en": "pops tiny"
+},
+{
+"id": "pops/tiny2",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/tiny2.wav",
+"dauer": 0.13858333333333334,
+"spitze_s": 0.007,
+"spitze_db": -1.25,
+"varianten": 1,
+"art": [
+"pops",
+"tiny2"
+],
+"beschreibung_en": "pops tiny2"
+},
+{
+"id": "pops/tiny3",
+"gruppe": "Pop & Erscheinen",
+"datei": "klaenge/pops/tiny3.wav",
+"dauer": 0.1403125,
+"spitze_s": 0.019,
+"spitze_db": -1.15,
+"varianten": 1,
+"art": [
+"pops",
+"tiny3"
+],
+"beschreibung_en": "pops tiny3"
+},
+{
+"id": "risers/air",
+"gruppe": "Riser & Spannung",
+"datei": "klaenge/risers/air.wav",
+"dauer": 2.4,
+"spitze_s": 2.394,
+"spitze_db": -1.84,
+"varianten": 1,
+"art": [
+"risers",
+"air"
+],
+"beschreibung_en": "risers air"
+},
+{
+"id": "risers/build",
+"gruppe": "Riser & Spannung",
+"datei": "klaenge/risers/build.wav",
+"dauer": 1.7578958333333334,
+"spitze_s": 1.128,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"risers",
+"build"
+],
+"beschreibung_en": "risers build"
+},
+{
+"id": "risers/dark",
+"gruppe": "Riser & Spannung",
+"datei": "klaenge/risers/dark.wav",
+"dauer": 0.951125,
+"spitze_s": 0.698,
+"spitze_db": -1.28,
+"varianten": 1,
+"art": [
+"risers",
+"dark"
+],
+"beschreibung_en": "risers dark"
+},
+{
+"id": "risers/rush",
+"gruppe": "Riser & Spannung",
+"datei": "klaenge/risers/rush.wav",
+"dauer": 1.756,
+"spitze_s": 1.727,
+"spitze_db": -1.26,
+"varianten": 1,
+"art": [
+"risers",
+"rush"
+],
+"beschreibung_en": "risers rush"
+},
+{
+"id": "risers/shepard",
+"gruppe": "Riser & Spannung",
+"datei": "klaenge/risers/shepard.wav",
+"dauer": 3.708,
+"spitze_s": 3.668,
+"spitze_db": -2.11,
+"varianten": 1,
+"art": [
+"risers",
+"shepard"
+],
+"beschreibung_en": "risers shepard"
+},
+{
+"id": "risers/snatch",
+"gruppe": "Riser & Spannung",
+"datei": "klaenge/risers/snatch.wav",
+"dauer": 0.6352916666666667,
+"spitze_s": 0.39,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"risers",
+"snatch"
+],
+"beschreibung_en": "risers snatch"
+},
+{
+"id": "risers/swell",
+"gruppe": "Riser & Spannung",
+"datei": "klaenge/risers/swell.wav",
+"dauer": 2.2,
+"spitze_s": 2.194,
+"spitze_db": -1.35,
+"varianten": 1,
+"art": [
+"risers",
+"swell"
+],
+"beschreibung_en": "risers swell"
+},
+{
+"id": "risers/tension",
+"gruppe": "Riser & Spannung",
+"datei": "klaenge/risers/tension.wav",
+"dauer": 2.8,
+"spitze_s": 2.78,
+"spitze_db": -1.44,
+"varianten": 1,
+"art": [
+"risers",
+"tension"
+],
+"beschreibung_en": "risers tension"
+},
+{
+"id": "rolls/crunchy",
+"gruppe": "Zip & Bewegung",
+"datei": "klaenge/rolls/crunchy.wav",
+"dauer": 0.7096875,
+"spitze_s": 0.651,
+"spitze_db": -5.14,
+"varianten": 1,
+"art": [
+"rolls",
+"crunchy"
+],
+"beschreibung_en": "rolls crunchy"
+},
+{
+"id": "rolls/data",
+"gruppe": "Zip & Bewegung",
+"datei": "klaenge/rolls/data.wav",
+"dauer": 0.6696875,
+"spitze_s": 0.618,
+"spitze_db": -3.67,
+"varianten": 1,
+"art": [
+"rolls",
+"data"
+],
+"beschreibung_en": "rolls data"
+},
+{
+"id": "rolls/fastroll",
+"gruppe": "Zip & Bewegung",
+"datei": "klaenge/rolls/fastroll.wav",
+"dauer": 0.5496875,
+"spitze_s": 0.505,
+"spitze_db": -3.15,
+"varianten": 1,
+"art": [
+"rolls",
+"fastroll"
+],
+"beschreibung_en": "rolls fastroll"
+},
+{
+"id": "rolls/fastroll2",
+"gruppe": "Zip & Bewegung",
+"datei": "klaenge/rolls/fastroll2.wav",
+"dauer": 0.5496875,
+"spitze_s": 0.503,
+"spitze_db": -2.62,
+"varianten": 1,
+"art": [
+"rolls",
+"fastroll2"
+],
+"beschreibung_en": "rolls fastroll2"
+},
+{
+"id": "rolls/fastroll3",
+"gruppe": "Zip & Bewegung",
+"datei": "klaenge/rolls/fastroll3.wav",
+"dauer": 0.5496875,
+"spitze_s": 0.505,
+"spitze_db": -1.35,
+"varianten": 1,
+"art": [
+"rolls",
+"fastroll3"
+],
+"beschreibung_en": "rolls fastroll3"
+},
+{
+"id": "rolls/framelock",
+"gruppe": "Zip & Bewegung",
+"datei": "klaenge/rolls/framelock.wav",
+"dauer": 0.7296875,
+"spitze_s": 0.666,
+"spitze_db": -1.73,
+"varianten": 1,
+"art": [
+"rolls",
+"framelock"
+],
+"beschreibung_en": "rolls framelock"
+},
+{
+"id": "rolls/sparse",
+"gruppe": "Zip & Bewegung",
+"datei": "klaenge/rolls/sparse.wav",
+"dauer": 0.7496875,
+"spitze_s": 0.702,
+"spitze_db": -2.69,
+"varianten": 1,
+"art": [
+"rolls",
+"sparse"
+],
+"beschreibung_en": "rolls sparse"
+},
+{
+"id": "rolls/standard",
+"gruppe": "Zip & Bewegung",
+"datei": "klaenge/rolls/standard.wav",
+"dauer": 0.7096875,
+"spitze_s": 0.658,
+"spitze_db": -2.76,
+"varianten": 1,
+"art": [
+"rolls",
+"standard"
+],
+"beschreibung_en": "rolls standard"
+},
+{
+"id": "shutter/dslr",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/dslr.wav",
+"dauer": 0.24177083333333332,
+"spitze_s": 0.04,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"shutter",
+"dslr"
+],
+"beschreibung_en": "shutter dslr"
+},
+{
+"id": "shutter/dslr2",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/dslr2.wav",
+"dauer": 0.21575,
+"spitze_s": 0.041,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"shutter",
+"dslr2"
+],
+"beschreibung_en": "shutter dslr2"
+},
+{
+"id": "shutter/dslr3",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/dslr3.wav",
+"dauer": 0.21441666666666667,
+"spitze_s": 0.039,
+"spitze_db": -1.25,
+"varianten": 1,
+"art": [
+"shutter",
+"dslr3"
+],
+"beschreibung_en": "shutter dslr3"
+},
+{
+"id": "shutter/film",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/film.wav",
+"dauer": 0.2835416666666667,
+"spitze_s": 0.098,
+"spitze_db": -1.11,
+"varianten": 1,
+"art": [
+"shutter",
+"film"
+],
+"beschreibung_en": "shutter film"
+},
+{
+"id": "shutter/film2",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/film2.wav",
+"dauer": 0.2856458333333333,
+"spitze_s": 0.097,
+"spitze_db": -1.1,
+"varianten": 1,
+"art": [
+"shutter",
+"film2"
+],
+"beschreibung_en": "shutter film2"
+},
+{
+"id": "shutter/film3",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/film3.wav",
+"dauer": 0.29754166666666665,
+"spitze_s": 0.094,
+"spitze_db": -1.07,
+"varianten": 1,
+"art": [
+"shutter",
+"film3"
+],
+"beschreibung_en": "shutter film3"
+},
+{
+"id": "shutter/mirror",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/mirror.wav",
+"dauer": 0.33066666666666666,
+"spitze_s": 0.068,
+"spitze_db": -1.32,
+"varianten": 1,
+"art": [
+"shutter",
+"mirror"
+],
+"beschreibung_en": "shutter mirror"
+},
+{
+"id": "shutter/mirror2",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/mirror2.wav",
+"dauer": 0.3319375,
+"spitze_s": 0.065,
+"spitze_db": -1.1,
+"varianten": 1,
+"art": [
+"shutter",
+"mirror2"
+],
+"beschreibung_en": "shutter mirror2"
+},
+{
+"id": "shutter/mirror3",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/mirror3.wav",
+"dauer": 0.32425,
+"spitze_s": 0.064,
+"spitze_db": -1.16,
+"varianten": 1,
+"art": [
+"shutter",
+"mirror3"
+],
+"beschreibung_en": "shutter mirror3"
+},
+{
+"id": "shutter/quick",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/quick.wav",
+"dauer": 0.15995833333333334,
+"spitze_s": 0.022,
+"spitze_db": -1.15,
+"varianten": 1,
+"art": [
+"shutter",
+"quick"
+],
+"beschreibung_en": "shutter quick"
+},
+{
+"id": "shutter/quick2",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/quick2.wav",
+"dauer": 0.15302083333333333,
+"spitze_s": 0.022,
+"spitze_db": -1.05,
+"varianten": 1,
+"art": [
+"shutter",
+"quick2"
+],
+"beschreibung_en": "shutter quick2"
+},
+{
+"id": "shutter/quick3",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/quick3.wav",
+"dauer": 0.14858333333333335,
+"spitze_s": 0.022,
+"spitze_db": -1.1,
+"varianten": 1,
+"art": [
+"shutter",
+"quick3"
+],
+"beschreibung_en": "shutter quick3"
+},
+{
+"id": "shutter/snap",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/snap.wav",
+"dauer": 0.13704166666666667,
+"spitze_s": 0.059,
+"spitze_db": -1.29,
+"varianten": 1,
+"art": [
+"shutter",
+"snap"
+],
+"beschreibung_en": "shutter snap"
+},
+{
+"id": "shutter/snap2",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/snap2.wav",
+"dauer": 0.13683333333333333,
+"spitze_s": 0.059,
+"spitze_db": -1.35,
+"varianten": 1,
+"art": [
+"shutter",
+"snap2"
+],
+"beschreibung_en": "shutter snap2"
+},
+{
+"id": "shutter/snap3",
+"gruppe": "Kamera",
+"datei": "klaenge/shutter/snap3.wav",
+"dauer": 0.134375,
+"spitze_s": 0.057,
+"spitze_db": -1.22,
+"varianten": 1,
+"art": [
+"shutter",
+"snap3"
+],
+"beschreibung_en": "shutter snap3"
+},
+{
+"id": "surface-taps/finger",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/finger.wav",
+"dauer": 0.1205,
+"spitze_s": 0.004,
+"spitze_db": -1.92,
+"varianten": 1,
+"art": [
+"surface-taps",
+"finger"
+],
+"beschreibung_en": "surface-taps finger"
+},
+{
+"id": "surface-taps/finger2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/finger2.wav",
+"dauer": 0.1205,
+"spitze_s": 0.004,
+"spitze_db": -1.61,
+"varianten": 1,
+"art": [
+"surface-taps",
+"finger2"
+],
+"beschreibung_en": "surface-taps finger2"
+},
+{
+"id": "surface-taps/finger3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/finger3.wav",
+"dauer": 0.1205,
+"spitze_s": 0.006,
+"spitze_db": -1.49,
+"varianten": 1,
+"art": [
+"surface-taps",
+"finger3"
+],
+"beschreibung_en": "surface-taps finger3"
+},
+{
+"id": "surface-taps/glass",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/glass.wav",
+"dauer": 0.1525,
+"spitze_s": 0.002,
+"spitze_db": -1.04,
+"varianten": 1,
+"art": [
+"surface-taps",
+"glass"
+],
+"beschreibung_en": "surface-taps glass"
+},
+{
+"id": "surface-taps/glass2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/glass2.wav",
+"dauer": 0.1525,
+"spitze_s": 0.002,
+"spitze_db": -1.1,
+"varianten": 1,
+"art": [
+"surface-taps",
+"glass2"
+],
+"beschreibung_en": "surface-taps glass2"
+},
+{
+"id": "surface-taps/glass3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/glass3.wav",
+"dauer": 0.1525,
+"spitze_s": 0.003,
+"spitze_db": -1.18,
+"varianten": 1,
+"art": [
+"surface-taps",
+"glass3"
+],
+"beschreibung_en": "surface-taps glass3"
+},
+{
+"id": "surface-taps/knuckle",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/knuckle.wav",
+"dauer": 0.152,
+"spitze_s": 0.006,
+"spitze_db": -1.46,
+"varianten": 1,
+"art": [
+"surface-taps",
+"knuckle"
+],
+"beschreibung_en": "surface-taps knuckle"
+},
+{
+"id": "surface-taps/knuckle2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/knuckle2.wav",
+"dauer": 0.152,
+"spitze_s": 0.004,
+"spitze_db": -1.28,
+"varianten": 1,
+"art": [
+"surface-taps",
+"knuckle2"
+],
+"beschreibung_en": "surface-taps knuckle2"
+},
+{
+"id": "surface-taps/knuckle3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/knuckle3.wav",
+"dauer": 0.152,
+"spitze_s": 0.006,
+"spitze_db": -1.11,
+"varianten": 1,
+"art": [
+"surface-taps",
+"knuckle3"
+],
+"beschreibung_en": "surface-taps knuckle3"
+},
+{
+"id": "surface-taps/soft",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/soft.wav",
+"dauer": 0.1304375,
+"spitze_s": 0.006,
+"spitze_db": -1.03,
+"varianten": 1,
+"art": [
+"surface-taps",
+"soft"
+],
+"beschreibung_en": "surface-taps soft"
+},
+{
+"id": "surface-taps/soft2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/soft2.wav",
+"dauer": 0.1304375,
+"spitze_s": 0.005,
+"spitze_db": -1.08,
+"varianten": 1,
+"art": [
+"surface-taps",
+"soft2"
+],
+"beschreibung_en": "surface-taps soft2"
+},
+{
+"id": "surface-taps/soft3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/soft3.wav",
+"dauer": 0.1304375,
+"spitze_s": 0.004,
+"spitze_db": -1.04,
+"varianten": 1,
+"art": [
+"surface-taps",
+"soft3"
+],
+"beschreibung_en": "surface-taps soft3"
+},
+{
+"id": "surface-taps/table",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/table.wav",
+"dauer": 0.134875,
+"spitze_s": 0.003,
+"spitze_db": -1.55,
+"varianten": 1,
+"art": [
+"surface-taps",
+"table"
+],
+"beschreibung_en": "surface-taps table"
+},
+{
+"id": "surface-taps/table2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/table2.wav",
+"dauer": 0.134875,
+"spitze_s": 0.005,
+"spitze_db": -1.19,
+"varianten": 1,
+"art": [
+"surface-taps",
+"table2"
+],
+"beschreibung_en": "surface-taps table2"
+},
+{
+"id": "surface-taps/table3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/surface-taps/table3.wav",
+"dauer": 0.134875,
+"spitze_s": 0.003,
+"spitze_db": -1.56,
+"varianten": 1,
+"art": [
+"surface-taps",
+"table3"
+],
+"beschreibung_en": "surface-taps table3"
+},
+{
+"id": "sweeps/arc",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/arc.wav",
+"dauer": 0.4594375,
+"spitze_s": 0.126,
+"spitze_db": -1.54,
+"varianten": 1,
+"art": [
+"sweeps",
+"arc"
+],
+"beschreibung_en": "sweeps arc"
+},
+{
+"id": "sweeps/arc2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/arc2.wav",
+"dauer": 0.4402083333333333,
+"spitze_s": 0.185,
+"spitze_db": -1.31,
+"varianten": 1,
+"art": [
+"sweeps",
+"arc2"
+],
+"beschreibung_en": "sweeps arc2"
+},
+{
+"id": "sweeps/arc3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/arc3.wav",
+"dauer": 0.464375,
+"spitze_s": 0.143,
+"spitze_db": -1.35,
+"varianten": 1,
+"art": [
+"sweeps",
+"arc3"
+],
+"beschreibung_en": "sweeps arc3"
+},
+{
+"id": "sweeps/down",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/down.wav",
+"dauer": 0.2873541666666667,
+"spitze_s": 0.022,
+"spitze_db": -1.03,
+"varianten": 1,
+"art": [
+"sweeps",
+"down"
+],
+"beschreibung_en": "sweeps down"
+},
+{
+"id": "sweeps/down2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/down2.wav",
+"dauer": 0.2871875,
+"spitze_s": 0.01,
+"spitze_db": -1.11,
+"varianten": 1,
+"art": [
+"sweeps",
+"down2"
+],
+"beschreibung_en": "sweeps down2"
+},
+{
+"id": "sweeps/down3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/down3.wav",
+"dauer": 0.2871666666666667,
+"spitze_s": 0.01,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"sweeps",
+"down3"
+],
+"beschreibung_en": "sweeps down3"
+},
+{
+"id": "sweeps/down_warm",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/down_warm.wav",
+"dauer": 0.3716041666666667,
+"spitze_s": 0.018,
+"spitze_db": -1.21,
+"varianten": 1,
+"art": [
+"sweeps",
+"down_warm"
+],
+"beschreibung_en": "sweeps down_warm"
+},
+{
+"id": "sweeps/down_warm2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/down_warm2.wav",
+"dauer": 0.3849375,
+"spitze_s": 0.036,
+"spitze_db": -1.69,
+"varianten": 1,
+"art": [
+"sweeps",
+"down_warm2"
+],
+"beschreibung_en": "sweeps down_warm2"
+},
+{
+"id": "sweeps/down_warm3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/down_warm3.wav",
+"dauer": 0.3712916666666667,
+"spitze_s": 0.01,
+"spitze_db": -1.64,
+"varianten": 1,
+"art": [
+"sweeps",
+"down_warm3"
+],
+"beschreibung_en": "sweeps down_warm3"
+},
+{
+"id": "sweeps/up",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/up.wav",
+"dauer": 0.3503125,
+"spitze_s": 0.16,
+"spitze_db": -1.42,
+"varianten": 1,
+"art": [
+"sweeps",
+"up"
+],
+"beschreibung_en": "sweeps up"
+},
+{
+"id": "sweeps/up2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/up2.wav",
+"dauer": 0.3370625,
+"spitze_s": 0.162,
+"spitze_db": -1.2,
+"varianten": 1,
+"art": [
+"sweeps",
+"up2"
+],
+"beschreibung_en": "sweeps up2"
+},
+{
+"id": "sweeps/up3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/up3.wav",
+"dauer": 0.33727083333333335,
+"spitze_s": 0.131,
+"spitze_db": -1.13,
+"varianten": 1,
+"art": [
+"sweeps",
+"up3"
+],
+"beschreibung_en": "sweeps up3"
+},
+{
+"id": "sweeps/up_hi",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/up_hi.wav",
+"dauer": 0.34425,
+"spitze_s": 0.219,
+"spitze_db": -1.03,
+"varianten": 1,
+"art": [
+"sweeps",
+"up_hi"
+],
+"beschreibung_en": "sweeps up_hi"
+},
+{
+"id": "sweeps/up_hi2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/up_hi2.wav",
+"dauer": 0.3582916666666667,
+"spitze_s": 0.212,
+"spitze_db": -1.2,
+"varianten": 1,
+"art": [
+"sweeps",
+"up_hi2"
+],
+"beschreibung_en": "sweeps up_hi2"
+},
+{
+"id": "sweeps/up_hi3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/sweeps/up_hi3.wav",
+"dauer": 0.34427083333333336,
+"spitze_s": 0.223,
+"spitze_db": -1.15,
+"varianten": 1,
+"art": [
+"sweeps",
+"up_hi3"
+],
+"beschreibung_en": "sweeps up_hi3"
+},
+{
+"id": "swipes/cloth",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swipes/cloth.wav",
+"dauer": 0.6756666666666666,
+"spitze_s": 0.155,
+"spitze_db": -1.71,
+"varianten": 1,
+"art": [
+"swipes",
+"cloth"
+],
+"beschreibung_en": "swipes cloth"
+},
+{
+"id": "swipes/flick",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swipes/flick.wav",
+"dauer": 0.5680625,
+"spitze_s": 0.108,
+"spitze_db": -1.85,
+"varianten": 1,
+"art": [
+"swipes",
+"flick"
+],
+"beschreibung_en": "swipes flick"
+},
+{
+"id": "swipes/flick2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swipes/flick2.wav",
+"dauer": 0.6830625,
+"spitze_s": 0.128,
+"spitze_db": -2.47,
+"varianten": 1,
+"art": [
+"swipes",
+"flick2"
+],
+"beschreibung_en": "swipes flick2"
+},
+{
+"id": "swipes/flick3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swipes/flick3.wav",
+"dauer": 0.6080625,
+"spitze_s": 0.097,
+"spitze_db": -1.1,
+"varianten": 1,
+"art": [
+"swipes",
+"flick3"
+],
+"beschreibung_en": "swipes flick3"
+},
+{
+"id": "swipes/glide",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swipes/glide.wav",
+"dauer": 0.7355416666666666,
+"spitze_s": 0.257,
+"spitze_db": -2.67,
+"varianten": 1,
+"art": [
+"swipes",
+"glide"
+],
+"beschreibung_en": "swipes glide"
+},
+{
+"id": "swipes/paper",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swipes/paper.wav",
+"dauer": 0.7696875,
+"spitze_s": 0.13,
+"spitze_db": -1.12,
+"varianten": 1,
+"art": [
+"swipes",
+"paper"
+],
+"beschreibung_en": "swipes paper"
+},
+{
+"id": "swipes/velvet",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swipes/velvet.wav",
+"dauer": 1.149625,
+"spitze_s": 0.266,
+"spitze_db": -2.01,
+"varianten": 1,
+"art": [
+"swipes",
+"velvet"
+],
+"beschreibung_en": "swipes velvet"
+},
+{
+"id": "swishes/blade",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/blade.wav",
+"dauer": 0.36854166666666666,
+"spitze_s": 0.051,
+"spitze_db": -1.53,
+"varianten": 1,
+"art": [
+"swishes",
+"blade"
+],
+"beschreibung_en": "swishes blade"
+},
+{
+"id": "swishes/blade2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/blade2.wav",
+"dauer": 0.3885416666666667,
+"spitze_s": 0.063,
+"spitze_db": -1.46,
+"varianten": 1,
+"art": [
+"swishes",
+"blade2"
+],
+"beschreibung_en": "swishes blade2"
+},
+{
+"id": "swishes/blade3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/blade3.wav",
+"dauer": 0.36854166666666666,
+"spitze_s": 0.058,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"swishes",
+"blade3"
+],
+"beschreibung_en": "swishes blade3"
+},
+{
+"id": "swishes/bright",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/bright.wav",
+"dauer": 0.345,
+"spitze_s": 0.157,
+"spitze_db": -1.56,
+"varianten": 1,
+"art": [
+"swishes",
+"bright"
+],
+"beschreibung_en": "swishes bright"
+},
+{
+"id": "swishes/bright2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/bright2.wav",
+"dauer": 0.335,
+"spitze_s": 0.162,
+"spitze_db": -1.64,
+"varianten": 1,
+"art": [
+"swishes",
+"bright2"
+],
+"beschreibung_en": "swishes bright2"
+},
+{
+"id": "swishes/bright3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/bright3.wav",
+"dauer": 0.345,
+"spitze_s": 0.159,
+"spitze_db": -2.17,
+"varianten": 1,
+"art": [
+"swishes",
+"bright3"
+],
+"beschreibung_en": "swishes bright3"
+},
+{
+"id": "swishes/cane",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/cane.wav",
+"dauer": 0.7001041666666666,
+"spitze_s": 0.087,
+"spitze_db": -1.48,
+"varianten": 1,
+"art": [
+"swishes",
+"cane"
+],
+"beschreibung_en": "swishes cane"
+},
+{
+"id": "swishes/crisp",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/crisp.wav",
+"dauer": 1.0561458333333333,
+"spitze_s": 0.136,
+"spitze_db": -1.35,
+"varianten": 1,
+"art": [
+"swishes",
+"crisp"
+],
+"beschreibung_en": "swishes crisp"
+},
+{
+"id": "swishes/flick",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/flick.wav",
+"dauer": 0.32,
+"spitze_s": 0.109,
+"spitze_db": -2.95,
+"varianten": 1,
+"art": [
+"swishes",
+"flick"
+],
+"beschreibung_en": "swishes flick"
+},
+{
+"id": "swishes/flick2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/flick2.wav",
+"dauer": 0.32,
+"spitze_s": 0.109,
+"spitze_db": -4.42,
+"varianten": 1,
+"art": [
+"swishes",
+"flick2"
+],
+"beschreibung_en": "swishes flick2"
+},
+{
+"id": "swishes/flick3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/flick3.wav",
+"dauer": 0.32,
+"spitze_s": 0.116,
+"spitze_db": -4.23,
+"varianten": 1,
+"art": [
+"swishes",
+"flick3"
+],
+"beschreibung_en": "swishes flick3"
+},
+{
+"id": "swishes/heavy",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/heavy.wav",
+"dauer": 0.765,
+"spitze_s": 0.133,
+"spitze_db": -1.84,
+"varianten": 1,
+"art": [
+"swishes",
+"heavy"
+],
+"beschreibung_en": "swishes heavy"
+},
+{
+"id": "swishes/reverse",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/reverse.wav",
+"dauer": 0.7680625,
+"spitze_s": 0.3,
+"spitze_db": -1.22,
+"varianten": 1,
+"art": [
+"swishes",
+"reverse"
+],
+"beschreibung_en": "swishes reverse"
+},
+{
+"id": "swishes/sleeve",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/sleeve.wav",
+"dauer": 1.0901041666666667,
+"spitze_s": 0.155,
+"spitze_db": -1.2,
+"varianten": 1,
+"art": [
+"swishes",
+"sleeve"
+],
+"beschreibung_en": "swishes sleeve"
+},
+{
+"id": "swishes/soft",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/soft.wav",
+"dauer": 0.8826458333333334,
+"spitze_s": 0.111,
+"spitze_db": -2.81,
+"varianten": 1,
+"art": [
+"swishes",
+"soft"
+],
+"beschreibung_en": "swishes soft"
+},
+{
+"id": "swishes/stick",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/stick.wav",
+"dauer": 0.5268958333333333,
+"spitze_s": 0.097,
+"spitze_db": -1.39,
+"varianten": 1,
+"art": [
+"swishes",
+"stick"
+],
+"beschreibung_en": "swishes stick"
+},
+{
+"id": "swishes/stick2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/stick2.wav",
+"dauer": 0.5518958333333334,
+"spitze_s": 0.111,
+"spitze_db": -1.48,
+"varianten": 1,
+"art": [
+"swishes",
+"stick2"
+],
+"beschreibung_en": "swishes stick2"
+},
+{
+"id": "swishes/stick3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/stick3.wav",
+"dauer": 0.6218958333333333,
+"spitze_s": 0.115,
+"spitze_db": -1.59,
+"varianten": 1,
+"art": [
+"swishes",
+"stick3"
+],
+"beschreibung_en": "swishes stick3"
+},
+{
+"id": "swishes/tight",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/tight.wav",
+"dauer": 0.5363958333333333,
+"spitze_s": 0.154,
+"spitze_db": -1.26,
+"varianten": 1,
+"art": [
+"swishes",
+"tight"
+],
+"beschreibung_en": "swishes tight"
+},
+{
+"id": "swishes/tight2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/tight2.wav",
+"dauer": 0.5413958333333333,
+"spitze_s": 0.156,
+"spitze_db": -1.37,
+"varianten": 1,
+"art": [
+"swishes",
+"tight2"
+],
+"beschreibung_en": "swishes tight2"
+},
+{
+"id": "swishes/tight3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/tight3.wav",
+"dauer": 0.5463958333333333,
+"spitze_s": 0.164,
+"spitze_db": -1.52,
+"varianten": 1,
+"art": [
+"swishes",
+"tight3"
+],
+"beschreibung_en": "swishes tight3"
+},
+{
+"id": "swishes/whip",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/whip.wav",
+"dauer": 0.91,
+"spitze_s": 0.033,
+"spitze_db": -4.82,
+"varianten": 1,
+"art": [
+"swishes",
+"whip"
+],
+"beschreibung_en": "swishes whip"
+},
+{
+"id": "swishes/whistle",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/whistle.wav",
+"dauer": 0.9967708333333334,
+"spitze_s": 0.182,
+"spitze_db": -1.11,
+"varianten": 1,
+"art": [
+"swishes",
+"whistle"
+],
+"beschreibung_en": "swishes whistle"
+},
+{
+"id": "swishes/zing",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/zing.wav",
+"dauer": 0.5352916666666667,
+"spitze_s": 0.073,
+"spitze_db": -1.89,
+"varianten": 1,
+"art": [
+"swishes",
+"zing"
+],
+"beschreibung_en": "swishes zing"
+},
+{
+"id": "swishes/zing2",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/zing2.wav",
+"dauer": 0.5652916666666666,
+"spitze_s": 0.062,
+"spitze_db": -1.18,
+"varianten": 1,
+"art": [
+"swishes",
+"zing2"
+],
+"beschreibung_en": "swishes zing2"
+},
+{
+"id": "swishes/zing3",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/swishes/zing3.wav",
+"dauer": 0.5852916666666667,
+"spitze_s": 0.063,
+"spitze_db": -1.06,
+"varianten": 1,
+"art": [
+"swishes",
+"zing3"
+],
+"beschreibung_en": "swishes zing3"
+},
+{
+"id": "switches/latch",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/latch.wav",
+"dauer": 0.21702083333333333,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"latch"
+],
+"beschreibung_en": "switches latch"
+},
+{
+"id": "switches/latch2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/latch2.wav",
+"dauer": 0.20889583333333334,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"latch2"
+],
+"beschreibung_en": "switches latch2"
+},
+{
+"id": "switches/latch3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/latch3.wav",
+"dauer": 0.21675,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"latch3"
+],
+"beschreibung_en": "switches latch3"
+},
+{
+"id": "switches/micro",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/micro.wav",
+"dauer": 0.12335416666666667,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"micro"
+],
+"beschreibung_en": "switches micro"
+},
+{
+"id": "switches/micro2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/micro2.wav",
+"dauer": 0.12041666666666667,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"micro2"
+],
+"beschreibung_en": "switches micro2"
+},
+{
+"id": "switches/micro3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/micro3.wav",
+"dauer": 0.12189583333333333,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"micro3"
+],
+"beschreibung_en": "switches micro3"
+},
+{
+"id": "switches/off",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/off.wav",
+"dauer": 0.13645833333333332,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"off"
+],
+"beschreibung_en": "switches off"
+},
+{
+"id": "switches/off2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/off2.wav",
+"dauer": 0.13179166666666667,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"off2"
+],
+"beschreibung_en": "switches off2"
+},
+{
+"id": "switches/off3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/off3.wav",
+"dauer": 0.135125,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"off3"
+],
+"beschreibung_en": "switches off3"
+},
+{
+"id": "switches/on",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/on.wav",
+"dauer": 0.1665625,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"on"
+],
+"beschreibung_en": "switches on"
+},
+{
+"id": "switches/on2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/on2.wav",
+"dauer": 0.16708333333333333,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"on2"
+],
+"beschreibung_en": "switches on2"
+},
+{
+"id": "switches/on3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/on3.wav",
+"dauer": 0.17027083333333334,
+"spitze_s": 0.002,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"on3"
+],
+"beschreibung_en": "switches on3"
+},
+{
+"id": "switches/rocker",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/rocker.wav",
+"dauer": 0.23483333333333334,
+"spitze_s": 0.081,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"rocker"
+],
+"beschreibung_en": "switches rocker"
+},
+{
+"id": "switches/rocker2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/rocker2.wav",
+"dauer": 0.2323125,
+"spitze_s": 0.078,
+"spitze_db": -1.0,
+"varianten": 1,
+"art": [
+"switches",
+"rocker2"
+],
+"beschreibung_en": "switches rocker2"
+},
+{
+"id": "switches/rocker3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/switches/rocker3.wav",
+"dauer": 0.2370625,
+"spitze_s": 0.084,
+"spitze_db": -1.02,
+"varianten": 1,
+"art": [
+"switches",
+"rocker3"
+],
+"beschreibung_en": "switches rocker3"
+},
+{
+"id": "taps/airy",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/airy.wav",
+"dauer": 0.17008333333333334,
+"spitze_s": 0.016,
+"spitze_db": -2.25,
+"varianten": 1,
+"art": [
+"taps",
+"airy"
+],
+"beschreibung_en": "taps airy"
+},
+{
+"id": "taps/airy2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/airy2.wav",
+"dauer": 0.17008333333333334,
+"spitze_s": 0.012,
+"spitze_db": -2.02,
+"varianten": 1,
+"art": [
+"taps",
+"airy2"
+],
+"beschreibung_en": "taps airy2"
+},
+{
+"id": "taps/airy3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/airy3.wav",
+"dauer": 0.17008333333333334,
+"spitze_s": 0.018,
+"spitze_db": -2.05,
+"varianten": 1,
+"art": [
+"taps",
+"airy3"
+],
+"beschreibung_en": "taps airy3"
+},
+{
+"id": "taps/deep",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/deep.wav",
+"dauer": 0.1759375,
+"spitze_s": 0.02,
+"spitze_db": -2.34,
+"varianten": 1,
+"art": [
+"taps",
+"deep"
+],
+"beschreibung_en": "taps deep"
+},
+{
+"id": "taps/deep2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/deep2.wav",
+"dauer": 0.1759375,
+"spitze_s": 0.017,
+"spitze_db": -2.31,
+"varianten": 1,
+"art": [
+"taps",
+"deep2"
+],
+"beschreibung_en": "taps deep2"
+},
+{
+"id": "taps/deep3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/deep3.wav",
+"dauer": 0.1759375,
+"spitze_s": 0.002,
+"spitze_db": -1.08,
+"varianten": 1,
+"art": [
+"taps",
+"deep3"
+],
+"beschreibung_en": "taps deep3"
+},
+{
+"id": "taps/double",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/double.wav",
+"dauer": 0.16520833333333335,
+"spitze_s": 0.013,
+"spitze_db": -2.96,
+"varianten": 1,
+"art": [
+"taps",
+"double"
+],
+"beschreibung_en": "taps double"
+},
+{
+"id": "taps/double2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/double2.wav",
+"dauer": 0.16520833333333335,
+"spitze_s": 0.013,
+"spitze_db": -3.11,
+"varianten": 1,
+"art": [
+"taps",
+"double2"
+],
+"beschreibung_en": "taps double2"
+},
+{
+"id": "taps/double3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/double3.wav",
+"dauer": 0.16520833333333335,
+"spitze_s": 0.019,
+"spitze_db": -3.24,
+"varianten": 1,
+"art": [
+"taps",
+"double3"
+],
+"beschreibung_en": "taps double3"
+},
+{
+"id": "taps/knock",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/knock.wav",
+"dauer": 0.152,
+"spitze_s": 0.013,
+"spitze_db": -1.7,
+"varianten": 1,
+"art": [
+"taps",
+"knock"
+],
+"beschreibung_en": "taps knock"
+},
+{
+"id": "taps/knock2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/knock2.wav",
+"dauer": 0.152,
+"spitze_s": 0.012,
+"spitze_db": -1.96,
+"varianten": 1,
+"art": [
+"taps",
+"knock2"
+],
+"beschreibung_en": "taps knock2"
+},
+{
+"id": "taps/knock3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/knock3.wav",
+"dauer": 0.152,
+"spitze_s": 0.014,
+"spitze_db": -2.31,
+"varianten": 1,
+"art": [
+"taps",
+"knock3"
+],
+"beschreibung_en": "taps knock3"
+},
+{
+"id": "taps/round",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/round.wav",
+"dauer": 0.1715625,
+"spitze_s": 0.02,
+"spitze_db": -2.06,
+"varianten": 1,
+"art": [
+"taps",
+"round"
+],
+"beschreibung_en": "taps round"
+},
+{
+"id": "taps/round2",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/round2.wav",
+"dauer": 0.1715625,
+"spitze_s": 0.022,
+"spitze_db": -1.56,
+"varianten": 1,
+"art": [
+"taps",
+"round2"
+],
+"beschreibung_en": "taps round2"
+},
+{
+"id": "taps/round3",
+"gruppe": "Tippen & Klopfen",
+"datei": "klaenge/taps/round3.wav",
+"dauer": 0.1715625,
+"spitze_s": 0.017,
+"spitze_db": -1.96,
+"varianten": 1,
+"art": [
+"taps",
+"round3"
+],
+"beschreibung_en": "taps round3"
+},
+{
+"id": "ticks/air",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/air.wav",
+"dauer": 0.0745,
+"spitze_s": 0.002,
+"spitze_db": -1.18,
+"varianten": 1,
+"art": [
+"ticks",
+"air"
+],
+"beschreibung_en": "ticks air"
+},
+{
+"id": "ticks/air2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/air2.wav",
+"dauer": 0.0745,
+"spitze_s": 0.003,
+"spitze_db": -1.11,
+"varianten": 1,
+"art": [
+"ticks",
+"air2"
+],
+"beschreibung_en": "ticks air2"
+},
+{
+"id": "ticks/air3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/air3.wav",
+"dauer": 0.0745,
+"spitze_s": 0.004,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"ticks",
+"air3"
+],
+"beschreibung_en": "ticks air3"
+},
+{
+"id": "ticks/detent",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/detent.wav",
+"dauer": 0.08354166666666667,
+"spitze_s": 0.004,
+"spitze_db": -1.56,
+"varianten": 1,
+"art": [
+"ticks",
+"detent"
+],
+"beschreibung_en": "ticks detent"
+},
+{
+"id": "ticks/detent2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/detent2.wav",
+"dauer": 0.08354166666666667,
+"spitze_s": 0.003,
+"spitze_db": -1.37,
+"varianten": 1,
+"art": [
+"ticks",
+"detent2"
+],
+"beschreibung_en": "ticks detent2"
+},
+{
+"id": "ticks/detent3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/detent3.wav",
+"dauer": 0.08354166666666667,
+"spitze_s": 0.003,
+"spitze_db": -1.47,
+"varianten": 1,
+"art": [
+"ticks",
+"detent3"
+],
+"beschreibung_en": "ticks detent3"
+},
+{
+"id": "ticks/high",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/high.wav",
+"dauer": 0.047,
+"spitze_s": 0.003,
+"spitze_db": -1.15,
+"varianten": 1,
+"art": [
+"ticks",
+"high"
+],
+"beschreibung_en": "ticks high"
+},
+{
+"id": "ticks/high2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/high2.wav",
+"dauer": 0.047,
+"spitze_s": 0.003,
+"spitze_db": -1.12,
+"varianten": 1,
+"art": [
+"ticks",
+"high2"
+],
+"beschreibung_en": "ticks high2"
+},
+{
+"id": "ticks/high3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/high3.wav",
+"dauer": 0.047,
+"spitze_s": 0.004,
+"spitze_db": -1.18,
+"varianten": 1,
+"art": [
+"ticks",
+"high3"
+],
+"beschreibung_en": "ticks high3"
+},
+{
+"id": "ticks/mid",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/mid.wav",
+"dauer": 0.0895,
+"spitze_s": 0.003,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"ticks",
+"mid"
+],
+"beschreibung_en": "ticks mid"
+},
+{
+"id": "ticks/mid2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/mid2.wav",
+"dauer": 0.0895,
+"spitze_s": 0.003,
+"spitze_db": -1.16,
+"varianten": 1,
+"art": [
+"ticks",
+"mid2"
+],
+"beschreibung_en": "ticks mid2"
+},
+{
+"id": "ticks/mid3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/mid3.wav",
+"dauer": 0.0895,
+"spitze_s": 0.003,
+"spitze_db": -1.09,
+"varianten": 1,
+"art": [
+"ticks",
+"mid3"
+],
+"beschreibung_en": "ticks mid3"
+},
+{
+"id": "ticks/ping",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/ping.wav",
+"dauer": 0.050375,
+"spitze_s": 0.003,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"ticks",
+"ping"
+],
+"beschreibung_en": "ticks ping"
+},
+{
+"id": "ticks/ping2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/ping2.wav",
+"dauer": 0.050375,
+"spitze_s": 0.003,
+"spitze_db": -1.05,
+"varianten": 1,
+"art": [
+"ticks",
+"ping2"
+],
+"beschreibung_en": "ticks ping2"
+},
+{
+"id": "ticks/ping3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks/ping3.wav",
+"dauer": 0.050375,
+"spitze_s": 0.003,
+"spitze_db": -1.01,
+"varianten": 1,
+"art": [
+"ticks",
+"ping3"
+],
+"beschreibung_en": "ticks ping3"
+},
+{
+"id": "ticks-short/air",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/air.wav",
+"dauer": 0.05522916666666667,
+"spitze_s": 0.002,
+"spitze_db": -2.33,
+"varianten": 1,
+"art": [
+"ticks-short",
+"air"
+],
+"beschreibung_en": "ticks-short air"
+},
+{
+"id": "ticks-short/air2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/air2.wav",
+"dauer": 0.05522916666666667,
+"spitze_s": 0.002,
+"spitze_db": -2.73,
+"varianten": 1,
+"art": [
+"ticks-short",
+"air2"
+],
+"beschreibung_en": "ticks-short air2"
+},
+{
+"id": "ticks-short/air3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/air3.wav",
+"dauer": 0.05522916666666667,
+"spitze_s": 0.002,
+"spitze_db": -3.06,
+"varianten": 1,
+"art": [
+"ticks-short",
+"air3"
+],
+"beschreibung_en": "ticks-short air3"
+},
+{
+"id": "ticks-short/detent",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/detent.wav",
+"dauer": 0.0364375,
+"spitze_s": 0.002,
+"spitze_db": -1.82,
+"varianten": 1,
+"art": [
+"ticks-short",
+"detent"
+],
+"beschreibung_en": "ticks-short detent"
+},
+{
+"id": "ticks-short/detent2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/detent2.wav",
+"dauer": 0.0364375,
+"spitze_s": 0.002,
+"spitze_db": -2.52,
+"varianten": 1,
+"art": [
+"ticks-short",
+"detent2"
+],
+"beschreibung_en": "ticks-short detent2"
+},
+{
+"id": "ticks-short/detent3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/detent3.wav",
+"dauer": 0.0364375,
+"spitze_s": 0.002,
+"spitze_db": -2.95,
+"varianten": 1,
+"art": [
+"ticks-short",
+"detent3"
+],
+"beschreibung_en": "ticks-short detent3"
+},
+{
+"id": "ticks-short/glass",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/glass.wav",
+"dauer": 0.043729166666666666,
+"spitze_s": 0.002,
+"spitze_db": -4.09,
+"varianten": 1,
+"art": [
+"ticks-short",
+"glass"
+],
+"beschreibung_en": "ticks-short glass"
+},
+{
+"id": "ticks-short/glass2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/glass2.wav",
+"dauer": 0.043729166666666666,
+"spitze_s": 0.002,
+"spitze_db": -3.72,
+"varianten": 1,
+"art": [
+"ticks-short",
+"glass2"
+],
+"beschreibung_en": "ticks-short glass2"
+},
+{
+"id": "ticks-short/glass3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/glass3.wav",
+"dauer": 0.043729166666666666,
+"spitze_s": 0.002,
+"spitze_db": -6.33,
+"varianten": 1,
+"art": [
+"ticks-short",
+"glass3"
+],
+"beschreibung_en": "ticks-short glass3"
+},
+{
+"id": "ticks-short/ping",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/ping.wav",
+"dauer": 0.038875,
+"spitze_s": 0.002,
+"spitze_db": -3.95,
+"varianten": 1,
+"art": [
+"ticks-short",
+"ping"
+],
+"beschreibung_en": "ticks-short ping"
+},
+{
+"id": "ticks-short/ping2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/ping2.wav",
+"dauer": 0.038875,
+"spitze_s": 0.002,
+"spitze_db": -2.52,
+"varianten": 1,
+"art": [
+"ticks-short",
+"ping2"
+],
+"beschreibung_en": "ticks-short ping2"
+},
+{
+"id": "ticks-short/ping3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/ping3.wav",
+"dauer": 0.038875,
+"spitze_s": 0.002,
+"spitze_db": -2.46,
+"varianten": 1,
+"art": [
+"ticks-short",
+"ping3"
+],
+"beschreibung_en": "ticks-short ping3"
+},
+{
+"id": "ticks-short/soft",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/soft.wav",
+"dauer": 0.032375,
+"spitze_s": 0.002,
+"spitze_db": -4.32,
+"varianten": 1,
+"art": [
+"ticks-short",
+"soft"
+],
+"beschreibung_en": "ticks-short soft"
+},
+{
+"id": "ticks-short/soft2",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/soft2.wav",
+"dauer": 0.032375,
+"spitze_s": 0.002,
+"spitze_db": -1.67,
+"varianten": 1,
+"art": [
+"ticks-short",
+"soft2"
+],
+"beschreibung_en": "ticks-short soft2"
+},
+{
+"id": "ticks-short/soft3",
+"gruppe": "Klick & Tick",
+"datei": "klaenge/ticks-short/soft3.wav",
+"dauer": 0.032375,
+"spitze_s": 0.002,
+"spitze_db": -3.96,
+"varianten": 1,
+"art": [
+"ticks-short",
+"soft3"
+],
+"beschreibung_en": "ticks-short soft3"
+},
+{
+"id": "typing/clicky",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/clicky.wav",
+"dauer": 0.19366666666666665,
+"spitze_s": 0.022,
+"spitze_db": -1.94,
+"varianten": 1,
+"art": [
+"typing",
+"clicky"
+],
+"beschreibung_en": "typing clicky"
+},
+{
+"id": "typing/clicky2",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/clicky2.wav",
+"dauer": 0.19377083333333334,
+"spitze_s": 0.019,
+"spitze_db": -2.73,
+"varianten": 1,
+"art": [
+"typing",
+"clicky2"
+],
+"beschreibung_en": "typing clicky2"
+},
+{
+"id": "typing/clicky3",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/clicky3.wav",
+"dauer": 0.20760416666666667,
+"spitze_s": 0.02,
+"spitze_db": -2.27,
+"varianten": 1,
+"art": [
+"typing",
+"clicky3"
+],
+"beschreibung_en": "typing clicky3"
+},
+{
+"id": "typing/crisp",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/crisp.wav",
+"dauer": 0.22308333333333333,
+"spitze_s": 0.01,
+"spitze_db": -1.28,
+"varianten": 1,
+"art": [
+"typing",
+"crisp"
+],
+"beschreibung_en": "typing crisp"
+},
+{
+"id": "typing/crisp2",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/crisp2.wav",
+"dauer": 0.2123125,
+"spitze_s": 0.011,
+"spitze_db": -1.4,
+"varianten": 1,
+"art": [
+"typing",
+"crisp2"
+],
+"beschreibung_en": "typing crisp2"
+},
+{
+"id": "typing/crisp3",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/crisp3.wav",
+"dauer": 0.2284375,
+"spitze_s": 0.01,
+"spitze_db": -2.53,
+"varianten": 1,
+"art": [
+"typing",
+"crisp3"
+],
+"beschreibung_en": "typing crisp3"
+},
+{
+"id": "typing/deep",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/deep.wav",
+"dauer": 0.3186875,
+"spitze_s": 0.011,
+"spitze_db": -1.41,
+"varianten": 1,
+"art": [
+"typing",
+"deep"
+],
+"beschreibung_en": "typing deep"
+},
+{
+"id": "typing/deep2",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/deep2.wav",
+"dauer": 0.28579166666666667,
+"spitze_s": 0.011,
+"spitze_db": -1.16,
+"varianten": 1,
+"art": [
+"typing",
+"deep2"
+],
+"beschreibung_en": "typing deep2"
+},
+{
+"id": "typing/deep3",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/deep3.wav",
+"dauer": 0.3079375,
+"spitze_s": 0.01,
+"spitze_db": -1.3,
+"varianten": 1,
+"art": [
+"typing",
+"deep3"
+],
+"beschreibung_en": "typing deep3"
+},
+{
+"id": "typing/laptop",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/laptop.wav",
+"dauer": 0.191625,
+"spitze_s": 0.012,
+"spitze_db": -1.48,
+"varianten": 1,
+"art": [
+"typing",
+"laptop"
+],
+"beschreibung_en": "typing laptop"
+},
+{
+"id": "typing/laptop2",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/laptop2.wav",
+"dauer": 0.15720833333333334,
+"spitze_s": 0.011,
+"spitze_db": -1.14,
+"varianten": 1,
+"art": [
+"typing",
+"laptop2"
+],
+"beschreibung_en": "typing laptop2"
+},
+{
+"id": "typing/laptop3",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/laptop3.wav",
+"dauer": 0.16879166666666667,
+"spitze_s": 0.01,
+"spitze_db": -1.87,
+"varianten": 1,
+"art": [
+"typing",
+"laptop3"
+],
+"beschreibung_en": "typing laptop3"
+},
+{
+"id": "typing/light",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/light.wav",
+"dauer": 0.15777083333333333,
+"spitze_s": 0.011,
+"spitze_db": -1.15,
+"varianten": 1,
+"art": [
+"typing",
+"light"
+],
+"beschreibung_en": "typing light"
+},
+{
+"id": "typing/light2",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/light2.wav",
+"dauer": 0.14802083333333332,
+"spitze_s": 0.011,
+"spitze_db": -1.42,
+"varianten": 1,
+"art": [
+"typing",
+"light2"
+],
+"beschreibung_en": "typing light2"
+},
+{
+"id": "typing/light3",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/light3.wav",
+"dauer": 0.15885416666666666,
+"spitze_s": 0.01,
+"spitze_db": -1.41,
+"varianten": 1,
+"art": [
+"typing",
+"light3"
+],
+"beschreibung_en": "typing light3"
+},
+{
+"id": "typing/thock",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/thock.wav",
+"dauer": 0.3365208333333333,
+"spitze_s": 0.012,
+"spitze_db": -1.08,
+"varianten": 1,
+"art": [
+"typing",
+"thock"
+],
+"beschreibung_en": "typing thock"
+},
+{
+"id": "typing/thock2",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/thock2.wav",
+"dauer": 0.28529166666666667,
+"spitze_s": 0.011,
+"spitze_db": -1.03,
+"varianten": 1,
+"art": [
+"typing",
+"thock2"
+],
+"beschreibung_en": "typing thock2"
+},
+{
+"id": "typing/thock3",
+"gruppe": "Tastatur",
+"datei": "klaenge/typing/thock3.wav",
+"dauer": 0.3073958333333333,
+"spitze_s": 0.01,
+"spitze_db": -1.32,
+"varianten": 1,
+"art": [
+"typing",
+"thock3"
+],
+"beschreibung_en": "typing thock3"
+},
+{
+"id": "whooshes/breath",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/breath.wav",
+"dauer": 1.235,
+"spitze_s": 0.732,
+"spitze_db": -3.38,
+"varianten": 1,
+"art": [
+"whooshes",
+"breath"
+],
+"beschreibung_en": "whooshes breath"
+},
+{
+"id": "whooshes/cymbal",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/cymbal.wav",
+"dauer": 0.895,
+"spitze_s": 0.535,
+"spitze_db": -3.94,
+"varianten": 1,
+"art": [
+"whooshes",
+"cymbal"
+],
+"beschreibung_en": "whooshes cymbal"
+},
+{
+"id": "whooshes/dark",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/dark.wav",
+"dauer": 0.9189375,
+"spitze_s": 0.568,
+"spitze_db": -2.18,
+"varianten": 1,
+"art": [
+"whooshes",
+"dark"
+],
+"beschreibung_en": "whooshes dark"
+},
+{
+"id": "whooshes/gritty",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/gritty.wav",
+"dauer": 0.931375,
+"spitze_s": 0.322,
+"spitze_db": -1.04,
+"varianten": 1,
+"art": [
+"whooshes",
+"gritty"
+],
+"beschreibung_en": "whooshes gritty"
+},
+{
+"id": "whooshes/long",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/long.wav",
+"dauer": 1.1199166666666667,
+"spitze_s": 0.512,
+"spitze_db": -1.07,
+"varianten": 1,
+"art": [
+"whooshes",
+"long"
+],
+"beschreibung_en": "whooshes long"
+},
+{
+"id": "whooshes/reverse",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/reverse.wav",
+"dauer": 1.0550625,
+"spitze_s": 0.705,
+"spitze_db": -1.08,
+"varianten": 1,
+"art": [
+"whooshes",
+"reverse"
+],
+"beschreibung_en": "whooshes reverse"
+},
+{
+"id": "whooshes/ring",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/ring.wav",
+"dauer": 1.68,
+"spitze_s": 0.614,
+"spitze_db": -6.01,
+"varianten": 1,
+"art": [
+"whooshes",
+"ring"
+],
+"beschreibung_en": "whooshes ring"
+},
+{
+"id": "whooshes/short",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/short.wav",
+"dauer": 0.6506875,
+"spitze_s": 0.334,
+"spitze_db": -5.25,
+"varianten": 1,
+"art": [
+"whooshes",
+"short"
+],
+"beschreibung_en": "whooshes short"
+},
+{
+"id": "whooshes/swell",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/swell.wav",
+"dauer": 0.80525,
+"spitze_s": 0.355,
+"spitze_db": -1.04,
+"varianten": 1,
+"art": [
+"whooshes",
+"swell"
+],
+"beschreibung_en": "whooshes swell"
+},
+{
+"id": "whooshes/tonal",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/tonal.wav",
+"dauer": 0.8059166666666666,
+"spitze_s": 0.349,
+"spitze_db": -1.02,
+"varianten": 1,
+"art": [
+"whooshes",
+"tonal"
+],
+"beschreibung_en": "whooshes tonal"
+},
+{
+"id": "whooshes/windy",
+"gruppe": "Whoosh & Wischer",
+"datei": "klaenge/whooshes/windy.wav",
+"dauer": 0.7704166666666666,
+"spitze_s": 0.288,
+"spitze_db": -1.04,
+"varianten": 1,
+"art": [
+"whooshes",
+"windy"
+],
+"beschreibung_en": "whooshes windy"
+}
+]
+}

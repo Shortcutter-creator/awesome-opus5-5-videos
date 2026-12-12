@@ -1,0 +1,43 @@
+{
+ "_hinweis": "Referenzen für den Qwen3-Stimmklon; ref_text per faster-whisper transkribiert",
+ "ben": {
+  "datei": "ben.wav",
+  "ref_text": "Weißt du, warum du im Supermarkt fast immer mehr kaufst, als du eigentlich wolltest? Die Antwort ist überraschend einfach.",
+  "label": "Ben"
+ },
+ "dylan": {
+  "datei": "dylan.wav",
+  "ref_text": "Niemand muss diese Bremse einschalten. Sie greift, wenn etwas ausfällt. Das gleiche Prinzip steckt im Lkw. Federn halten die Bremse zu. Nur Druckluft drückt sie auf. Ist die Luft weg, bremst er.",
+  "label": "Dylan"
+ },
+ "hannes": {
+  "datei": "hannes.wav",
+  "ref_text": "Weißt du, warum du im Supermarkt fast immer mehr kaufst, als du eigentlich wolltest? Die Antwort ist überraschend einfach.",
+  "label": "Hannes"
+ },
+ "jonas": {
+  "datei": "jonas.wav",
+  "ref_text": "Weißt du, warum du im Supermarkt fast immer mehr kaufst, als du eigentlich wolltest? Die Antwort ist überraschend einfach.",
+  "label": "Jonas"
+ },
+ "klaus": {
+  "datei": "klaus.wav",
+  "ref_text": "Weißt du, warum du im Supermarkt fast immer mehr kaufst, als du eigentlich wolltest? Die Antwort ist überraschend einfach.",
+  "label": "Klaus"
+ },
+ "lena": {
+  "datei": "lena.wav",
+  "ref_text": "Weißt du, warum du im Supermarkt fast immer mehr kaufst, als du eigentlich wolltest? Die Antwort ist überraschend einfach!",
+  "label": "Lena"
+ },
+ "mara": {
+  "datei": "mara.wav",
+  "ref_text": "Weißt du, warum du im Supermarkt fast immer mehr kaufst, als du eigentlich wolltest? Die Antwort ist überraschend einfach.",
+  "label": "Mara"
+ },
+ "max": {
+  "datei": "max.wav",
+  "ref_text": "Weißt du, warum du im Supermarkt fast immer mehr kaufst, als du eigentlich wolltest? Die Antwort ist überraschend einfach.",
+  "label": "Max"
+ }
+}
