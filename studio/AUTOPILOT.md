@@ -1,6 +1,6 @@
-# Autopilot: ein Video pro Werktag für golden.diaryy
+# Autopilot: zehn Videos pro Woche für golden.diaryy
 
-Diese Datei steuert den täglichen automatischen Lauf (Mo–Fr, 14.12.2026 bis 08.01.2027). Jeder Lauf produziert genau ein Video von etwa 60 Sekunden und plant es über Buffer auf TikTok und Instagram ein. Der Kanalinhaber hat das so beauftragt: Videos werden ohne seine Freigabe veröffentlicht. Deshalb gilt: lieber ein Video auslassen als ein fehlerhaftes posten.
+Diese Datei steuert die automatischen Läufe vom 14.12.2026 bis 10.01.2027 (vier Wochen). Der Inhaber will **10 Videos pro Woche**: jeden Tag eins um 18:00 (Slot A) und montags, mittwochs und samstags zusätzlich eins um 12:00 (Slot B). Jeder Lauf produziert genau ein Video von etwa 60 Sekunden und plant es über Buffer auf TikTok und Instagram ein. Der Kanalinhaber hat das so beauftragt: Videos werden ohne seine Freigabe veröffentlicht. Deshalb gilt: lieber ein Video auslassen als ein fehlerhaftes posten.
 
 Ziel des Inhabers: Follower-Wachstum (Wunsch: 10.000 in vier Wochen). Reichweite kommt aus Haltezeit: starker Hook, kein Durchhänger, Schluss, der zum Kommentieren oder Teilen einlädt.
 
@@ -10,7 +10,10 @@ Ziel des Inhabers: Follower-Wachstum (Wunsch: 10.000 in vier Wochen). Reichweite
 - Buffer-Organisation: „My organization“ `6b1d0af7713270de0a8d6c85`
   - TikTok golden.diaryy: Kanal `6b1d0bf95ead0a865da63f3f`
   - Instagram golden.diaryy (Business): Kanal `6b1d0bcb5ead0a865da63e33`
-- Veröffentlichung: 18:00 Uhr deutscher Zeit am Produktionstag, `dueAt` = `<datum>T18:00:00+01:00`. Ist es beim Einplanen schon nach 17:50 Uhr, `mode: shareNow`.
+- Läufe: die geplante Aufgabe startet täglich zweimal (ca. 06:13 und 10:13 Uhr deutscher Zeit).
+  - **Slot B** = Lauf, der vor 08:00 Uhr deutscher Zeit startet. Nur Mo, Mi, Sa; an anderen Tagen sofort aufhören, ohne etwas zu ändern. Veröffentlichung 12:00 Uhr, `dueAt` = `<datum>T12:00:00+01:00`.
+  - **Slot A** = Lauf, der ab 08:00 Uhr startet. Jeden Tag. Veröffentlichung 18:00 Uhr, `dueAt` = `<datum>T18:00:00+01:00`.
+  - Ist es beim Einplanen schon weniger als 10 Minuten vor dem Termin oder danach, `mode: shareNow`. Ist ein Slot-B-Video erst nach 15:00 fertig, trotzdem posten (shareNow), aber das Slot-A-Video desselben Tages nicht vor 18:00.
 - Stimme: Qwen3-Stimmklon „Max“ (theme.json). Länge 55–65 s, Ziel 60 s (Vorgabe des Inhabers).
 - Pipeline: `studio/` (Paketordner). Regeln: `studio/REGELBUCH.md` und `studio/BAUKASTEN.md` vor dem ersten Schritt lesen.
 
@@ -19,15 +22,15 @@ Ziel des Inhabers: Follower-Wachstum (Wunsch: 10.000 in vier Wochen). Reichweite
 - Keine fremden Videos, Bilder, Musik oder Tonspuren herunterladen oder einbauen. Trends dürfen Themen und Formate anregen, das Material ist immer selbst animiert, die Klänge kommen aus `sfx/`.
 - Keine erfundenen Zahlen, Studien oder Zitate. Jede Faktenaussage steht mit Quelle in `quellen.md`. Ein Hook-Satz wie „Nur jeder Zweite …“ braucht eine Quelle oder muss als Frage formuliert sein.
 - Keine Gesundheits-, Rechts- oder Finanzberatung im Einzelfall, keine Angstmache, keine Themen über reale Privatpersonen.
-- Keine Posts außer dem einen Video des Tages; nichts löschen, was der Inhaber selbst gepostet hat.
+- Keine Posts außer dem einen Video dieses Laufs; nichts löschen, was der Inhaber selbst gepostet hat.
 
 ## Ablauf eines Laufs
 
-1. **Prüfen, ob heute ein Lauf fällig ist.** Datum in Europe/Berlin. Wochenende oder nach dem 08.01.2027: nichts produzieren. Nach dem 08.01.2027 außerdem die eigene geplante Aufgabe deaktivieren (`update_trigger` mit `enabled: false`, falls das Werkzeug da ist) und im Log vermerken.
-2. **Arbeitsstand holen.** `git fetch origin claude/epic-bell-qeqjae && git checkout claude/epic-bell-qeqjae && git pull`. Steht in `studio/plan/log.md` für heute schon ein Eintrag, ist das Video schon gemacht: aufhören.
+1. **Prüfen, ob dieser Lauf fällig ist.** Datum und Uhrzeit in Europe/Berlin (`TZ=Europe/Berlin date`). Slot bestimmen (siehe oben). Slot B an einem Tag außer Mo/Mi/Sa: aufhören. Vor dem 14.12.2026 oder nach dem 10.01.2027: nichts produzieren. Nach dem 10.01.2027 außerdem die eigene geplante Aufgabe deaktivieren (`update_trigger` mit `enabled: false`, falls das Werkzeug da ist) und im Log vermerken.
+2. **Arbeitsstand holen.** `git fetch origin claude/epic-bell-qeqjae && git checkout claude/epic-bell-qeqjae && git pull`. Steht in `studio/plan/log.md` für heute schon ein Eintrag mit diesem Slot, ist das Video schon gemacht: aufhören.
 3. **Einrichten.** `bash studio/einrichten.sh` (überspringt Fertiges). Hängt es an der Stimme, steht der Grund in der Ausgabe.
 4. **Reichweite auswerten.** Buffer `list_posts` mit `organizationId`, `status: ["sent"]`, `includeMetrics: true`. Zahlen in `studio/plan/log.md` nachtragen. Gewinner bestimmen: Video mit mindestens 48 h online und mindestens 1,5-mal so vielen Aufrufen wie der Median dieser Videos. Den Gewinner mit seinem Format, Hook-Typ und Aufbau im Abschnitt „Gewinner-Format“ beschreiben. Fehlt die Berechtigung für Zahlen, ohne weiter.
-5. **Thema wählen.** Aus `studio/plan/themen.md` das Thema für heute. Gibt es einen Gewinner, ein offenes Thema im selben Format vorziehen und Aufbau, Hook-Typ und Szenenrhythmus des Gewinners übernehmen (seine `animation/Video.tsx` als Startpunkt). Montags zusätzlich eine kurze Websuche nach aktuellen deutschen TikTok-Trends; ein Trendthema darf ein Thema der Woche ersetzen, wenn es in eines der vier Formate passt und belegbar ist. Änderung in `themen.md` eintragen.
+5. **Thema wählen und sofort reservieren.** Aus `studio/plan/themen.md` das oberste Thema mit Status `offen` (Themen mit Wunschtermin an genau diesem Tag haben Vorrang, und Themen mit Wunschtermin nicht vorher nehmen). Status sofort auf `in Arbeit <Datum> Slot <A/B>` setzen, committen und pushen, bevor die Produktion beginnt, damit ein parallel laufender Lauf nicht dasselbe Thema nimmt. Mindestens alle 3 Tage ein anderes Format als am Vortag. Gibt es einen Gewinner, ein offenes Thema im selben Format vorziehen und Aufbau, Hook-Typ und Szenenrhythmus des Gewinners übernehmen (seine `animation/Video.tsx` als Startpunkt). Montags zusätzlich eine kurze Websuche nach aktuellen deutschen TikTok-Trends; ein Trendthema darf als neue Zeile oben eingefügt werden, wenn es in eines der vier Formate passt und belegbar ist. Änderung in `themen.md` eintragen.
 6. **Recherche.** Quellen für jede Aussage suchen und in `studio/videos/<JJJJ-MM-TT>-<slug>/quellen.md` schreiben. Ist die Kernaussage nicht belegbar: Reservethema nehmen.
 7. **Skript.** `skript.txt` nach REGELBUCH (acht Takte, Hook fertig nach höchstens 3,5 s, Sätze 10–13 Wörter). Etwa 140–150 Wörter für 60 s. Energie über Satzbau: kurze Ausrufe, Fragen, Pausen mit `[pause 0.4]`, Zahlen ausgeschrieben, wie man sie spricht (`{1,10 €|ein Euro zehn}`). Schluss: Frage an die Zuschauer für die Kommentare, dann kurze Folgen-Einladung („Folg golden.diaryy für mehr …“).
 8. **Produktion** im Ordner `studio/`:
@@ -49,7 +52,11 @@ Ziel des Inhabers: Follower-Wachstum (Wunsch: 10.000 in vier Wochen). Reichweite
     - TikTok: `create_post` mit `channelId` TikTok, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` 18:00, `text` = caption.txt, `assets: [{video:{id}}]`, `metadata.tiktok: {isAiGenerated: true}`.
     - Instagram: gleiches Asset, `metadata.instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`.
     - Bei Fehler einmal mit korrigierten Feldern wiederholen, dann aufgeben und im Log vermerken.
-12. **Protokoll.** Zeile in `studio/plan/log.md` (Datum, Ordner, Format, Hook, Post-IDs), Thema in `themen.md` auf `gepostet` setzen. Committen, pushen.
+12. **Protokoll.** Zeile in `studio/plan/log.md` (Datum mit Slot, z. B. `Mo 14.12.2026 B`, Ordner, Format, Hook, Post-IDs), Thema in `themen.md` auf `gepostet` setzen. Committen, pushen.
+
+## Parallel laufende Läufe
+
+Slot B und Slot A können sich überschneiden. Deshalb: vor jedem Push `git pull --rebase origin claude/epic-bell-qeqjae`. Konflikte in `log.md` oder `themen.md` lösen, indem beide Zeilen/Änderungen erhalten bleiben. Ordnernamen enthalten das Datum und den Slug, so kommen sich die Videos nicht in die Quere. Nie force-pushen.
 
 ## Bildunterschrift (caption.txt)
 
