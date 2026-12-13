@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurvenlage, Kart fahren</title>
+<meta name="description" content="Kart fahren für Einsteiger: Ideallinie, Flaggen, Kart-Klassen, Ausrüstung und ein Reaktionstest an der Startampel.">
+<meta name="theme-color" content="#0b0707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@600;700&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="nav">
+  <div class="nav__bar container">
+    <a class="wordmark" href="#top" aria-label="Kurvenlage, zum Anfang">Kurven<span>lage</span></a>
+    <nav aria-label="Abschnitte">
+      <ul class="nav__links">
+        <li><a href="#linie">Ideallinie</a></li>
+        <li><a href="#flaggen">Flaggen</a></li>
+        <li><a href="#karts">Karts</a></li>
+        <li><a href="#ausruestung">Ausrüstung</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--small" href="#ampel">Startampel</a>
+  </div>
+  <div class="lap" aria-hidden="true"><span class="lap__fill"></span></div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" data-loop aria-labelledby="hero-title">
+    <div class="hero__media" aria-hidden="true">
+      <canvas class="hero__streaks"></canvas>
+      <video class="hero__video" muted loop playsinline preload="metadata" poster="media/kart-hero.jpg">
+        <source src="media/kart-hero.webm" type="video/webm">
+        <source src="media/kart-hero.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero__content container">
+      <h1 id="hero-title" class="hero__title">Schnell wirst du in der Kurve.</h1>
+      <p class="hero__lead">Von der Ideallinie bis zur Zielflagge: alles für deine ersten Runden.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#linie">Ideallinie zeigen</a>
+        <a class="btn btn--quiet" href="#ampel">Reaktion testen</a>
+      </div>
+    </div>
+    <button class="loop-toggle" type="button" data-loop-toggle>Pause</button>
+  </section>
+
+  <section class="section linie" id="linie" aria-labelledby="linie-title">
+    <div class="container linie__grid">
+      <div class="linie__text">
+        <p class="sector">Sektor 1</p>
+        <h2 id="linie-title" class="section__title">Außen rein, innen tief, außen raus.</h2>
+        <p class="section__intro">Die schnellste Linie ist die mit dem größten Radius. Fahr die Kurve Punkt für Punkt ab.</p>
+        <ol class="steps" role="list">
+          <li><button type="button" class="step" data-point="1" aria-pressed="false"><b>Bremspunkt</b><span>Hart bremsen, solange das Kart noch gerade steht.</span></button></li>
+          <li><button type="button" class="step" data-point="2" aria-pressed="false"><b>Einlenkpunkt</b><span>Von ganz außen einlenken, ohne Bremse.</span></button></li>
+          <li><button type="button" class="step" data-point="3" aria-pressed="false"><b>Scheitelpunkt</b><span>Spät und innen, nah am Randstein.</span></button></li>
+          <li><button type="button" class="step" data-point="4" aria-pressed="false"><b>Ausgang</b><span>Lenkung öffnen, Vollgas, außen auslaufen lassen.</span></button></li>
+        </ol>
+        <button type="button" class="btn btn--quiet" data-drive>Runde fahren</button>
+      </div>
+      <figure class="track" aria-labelledby="track-cap">
+        <svg viewBox="0 0 600 440" role="img" aria-label="Haarnadelkurve von oben mit eingezeichneter Ideallinie und vier markierten Punkten">
+          <path class="track__asphalt" d="M150 460 L150 220 A150 150 0 0 1 450 220 L450 460"/>
+          <path class="track__curb" d="M100 460 L100 220 A200 200 0 0 1 500 220 L500 460"/>
+          <path class="track__curb" d="M200 460 L200 220 A100 100 0 0 1 400 220 L400 460"/>
+          <path class="track__line" id="ideal" d="M112 460 L112 250 C112 130 230 112 335 118 C440 124 488 190 488 300 L488 460"/>
+          <g class="track__points">
+            <g class="pt" data-point="1" transform="translate(112 340)"><circle r="15"/><text y="5">1</text></g>
+            <g class="pt" data-point="2" transform="translate(112 238)"><circle r="15"/><text y="5">2</text></g>
+            <g class="pt" data-point="3" transform="translate(335 118)"><circle r="15"/><text y="5">3</text></g>
+            <g class="pt" data-point="4" transform="translate(488 318)"><circle r="15"/><text y="5">4</text></g>
+          </g>
+          <g class="kart" transform="translate(112 440)"><rect x="-9" y="-14" width="18" height="28" rx="4"/><rect class="kart__helmet" x="-5" y="-4" width="10" height="10" rx="5"/></g>
+        </svg>
+        <figcaption id="track-cap" class="caption">Haarnadel von oben. Die rote Linie ist die Ideallinie mit spätem Scheitelpunkt.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section flaggen" id="flaggen" aria-labelledby="flaggen-title">
+    <div class="container">
+      <p class="sector">Sektor 2</p>
+      <h2 id="flaggen-title" class="section__title">Sieben Flaggen, die du lesen musst.</h2>
+      <ul class="flags" role="list">
+        <li class="flag"><span class="flag__cloth flag__cloth--green" aria-hidden="true"></span><h3>Grün</h3><p>Strecke frei, das Rennen läuft.</p></li>
+        <li class="flag"><span class="flag__cloth flag__cloth--yellow" aria-hidden="true"></span><h3>Gelb</h3><p>Gefahr voraus. Langsamer, nicht überholen.</p></li>
+        <li class="flag flag--blue"><span class="flag__cloth flag__cloth--blue" aria-hidden="true"></span><h3>Blau</h3><p>Ein schnellerer Fahrer kommt. Lass ihn vorbei.</p></li>
+        <li class="flag"><span class="flag__cloth flag__cloth--red" aria-hidden="true"></span><h3>Rot</h3><p>Abbruch. Langsam zurück in die Box.</p></li>
+        <li class="flag"><span class="flag__cloth flag__cloth--black" aria-hidden="true"></span><h3>Schwarz</h3><p>Gilt dir: sofort in die Box.</p></li>
+        <li class="flag"><span class="flag__cloth flag__cloth--disc" aria-hidden="true"></span><h3>Schwarz mit Kreis</h3><p>Technischer Defekt an deinem Kart.</p></li>
+        <li class="flag"><span class="flag__cloth flag__cloth--check" aria-hidden="true"></span><h3>Kariert</h3><p>Ziel. Eine langsame Runde, dann raus.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section karts" id="karts" aria-labelledby="karts-title">
+    <div class="container">
+      <p class="sector">Sektor 3</p>
+      <h2 id="karts-title" class="section__title">Vom Leihkart bis zum Schaltkart.</h2>
+      <div class="switch" data-switch>
+        <div class="tabs" role="tablist" aria-label="Kart-Klassen">
+          <button role="tab" id="t-leih" aria-controls="p-leih" aria-selected="true">Leihkart</button>
+          <button role="tab" id="t-ezk" aria-controls="p-ezk" aria-selected="false" tabindex="-1">Elektrokart</button>
+          <button role="tab" id="t-kz" aria-controls="p-kz" aria-selected="false" tabindex="-1">Schaltkart KZ</button>
+        </div>
+        <section class="panel" role="tabpanel" id="p-leih" aria-labelledby="t-leih" tabindex="0">
+          <p class="panel__big">9–13<small>&nbsp;PS</small></p>
+          <dl class="spec">
+            <div><dt>Motor</dt><dd>Viertakter, 270 bis 390&nbsp;cm³</dd></div>
+            <div><dt>Bedienung</dt><dd>Gas und Bremse, kein Getriebe</dd></div>
+            <div><dt>Für wen</dt><dd>Deine ersten Runden auf jeder Bahn</dd></div>
+          </dl>
+        </section>
+        <section class="panel" role="tabpanel" id="p-ezk" aria-labelledby="t-ezk" tabindex="0" hidden>
+          <p class="panel__big">0<small>&nbsp;Abgase</small></p>
+          <dl class="spec">
+            <div><dt>Motor</dt><dd>Elektromotor, volles Drehmoment ab Stand</dd></div>
+            <div><dt>Bedienung</dt><dd>Gas und Bremse, fast lautlos</dd></div>
+            <div><dt>Für wen</dt><dd>Hallenbahnen und Abende ohne Ohrenstöpsel</dd></div>
+          </dl>
+        </section>
+        <section class="panel" role="tabpanel" id="p-kz" aria-labelledby="t-kz" tabindex="0" hidden>
+          <p class="panel__big">6<small>&nbsp;Gänge</small></p>
+          <dl class="spec">
+            <div><dt>Motor</dt><dd>Zweitakter, 125&nbsp;cm³, über 40&nbsp;PS</dd></div>
+            <div><dt>Bedienung</dt><dd>Kupplung am Lenkrad, Schaltung per Hebel</dd></div>
+            <div><dt>Für wen</dt><dd>Lizenzfahrer im Rennsport</dd></div>
+          </dl>
+        </section>
+      </div>
+      <p class="caption">Typische Werte. Sie hängen von Bahn und Hersteller ab.</p>
+    </div>
+  </section>
+
+  <section class="section gear" id="ausruestung" aria-labelledby="gear-title">
+    <div class="container gear__grid">
+      <div>
+        <p class="sector">Boxengasse</p>
+        <h2 id="gear-title" class="section__title">Was du an den Start bringst.</h2>
+        <p class="gear__count" aria-live="polite"><b data-count>0</b> von 6 gepackt</p>
+      </div>
+      <ul class="checklist" role="list" data-checklist>
+        <li><label><input type="checkbox" value="helm"><span><b>Helm und Sturmhaube</b>Pflicht. Auf der Bahn meist zum Leihen.</span></label></li>
+        <li><label><input type="checkbox" value="schuhe"><span><b>Feste, flache Schuhe</b>Dünne Sohle, damit du das Pedal spürst.</span></label></li>
+        <li><label><input type="checkbox" value="handschuhe"><span><b>Handschuhe</b>Besserer Griff, keine Blasen.</span></label></li>
+        <li><label><input type="checkbox" value="schal"><span><b>Schal und Kordeln weg</b>Alles Lose kann sich in der Achse verfangen.</span></label></li>
+        <li><label><input type="checkbox" value="haare"><span><b>Lange Haare zusammen</b>Zopf unter den Helm.</span></label></li>
+        <li><label><input type="checkbox" value="rippen"><span><b>Rippenschutz</b>Für schnelle Karts mit harter Sitzschale.</span></label></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section ampel" id="ampel" aria-labelledby="ampel-title">
+    <div class="container ampel__inner">
+      <h2 id="ampel-title" class="section__title">Fünf rote Lichter. Dann los.</h2>
+      <p class="section__intro">Drück, sobald alle Lichter ausgehen. Leertaste geht auch.</p>
+      <button type="button" class="lights" data-lights aria-describedby="ampel-result">
+        <span class="visually-hidden">Startampel. Klicken zum Starten oder Reagieren.</span>
+        <span class="light" aria-hidden="true"></span><span class="light" aria-hidden="true"></span><span class="light" aria-hidden="true"></span><span class="light" aria-hidden="true"></span><span class="light" aria-hidden="true"></span>
+      </button>
+      <p class="ampel__result" id="ampel-result" aria-live="polite">Klick auf die Ampel, um zu starten.</p>
+      <p class="ampel__best" data-best hidden>Deine Bestzeit: <b></b></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="wordmark wordmark--big">Kurven<span>lage</span></p>
+    <ul class="footer__links" role="list">
+      <li><a href="#linie">Ideallinie</a></li>
+      <li><a href="#flaggen">Flaggen</a></li>
+      <li><a href="#karts">Karts</a></li>
+      <li><a href="#ausruestung">Ausrüstung</a></li>
+      <li><a href="#ampel">Startampel</a></li>
+    </ul>
+    <p class="footer__note" data-video-credit hidden>Hintergrundvideo erstellt mit Google Gemini (Veo).</p>
+    <p class="footer__note">Fahr nur auf zugelassenen Bahnen und hör auf die Streckenposten.</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
