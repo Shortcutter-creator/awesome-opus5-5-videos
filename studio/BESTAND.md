@@ -1,0 +1,30 @@
+# Bestand: alles, was für Videos wiederverwendet werden kann
+
+Alles liegt im Repo (Branch `claude/epic-bell-qeqjae`) und ist in jeder neuen Sitzung da. Vor jedem Video kurz hier nachsehen, statt Neues zu bauen.
+
+## Ton
+| Was | Wo | Finden |
+|---|---|---|
+| 526 Soundeffekte (WAV) | `sfx/` | `python3 studio/werkzeug/suche.py --klaenge <Stichwort>` |
+| Klang-Katalog (485 Einträge, ids für `klaenge.json`) | `studio/klaenge/katalog.json` | `suche.py --uebersicht` |
+| Effekt-Paket nach Zweck (Click, Pop, Riser, Boom, Sting, Typing, Whoosh, Swipe, Stopp) | `sfx/pakete/` (ZIP + README mit ids) | README |
+| 9 Hintergrundmusiken (eigene, lizenzfrei) | `studio/klaenge/musikbett/` | Gruppe „Musikbett“; neu erzeugen: `studio/werkzeug/musik_bauen.py` |
+| 8 Stimmen für den Stimmklon (Standard: Max) | `studio/stimmen/klon/`, `sfx/voices/` | `studio/theme.json → stimme` |
+
+## Bild
+| Was | Wo | Übersicht |
+|---|---|---|
+| Figuren-Baukasten: 7 Figuren, 12 Posen, 10 Gefühle | `studio/vorlage/src/basis/figuren.tsx` | `src/probe/figuren-szenen.jpg`, `figuren-uebersicht.jpg` |
+| Kulissen (8), Requisiten, Sprechblasen, Kamera | `studio/vorlage/src/basis/kulissen.tsx` | wie oben |
+| Personen aus den Kanal-Dateien (Kapuzen-Du, Spielleiter, Gestalt, Comic-Eltern, Reaktionskopf …) | `studio/vorlage/src/basis/personen.tsx` | `src/probe/personen-uebersicht.png` |
+| Illustrationen/Icons der früheren Folgen (Handy, Geld, Küche, Arzt, Gehirn …) | `studio/vorlage/src/videos/kanal/icons*.tsx` | `grep "^export const" …/icons*.tsx` |
+| Hintergründe (Bühnen, Papiere, Welten) | `studio/vorlage/src/hintergruende/` | `…/hintergruende/vorschau/` |
+| Bausteine (Karten, Chips, Balken, Stempel, Quellen, Untertitel, Übergänge) | `studio/vorlage/src/basis/lib.tsx` | `studio/BAUKASTEN.md` |
+| Cover-Stile | `studio/vorlage/src/basis/Cover.tsx`, Vorschauen `remotion/cover/vorschau/` | – |
+| Looks (Farben/Schriften) | `studio/looks/`, `studio/theme.json` | – |
+
+## Fertige Videos (Vorbilder)
+`produktionen/<datum>-<slug>/`: Video, Cover, Skript, Quellen, Klangliste, Animation (`animation/Video.tsx`).
+
+## Regel
+Kein Material aus fremden Videos, Bildern oder Musik übernehmen. Neues selbst zeichnen oder erzeugen und hier eintragen, damit es beim nächsten Mal wiederverwendet wird.
