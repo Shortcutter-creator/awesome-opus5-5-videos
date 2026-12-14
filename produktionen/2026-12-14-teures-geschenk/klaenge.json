@@ -1,0 +1,265 @@
+{
+ "bett": {
+  "klang": "musikbett/kalimba_sanft"
+ },
+ "cues": [
+  {
+   "klang": "whooshes/short",
+   "t": 0.05,
+   "pegel": -16
+  },
+  {
+   "klang": "impacts/punch",
+   "t": 0.45,
+   "pegel": -13
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "teure"
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "günstige"
+  },
+  {
+   "klang": "chimes/glock2",
+   "wort": "Freut"
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "nicht",
+   "n": 1,
+   "pegel": -20
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Forscher",
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Forscher",
+   "versatz": 0.15
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "drei"
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "drei",
+   "versatz": 0.18
+  },
+  {
+   "klang": "pops/plink3",
+   "wort": "drei",
+   "versatz": 0.36
+  },
+  {
+   "klang": "chimes/mid_wood",
+   "wort": "getestet"
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Zum",
+   "pan": -0.5
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "Verlobungsringen"
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Männer"
+  },
+  {
+   "klang": "risers/air",
+   "wort": "teurer",
+   "ausrichtung": "start",
+   "pegel": -22
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "größer"
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Frauen",
+   "pan": 0.4
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Unterschied",
+   "pegel": -13
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Geburtstagsgeschenken",
+   "versatz": -0.25,
+   "pan": -0.5
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Geburtstagsgeschenken",
+   "versatz": 0.05
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "dasselbe"
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Aber",
+   "pan": 0.5
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "warum"
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "irren"
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "Wer",
+   "n": 1,
+   "pan": -0.5
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "Moment"
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "Auspacken"
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "Teuer"
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "wichtig",
+   "pegel": -15
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "Wer",
+   "n": 2
+  },
+  {
+   "klang": "pops/tiny2",
+   "wort": "später"
+  },
+  {
+   "klang": "accents/zip_ping",
+   "wort": "Benutze"
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "noch",
+   "ab": 31,
+   "versatz": -0.3,
+   "pan": 0.5
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Studie",
+   "versatz": 0.1
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "Gewünschte"
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "Überraschungen"
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "unterschätzt"
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "unterschätzt",
+   "versatz": 0.05,
+   "pegel": -18
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Also",
+   "pan": -0.5
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Frag"
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "wünscht"
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "kauf",
+   "versatz": -0.15,
+   "pan": 0.5
+  },
+  {
+   "klang": "chimes/glock",
+   "wort": "günstig",
+   "ab": 40
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Nicht",
+   "ab": 40,
+   "pan": -0.4
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "Preis",
+   "n": 2,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "passt"
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "passt",
+   "versatz": 0.05
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "passt",
+   "versatz": 0.15,
+   "pegel": -20
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "bestes",
+   "versatz": -0.4
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "Kommentare"
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "Folg"
+  },
+  {
+   "klang": "ticks/ping",
+   "wort": "Folg",
+   "versatz": 0.9
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Folg",
+   "versatz": 1.6
+  }
+ ]
+}
