@@ -16,7 +16,7 @@ Formate:
 |---|---|---|---|---|---|
 | 1 | Mo 14.12. A | falle | Supermarkt-Psychologie: warum die Milch ganz hinten steht | „Der Supermarkt hat einen Plan für deinen Einkauf.“ | eingeplant (vorproduziert am 12.12.) |
 | 2 | | kopf | Geschenke: Warum teure Geschenke nicht mehr Freude machen (Flynn & Adams 2009) | „Dein teures Geschenk freut ihn weniger, als du denkst.“ | gepostet 14.12.2026 Slot B (eingeplant 12:00) |
-| 3 | | raetsel | Seerosen-Rätsel (CRT-Frage 3, Frederick 2005) | „Die meisten raten hier falsch. Du auch?“ | offen |
+| 3 | | raetsel | Seerosen-Rätsel (CRT-Frage 3, Frederick 2005) | „Die meisten raten hier falsch. Du auch?“ | in Arbeit 15.12.2026 Slot A |
 | 4 | | warum | Warum fühlt sich die Woche vor Weihnachten so kurz an? (Zeitwahrnehmung) | „Diese Woche ist nicht kürzer. Dein Kopf lügt dich an.“ | offen |
 | 5 | | falle | Rabatt-Falle „Statt 99 € nur 49 €“ (Ankereffekt, Tversky & Kahneman 1974) | „Dieses Preisschild hat dich schon überzeugt, bevor du die Zahl liest.“ | offen |
 | 6 | | kopf | Spotlight-Effekt: Niemand achtet so auf dich, wie du denkst (Gilovich 2000) | „Niemand hat deinen peinlichen Moment bemerkt. Wirklich niemand.“ | offen |
