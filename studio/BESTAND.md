@@ -15,7 +15,7 @@ Alles liegt im Repo (Branch `claude/epic-bell-qeqjae`) und ist in jeder neuen Si
 | Was | Wo | Übersicht |
 |---|---|---|
 | Figuren-Baukasten: 7 Figuren, 12 Posen, 10 Gefühle | `studio/vorlage/src/basis/figuren.tsx` | `src/probe/figuren-szenen.jpg`, `figuren-uebersicht.jpg` |
-| Kulissen (8), Requisiten, Sprechblasen, Kamera | `studio/vorlage/src/basis/kulissen.tsx` | wie oben |
+| Kulissen (9, neu: `see` mit Teich, Bäumen, Wiese), Requisiten, Sprechblasen, Kamera; `Seerosen` (Bedeckung 0..1 auf dem See, für Verdopplungs-/Wachstums-Szenen) | `studio/vorlage/src/basis/kulissen.tsx` | wie oben |
 | Personen aus den Kanal-Dateien (Kapuzen-Du, Spielleiter, Gestalt, Comic-Eltern, Reaktionskopf …) | `studio/vorlage/src/basis/personen.tsx` | `src/probe/personen-uebersicht.png` |
 | Illustrationen/Icons der früheren Folgen (Handy, Geld, Küche, Arzt, Gehirn …) | `studio/vorlage/src/videos/kanal/icons*.tsx` | `grep "^export const" …/icons*.tsx` |
 | Hintergründe (Bühnen, Papiere, Welten) | `studio/vorlage/src/hintergruende/` | `…/hintergruende/vorschau/` |

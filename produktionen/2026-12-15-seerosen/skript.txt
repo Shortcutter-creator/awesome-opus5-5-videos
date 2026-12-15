@@ -1,0 +1,23 @@
+# Seerosen · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Schaffst du dieses Rätsel in {5|fünf} Sekunden?
+Klingt leicht. Ist es aber nicht!
+Auf einem See schwimmen Seerosen.
+Jeden Tag verdoppelt sich ihre Fläche.
+Nach {48|achtundvierzig} Tagen ist der ganze See bedeckt.
+Nach wie vielen Tagen war er halb bedeckt? [pause 5.3]
+{24|Vierundzwanzig} Tage? [pause 0.4]
+Falsch! Genau das flüstert dir dein Bauch zu.
+Die Hälfte von {48|achtundvierzig} klingt einfach zu logisch.
+Denk mal rückwärts! [pause 0.3]
+Am Tag {48|achtundvierzig} ist der See voll.
+Über Nacht hat sich die Fläche verdoppelt.
+Einen Tag vorher war also genau die Hälfte bedeckt!
+Die richtige Antwort lautet: [pause 0.4]
+Tag {47!|siebenundvierzig!}
+Das Rätsel stammt aus einem berühmten Denktest von Shane Frederick.
+Über {3.000|dreitausend} Menschen haben ihn gemacht.
+Im Schnitt lösten sie nur gut eine von drei Aufgaben!
+Merk dir: Wenn sich etwas verdoppelt, passiert das Meiste ganz am Ende!
+Bonusfrage: Wann war der See zu einem Viertel bedeckt?
+Schreib deine Antwort in die Kommentare!
+Folg mir für mehr Rätsel!

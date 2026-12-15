@@ -7,10 +7,12 @@ import React from "react";
 import { C, HEAD, ease } from "./lib";
 
 export const BODEN = 1280;
+/** Lage des Sees in der Kulisse "see" (Mitte x 540). */
+export const SEE = { y: 830, rx: 440, ry: 250 };
 const INK = C.ink;
 const st = { stroke: INK, strokeWidth: 7, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 
-export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "leer";
+export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "leer";
 
 const Fenster: React.FC<{ x: number; y: number; w: number; h: number; nacht?: boolean }> = ({ x, y, w, h, nacht }) => (
   <g>
@@ -98,6 +100,15 @@ export const Kulisse: React.FC<{ name: KulissenName; t?: number }> = ({ name, t 
             {[0, 1].map((r) => [0, 1].map((c) => <rect key={`${r}${c}`} x={(x as number) + 40 + c * ((w as number) / 2)} y={(y as number) + 50 + r * 170} width={(w as number) / 2 - 80} height={110} rx={8} fill="#fff7d6" {...st} strokeWidth={5} />))}</g>))}
         <rect x={0} y={BODEN - 20} width={1080} height={700} fill="#bdb8ae" /><path d={`M0 ${BODEN - 20} L 1080 ${BODEN - 20}`} stroke={INK} strokeWidth={8} />
         <rect x={0} y={1500} width={1080} height={420} fill="#5c5f66" />{[0, 1, 2, 3].map((i) => <rect key={i} x={60 + i * 280} y={1600} width={160} height={24} fill="#fff" />)}</g>;
+    case "see":
+      return <g><rect x={0} y={0} width={1080} height={BODEN} fill="#bfe9ff" /><circle cx={880} cy={230} r={70} fill="#fff7b0" />
+        <path d="M120 200 q 40 -40 80 0 q 30 -30 70 0 Z" fill="#fff" /><path d="M560 300 q 40 -40 80 0 q 30 -30 70 0 Z" fill="#fff" />
+        <path d="M0 470 Q 270 380 540 450 Q 800 380 1080 460 L 1080 1920 L 0 1920 Z" fill="#8fd18a" {...st} />
+        {[90, 260, 820, 990].map((x, i) => <g key={x} transform={`translate(${x} ${455 - (i % 2) * 10})`}><rect x={-12} y={-50} width={24} height={50} fill="#7a5c3a" {...st} strokeWidth={5} /><circle cx={0} cy={-90} r={60} fill={i % 2 ? "#2e9e66" : "#3fb57a"} {...st} /></g>)}
+        <ellipse cx={540} cy={SEE.y} rx={SEE.rx + 30} ry={SEE.ry + 26} fill="#d8c79a" {...st} />
+        <ellipse cx={540} cy={SEE.y} rx={SEE.rx} ry={SEE.ry} fill="#4fb3e8" {...st} />
+        <path d={`M${540 - 250} ${SEE.y - 60} q 40 -14 80 0 M${540 + 120} ${SEE.y + 90} q 40 -14 80 0`} stroke="#bfe9ff" strokeWidth={6} fill="none" strokeLinecap="round" />
+        <path d={`M0 ${BODEN - 20} L 1080 ${BODEN - 20}`} stroke="#5fae5a" strokeWidth={6} /></g>;
     default:
       return <g>{wand(C.paper, "#f0e2bf")}</g>;
   }
@@ -183,3 +194,28 @@ export const Stuhl: React.FC<{ x: number; y: number; s?: number; farbe?: string 
     <path d="M-80 -140 L -80 0 M 90 -140 L 90 0" stroke={INK} strokeWidth={14} />
   </g>
 );
+
+/** Seerosen auf dem See der Kulisse "see": bedeckt den Anteil `anteil` (0..1) der Wasserfläche, deterministisch von der Mitte nach außen. In das svg der Szene setzen. */
+const ROSEN_PLAETZE = (() => {
+  const p: { x: number; y: number; d: number; r: number }[] = [];
+  for (let gy = -SEE.ry; gy <= SEE.ry; gy += 44) for (let gx = -SEE.rx; gx <= SEE.rx; gx += 50) {
+    const x = gx + ((gy / 44) % 2 ? 25 : 0), y = gy;
+    const d = (x / SEE.rx) ** 2 + (y / SEE.ry) ** 2;
+    if (d < 0.76) p.push({ x, y, d: d + 0.08 * Math.sin(x * 0.37 + y * 0.91), r: Math.abs(Math.sin(x * 12.9 + y * 78.2)) * 360 });
+  }
+  return p.sort((a, b) => a.d - b.d);
+})();
+export const SEEROSEN_ANZAHL = ROSEN_PLAETZE.length;
+export const Seerosen: React.FC<{ anteil: number; t?: number; bluete?: boolean }> = ({ anteil, t = 0, bluete = true }) => {
+  const n = Math.min(ROSEN_PLAETZE.length, Math.round(anteil * ROSEN_PLAETZE.length));
+  return (
+    <g transform={`translate(540 ${SEE.y})`}>
+      {ROSEN_PLAETZE.slice(0, Math.max(n, anteil > 0 ? 1 : 0)).map((r, i) => (
+        <g key={i} transform={`translate(${r.x} ${r.y + Math.sin(t * 1.5 + i) * 2}) rotate(${r.r})`}>
+          <path d="M0 0 L 30 -9 A 31 31 0 1 1 30 9 Z" fill={i % 3 ? "#3fb57a" : "#2e9e66"} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          {bluete && i % 5 === 0 ? <g><circle r={11} fill="#ff9ec4" stroke={INK} strokeWidth={3} /><circle r={4} fill="#ffd23f" /></g> : null}
+        </g>
+      ))}
+    </g>
+  );
+};

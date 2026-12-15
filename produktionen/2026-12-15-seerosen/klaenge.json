@@ -1,0 +1,523 @@
+{
+ "bett": {
+  "klang": "musikbett/pop_upbeat"
+ },
+ "cues": [
+  {
+   "klang": "impacts/punch",
+   "t": 0.15,
+   "pegel": -13
+  },
+  {
+   "klang": "pops/tiny",
+   "t": 0.15,
+   "pegel": -20,
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/tiny2",
+   "t": 0.45,
+   "pegel": -19,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bubble",
+   "t": 0.74,
+   "pegel": -18,
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/bubble2",
+   "t": 1.04,
+   "pegel": -17,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bubble3",
+   "t": 1.34,
+   "pegel": -16,
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/plink",
+   "t": 1.64,
+   "pegel": -15,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/plink2",
+   "t": 1.93,
+   "pegel": -14,
+   "pan": 0.4
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "5",
+   "n": 1
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "Sekunden",
+   "pegel": -20
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Klingt",
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "leicht"
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "Ist",
+   "n": 1
+  },
+  {
+   "klang": "glitch/hit2",
+   "wort": "nicht",
+   "n": 1,
+   "versatz": 0.05,
+   "pegel": -19
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Auf",
+   "versatz": -0.1,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Seerosen"
+  },
+  {
+   "klang": "ticks/ping",
+   "t": 8.42,
+   "pegel": -19,
+   "pan": 0.4
+  },
+  {
+   "klang": "ticks/ping2",
+   "t": 8.75,
+   "pegel": -19,
+   "pan": -0.4
+  },
+  {
+   "klang": "ticks/ping3",
+   "t": 9.08,
+   "pegel": -19,
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/plink3",
+   "t": 9.41,
+   "pegel": -19,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/drop",
+   "t": 9.74,
+   "pegel": -19,
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/drop2",
+   "t": 10.07,
+   "pegel": -19,
+   "pan": -0.4
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "48",
+   "n": 1
+  },
+  {
+   "klang": "chimes/glock",
+   "wort": "ganze"
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "halb"
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "halb",
+   "versatz": 0.1,
+   "pegel": -15
+  },
+  {
+   "klang": "risers/tension",
+   "wort": "Nach",
+   "n": 2,
+   "ausrichtung": "start",
+   "pegel": -24
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 0.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 0.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 0.75,
+   "pegel": -20
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 1.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 1.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 1.75,
+   "pegel": -20
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 2.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 2.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 2.75,
+   "pegel": -20
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 3.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 3.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 3.75,
+   "pegel": -20
+  },
+  {
+   "klang": "ticks/detent",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 4.25,
+   "pegel": -14
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 4.25,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "bedeckt",
+   "n": 2,
+   "ende": true,
+   "versatz": 4.75,
+   "pegel": -20
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "24",
+   "versatz": -0.05,
+   "pan": 0.5
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "24",
+   "versatz": 0.1
+  },
+  {
+   "klang": "glitch/crush",
+   "wort": "Falsch",
+   "pegel": -12
+  },
+  {
+   "klang": "misc/deep",
+   "wort": "Falsch",
+   "pegel": -14
+  },
+  {
+   "klang": "glitch/stutter",
+   "wort": "Falsch",
+   "versatz": 0.1
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Bauch"
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Hälfte",
+   "n": 1
+  },
+  {
+   "klang": "buttons/fall",
+   "wort": "logisch"
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "Denk",
+   "pan": -0.4
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Am",
+   "pan": 0.4,
+   "versatz": -0.05
+  },
+  {
+   "klang": "chimes/marimba2",
+   "wort": "48",
+   "n": 3
+  },
+  {
+   "klang": "accents/zip_ping",
+   "wort": "Über",
+   "n": 1
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "Einen",
+   "pan": -0.4
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "Hälfte",
+   "n": 2
+  },
+  {
+   "klang": "risers/snatch",
+   "wort": "richtige",
+   "ausrichtung": "start",
+   "pegel": -22
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "47",
+   "pegel": -12
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "47",
+   "versatz": 0.05
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "47",
+   "versatz": 0.15
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "47",
+   "versatz": 0.2,
+   "pegel": -20
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Rätsel",
+   "ab": 41,
+   "pan": 0.3,
+   "versatz": -0.15
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Rätsel",
+   "ab": 41,
+   "versatz": 0.2
+  },
+  {
+   "klang": "chimes/mid_wood",
+   "wort": "Frederick"
+  },
+  {
+   "klang": "risers/air",
+   "wort": "3.000",
+   "ausrichtung": "start",
+   "pegel": -22
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Menschen"
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Schnitt",
+   "pan": -0.5
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Schnitt",
+   "versatz": 0.3
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "Schnitt",
+   "versatz": 0.5
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "drei",
+   "ab": 49
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Merk",
+   "pan": 0.5,
+   "versatz": -0.1
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "verdoppelt",
+   "ab": 50,
+   "versatz": 0.0,
+   "pegel": -21
+  },
+  {
+   "klang": "blips/tink",
+   "wort": "verdoppelt",
+   "ab": 50,
+   "versatz": 0.16,
+   "pegel": -21
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "verdoppelt",
+   "ab": 50,
+   "versatz": 0.32,
+   "pegel": -21
+  },
+  {
+   "klang": "blips/tink",
+   "wort": "verdoppelt",
+   "ab": 50,
+   "versatz": 0.48,
+   "pegel": -21
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "verdoppelt",
+   "ab": 50,
+   "versatz": 0.64,
+   "pegel": -21
+  },
+  {
+   "klang": "blips/tink",
+   "wort": "verdoppelt",
+   "ab": 50,
+   "versatz": 0.8,
+   "pegel": -21
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "verdoppelt",
+   "ab": 50,
+   "versatz": 0.96,
+   "pegel": -21
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Ende",
+   "pegel": -13
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Bonusfrage",
+   "pan": -0.5,
+   "versatz": -0.1
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "Bonusfrage",
+   "versatz": 0.1
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "Viertel"
+  },
+  {
+   "klang": "chimes/glock2",
+   "wort": "bedeckt",
+   "n": 3,
+   "versatz": 0.1
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "Kommentare"
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Folg",
+   "versatz": -0.2
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "Folg",
+   "versatz": 0.2
+  },
+  {
+   "klang": "ticks/ping",
+   "wort": "Rätsel",
+   "ab": 60,
+   "versatz": 0.3
+  }
+ ]
+}
