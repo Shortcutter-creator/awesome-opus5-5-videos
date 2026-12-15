@@ -52,13 +52,14 @@ In jeder Sitzung ist der Ponytail-Skill aktiv (Hooks in `.claude/settings.json`)
    python3 werkzeug/pruefe.py videos/<ordner>
    python3 werkzeug/cover.py videos/<ordner>
    ```
+   **Cover (Pflicht, TikTok + Instagram):** `Cover.tsx` mit Figur oder Hauptmotiv des Videos und der Hook-Frage in höchstens 3 großen Wörtern, kein Kanalname, nichts Wichtiges außerhalb y 240–1680 (Instagram-Raster schneidet auf 3:4). `pruefung/cover_feed.jpg`, `cover_raster.jpg` und `cover_zonen.jpg` ansehen: Schlagzeile klein noch lesbar, alles Wichtige im Raster.
    Dauert ein Satz der Stimme hörbar falsch (Rauschen am Ende, verschluckte Wörter; erkennbar an Wortzeiten, die nicht zum Skript passen), nur diesen Satz neu erzeugen, z. B. Satzzeichen ändern.
 9. **Prüfen.** `pruefe.py` muss grün sein bis auf höchstens einen knappen Wert. Länge 55–65 s. Die Prüfbilder ansehen (Read auf die jpg): kein leeres Bild, kein abgeschnittener Text, Untertitel lesbar, Szenen in richtiger Reihenfolge. Ist das Video nicht in Ordnung und lässt sich nicht beheben: nicht posten, im Log mit Grund eintragen.
-10. **Ablegen.** Ordner nach `produktionen/<JJJJ-MM-TT>-<slug>/` kopieren wie bei den bisherigen Produktionen (video.mp4, cover.jpg, caption.txt, skript.txt, quellen.md, klaenge.json, szenenplan.md, animation/Video.tsx, animation/Cover.tsx). Die Arbeitsdateien unter `studio/vorlage/src/videos/<id>/` danach löschen und `python3 -c "import neu; neu.register_schreiben()"` im Ordner `werkzeug/` ausführen, damit die Vorlage schlank bleibt. Committen, pushen.
+10. **Ablegen.** Ordner nach `produktionen/<JJJJ-MM-TT>-<slug>/` kopieren wie bei den bisherigen Produktionen (video.mp4, cover.jpg, caption.txt, skript.txt, quellen.md, klaenge.json, szenenplan.md, animation/Video.tsx, animation/Cover.tsx). Danach `python3 studio/werkzeug/cover_anhaengen.py produktionen/<ordner>`: legt `video_upload.mp4` (Cover als 0,5-s-Schlussbild) und `cover_offset.txt` an; beides mitcommitten. Die Arbeitsdateien unter `studio/vorlage/src/videos/<id>/` danach löschen und `python3 -c "import neu; neu.register_schreiben()"` im Ordner `werkzeug/` ausführen, damit die Vorlage schlank bleibt. Committen, pushen.
 11. **Einplanen über Buffer.**
-    - `upload_asset` mit `url: https://raw.githubusercontent.com/shortcutter-creator/awesome-opus5-5-videos/claude/epic-bell-qeqjae/produktionen/<ordner>/video.mp4`, bei `processing` mit `list_assets` warten, bis `ready`.
-    - TikTok: `create_post` mit `channelId` TikTok, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` 18:00, `text` = caption.txt, `assets: [{video:{id}}]`, `metadata.tiktok: {isAiGenerated: true}`.
-    - Instagram: gleiches Asset, `metadata.instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`.
+    - `upload_asset` mit `url: https://raw.githubusercontent.com/shortcutter-creator/awesome-opus5-5-videos/claude/epic-bell-qeqjae/produktionen/<ordner>/video_upload.mp4` (nicht video.mp4), bei `processing` mit `list_assets` warten, bis `ready`.
+    - TikTok: `create_post` mit `channelId` TikTok, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` 18:00, `text` = caption.txt, `assets: [{video:{id, metadata:{thumbnailOffset: <Zahl aus cover_offset.txt>}}}]` (setzt das Cover), `metadata.tiktok: {isAiGenerated: true}`.
+    - Instagram: gleiches Asset mit demselben `thumbnailOffset`, `metadata.instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`.
     - Bei Fehler einmal mit korrigierten Feldern wiederholen, dann aufgeben und im Log vermerken.
 12. **Protokoll.** Zeile in `studio/plan/log.md` (Datum mit Slot, z. B. `Mo 14.12.2026 B`, Ordner, Format, Hook, Musik, Post-IDs), Thema in `themen.md` auf `gepostet` setzen. Committen, pushen.
 

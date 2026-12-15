@@ -420,6 +420,8 @@ Ein Stempel (ein kurzes Wort, das zu deinem Kanal passt) ist optional. Er passt 
 
 Das Cover entscheidet im Feed, ob jemand das Video öffnet. Es ist Pflicht, `werkzeug/cover.py` rendert es. Der Stil kommt aus `theme.json → cover.stil`; der Nutzer darf pro Video wechseln. Zeige bei Unsicherheit mehrere Konzepte nebeneinander und lass den Nutzer wählen.
 
+**Cover auf TikTok und Instagram:** Buffer kann kein eigenes Coverbild hochladen, nur ein Videobild wählen (`thumbnailOffset`). Darum hängt `werkzeug/cover_anhaengen.py <produktionsordner>` das cover.jpg als 0,5-s-Schlussbild an (`video_upload.mp4`) und schreibt den Offset nach `cover_offset.txt`. Hochgeladen wird immer `video_upload.mp4`, beide Posts bekommen diesen Offset.
+
 ### Grundregeln
 - **Flach 2D**, nicht 3D. Wenige große Formen.
 - **Höchstens 3 Wörter** Text. Textlastige Cover wurden verworfen.
