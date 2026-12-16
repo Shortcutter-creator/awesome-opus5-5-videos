@@ -1,0 +1,356 @@
+{
+ "bett": {
+  "klang": "musikbett/marimba_hell"
+ },
+ "cues": [
+  {
+   "klang": "whooshes/short",
+   "t": 0.05,
+   "pegel": -16
+  },
+  {
+   "klang": "impacts/punch",
+   "t": 0.45,
+   "pegel": -13
+  },
+  {
+   "klang": "ticks/ping",
+   "wort": "Woche",
+   "pegel": -22
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "kürzer",
+   "n": 1
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "trickst",
+   "pegel": -19
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Montag",
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Montag"
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Geschenke"
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Dienstag",
+   "versatz": -0.1,
+   "pan": -0.5
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Dienstag"
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "Weihnachtsfeier"
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "Mittwoch",
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Mittwoch"
+  },
+  {
+   "klang": "pops/plink3",
+   "wort": "Plätzchen"
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Zack",
+   "pan": -0.4
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Zack",
+   "versatz": 0.1
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "Freitag"
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Freitag"
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Forscher",
+   "versatz": -0.15,
+   "pan": 0.4
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Forscher",
+   "versatz": 0.15
+  },
+  {
+   "klang": "chimes/glock",
+   "wort": "117"
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Je"
+  },
+  {
+   "klang": "risers/air",
+   "wort": "mehr",
+   "n": 1,
+   "ausrichtung": "start",
+   "pegel": -22
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "kürzer",
+   "n": 2
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Aber",
+   "n": 1,
+   "pan": -0.4
+  },
+  {
+   "klang": "chimes/mid_wood",
+   "wort": "warum"
+  },
+  {
+   "klang": "taps/round",
+   "wort": "genauer"
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Gehirn",
+   "versatz": -0.3,
+   "pan": 0.5
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "zählt"
+  },
+  {
+   "klang": "ticks/ping2",
+   "wort": "nebenbei"
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "Aufgaben"
+  },
+  {
+   "klang": "pops/tiny2",
+   "wort": "Aufgaben",
+   "versatz": 0.22
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Aufgaben",
+   "versatz": 0.44
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "Aufgaben",
+   "versatz": 0.66
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "voll"
+  },
+  {
+   "klang": "buttons/fall",
+   "wort": "Aufmerksamkeit"
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "rauschen",
+   "pan": -0.5
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "rauschen",
+   "versatz": 0.5,
+   "pan": 0.5
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "zweite",
+   "versatz": -0.3,
+   "pan": -0.5
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Studie"
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "glücklich"
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Sache",
+   "n": 1
+  },
+  {
+   "klang": "risers/snatch",
+   "wort": "fliegt",
+   "pan": 0.5
+  },
+  {
+   "klang": "accents/zip_ping",
+   "wort": "davon"
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Jetzt",
+   "pan": 0.3
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Trick"
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "Rückblick"
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "dreht",
+   "pan": -0.4
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Volle",
+   "versatz": -0.1
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Erlebnissen"
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "Erlebnissen",
+   "versatz": 0.1
+  },
+  {
+   "klang": "pops/plink3",
+   "wort": "Erlebnissen",
+   "versatz": 0.2
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "Erlebnissen",
+   "versatz": 0.3
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "Erlebnissen",
+   "versatz": 0.4
+  },
+  {
+   "klang": "pops/tiny2",
+   "wort": "Erlebnissen",
+   "versatz": 0.5
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "lang"
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Gleiche"
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "Sofa"
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "schrumpfen"
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Also",
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "Hak"
+  },
+  {
+   "klang": "glitch/hit2",
+   "wort": "Hak",
+   "versatz": 0.3,
+   "pegel": -20
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "neu"
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Abendspaziergang",
+   "versatz": -0.15,
+   "pan": -0.4
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "Weihnachtsmarkt"
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "reicht"
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "rast",
+   "versatz": -0.3,
+   "pan": 0.5
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "bleibt"
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "bleibt",
+   "versatz": 0.05
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "bleibt",
+   "versatz": 0.1
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Stress"
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "Vorfreude"
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "Kommentare",
+   "versatz": -0.3
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "Folg"
+  }
+ ]
+}
