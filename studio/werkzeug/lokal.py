@@ -224,16 +224,21 @@ def qwen(stimme: str, beschreibung: str, text: str, aus: Path, seed: int = 42, s
         else:
             if not ist_mlx():
                 print(f"  Satz {i} von {len(teile)}{f' ({stil})' if stil else ''} …", file=sys.stderr, flush=True)
-            if stil:
-                if stil not in prompts:
-                    prompts[stil] = stil_prompt(modell, stil, ref, ref_text)
-                import torch
-                torch.manual_seed(seed)
-                wavs, sr = modell.generate_voice_clone(text=teil, language="German", voice_clone_prompt=[prompts[stil][0]],
-                                                       max_new_tokens=1200)
-                audio = wavs[0]
-            else:
-                audio, sr = qwen_sprich(modell, art, teil, seed, stimme=stimme, ref=ref, ref_text=ref_text)
+            # Qwen entgleist selten und spricht minutenlang weiter: dann mit anderem Startwert neu (bis zu 3 Versuche)
+            for versuch in range(3):
+                if stil:
+                    if stil not in prompts:
+                        prompts[stil] = stil_prompt(modell, stil, ref, ref_text)
+                    import torch
+                    torch.manual_seed(seed + versuch)
+                    wavs, sr = modell.generate_voice_clone(text=teil, language="German", voice_clone_prompt=[prompts[stil][0]],
+                                                           max_new_tokens=1200)
+                    audio = wavs[0]
+                else:
+                    audio, sr = qwen_sprich(modell, art, teil, seed + versuch, stimme=stimme, ref=ref, ref_text=ref_text)
+                if len(audio) / sr <= max(5.0, len(teil) / 5):  # normal ≈ 13–15 Zeichen/s
+                    break
+                print(f"  Satz {i} ist {len(audio) / sr:.0f} s lang – entgleist, spreche neu …", file=sys.stderr, flush=True)
             audio = sanftes_ende(np.asarray(audio, dtype=np.float32), sr)
             np.savez(f, audio=audio, sr=sr)
         if stil:  # Flüstern leiser, Rufen lauter – bleibt nach der Gesamt-Lautheitsangleichung relativ erhalten
