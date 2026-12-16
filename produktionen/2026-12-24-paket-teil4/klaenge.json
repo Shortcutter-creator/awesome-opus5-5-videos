@@ -1,0 +1,91 @@
+{
+ "bett": {
+  "klang": "musikbett/kalimba_sanft",
+  "wort": "Überraschung",
+  "lautstaerke": 0.2
+ },
+ "cues": [
+  {
+   "klang": "geschichte/drone",
+   "t": 0.0,
+   "pegel": -15,
+   "laenge": 30.71
+  },
+  {
+   "klang": "geschichte/ticken",
+   "t": 0.2,
+   "pegel": -16,
+   "laenge": 4.0
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "reißt",
+   "pegel": -10
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Küchenwecker",
+   "pegel": -18
+  },
+  {
+   "klang": "geschichte/wecker",
+   "wort": "klingelt",
+   "pegel": -12
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "Schlüssel",
+   "pegel": -18
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "steigst",
+   "pegel": -13
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "knarrt",
+   "pegel": -13
+  },
+  {
+   "klang": "knocks/finger",
+   "wort": "passt",
+   "pegel": -16
+  },
+  {
+   "klang": "einzeln/swell_sting",
+   "wort": "auf",
+   "pegel": -15
+  },
+  {
+   "klang": "geschichte/konfetti",
+   "wort": "Überraschung",
+   "pegel": -11
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "Lichterketten",
+   "pegel": -18
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Weihnachtsmütze",
+   "pegel": -17
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "beugt",
+   "pegel": -17
+  },
+  {
+   "klang": "chimes/glock",
+   "wort": "Manchmal",
+   "pegel": -20
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Folg",
+   "pegel": -18
+  }
+ ]
+}

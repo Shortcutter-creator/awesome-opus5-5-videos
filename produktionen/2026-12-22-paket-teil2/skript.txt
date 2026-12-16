@@ -1,0 +1,17 @@
+# Das Paket · Teil 2
+[spannung] Ein Paket, das tickt. Und im Dunkeln flüstert jemand hinter dir. [pause 0.4]
+[spannung] Du drehst dich um. Das Licht springt an.
+[spannung] Vor dir steht Frau Kessler. Zweiter Stock. Die, die immer durch den Türspion schaut.
+[flüstern] Mach es nicht auf. Nicht vor Donnerstag. Versprich es mir.
+[spannung] Woher wissen Sie davon?
+[flüstern] Ich hab gesehen, wer es gebracht hat. Er hatte einen Schlüssel zum Haus. [pause 0.4]
+[spannung] Sie öffnet den Mund. Da donnert es von oben:
+[rufen] Kessler! Sind Sie das da unten?! Es ist Mitternacht!
+[spannung] Herr Brandt. Der Hausmeister. Frau Kessler zuckt zusammen. Und ist weg.
+[spannung] Brandt stapft die Treppe herunter. Er sieht das Paket. Und wird plötzlich blass.
+[rufen] Wo haben Sie das her?!
+[spannung] Bevor du antworten kannst, dreht er sich um. Und geht. [pause 0.6]
+[spannung] Drei Uhr nachts. Es raschelt an deiner Tür. Ein Zettel, unter der Tür durchgeschoben.
+[flüstern] Sie wissen es. Pass auf den Schlüssel auf. [pause 1.0]
+Welcher Schlüssel? Teil drei kommt morgen.
+Folg mir, damit du ihn nicht verpasst!

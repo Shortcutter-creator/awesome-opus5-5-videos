@@ -15,10 +15,10 @@ Formate:
 
 | # | Wunschtermin | Format | Thema | Hook-Idee | Status |
 |---|---|---|---|---|---|
-| S1 | Mo 21.12. A | geschichte | Serie „Das Paket“ Teil 1/4 (Fund, tickt, Stimme im Dunkeln) | „Vor deiner Tür liegt ein Paket. Ohne Absender.“ | vorproduziert am 16.12. (produktionen/2026-12-21-paket-teil1), nicht anfassen |
-| S2 | Di 22.12. A | geschichte | Serie „Das Paket“ Teil 2/4 (Frau Kessler, Hausmeister Brandt, Zettel) | „Ein Paket, das tickt.“ | vorproduziert am 16.12. (produktionen/2026-12-22-paket-teil2), nicht anfassen |
-| S3 | Mi 23.12. A | geschichte | Serie „Das Paket“ Teil 3/4 (Dachboden, Stimmen, Flucht) | „Drei Uhr zwölf. Du liegst wach.“ | vorproduziert am 16.12. (produktionen/2026-12-23-paket-teil3), nicht anfassen |
-| S4 | Do 24.12. A | geschichte | Serie „Das Paket“ Teil 4/4 Finale (Überraschungsfeier auf dem Dachboden) | „Heute ist der Vierundzwanzigste.“ | vorproduziert am 16.12. (produktionen/2026-12-24-paket-teil4), nicht anfassen |
+| S1 | Mo 21.12. A | geschichte | Serie „Das Paket“ Teil 1/4 (Fund, tickt, Stimme im Dunkeln) | „Vor deiner Tür liegt ein Paket. Ohne Absender.“ | vorproduziert + eingeplant am 16.12. (produktionen/2026-12-21-paket-teil1), nicht anfassen |
+| S2 | Di 22.12. A | geschichte | Serie „Das Paket“ Teil 2/4 (Frau Kessler, Hausmeister Brandt, Zettel) | „Ein Paket, das tickt.“ | vorproduziert + eingeplant am 16.12. (produktionen/2026-12-22-paket-teil2), nicht anfassen |
+| S3 | Mi 23.12. A | geschichte | Serie „Das Paket“ Teil 3/4 (Dachboden, Stimmen, Flucht) | „Drei Uhr zwölf. Du liegst wach.“ | vorproduziert + eingeplant am 16.12. (produktionen/2026-12-23-paket-teil3), nicht anfassen |
+| S4 | Do 24.12. A | geschichte | Serie „Das Paket“ Teil 4/4 Finale (Überraschungsfeier auf dem Dachboden) | „Heute ist der Vierundzwanzigste.“ | vorproduziert + eingeplant am 16.12. (produktionen/2026-12-24-paket-teil4), nicht anfassen |
 | 1 | Mo 14.12. A | falle | Supermarkt-Psychologie: warum die Milch ganz hinten steht | „Der Supermarkt hat einen Plan für deinen Einkauf.“ | eingeplant (vorproduziert am 12.12.) |
 | 2 | | kopf | Geschenke: Warum teure Geschenke nicht mehr Freude machen (Flynn & Adams 2009) | „Dein teures Geschenk freut ihn weniger, als du denkst.“ | gepostet 14.12.2026 Slot B (eingeplant 12:00) |
 | 3 | | raetsel | Seerosen-Rätsel (CRT-Frage 3, Frederick 2005) | „Die meisten raten hier falsch. Du auch?“ | gepostet 15.12.2026 Slot A (eingeplant 18:00) |

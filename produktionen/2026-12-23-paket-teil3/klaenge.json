@@ -1,0 +1,115 @@
+{
+ "bett": {
+  "klang": "geschichte/drone",
+  "lautstaerke": 0.24
+ },
+ "cues": [
+  {
+   "klang": "geschichte/ticken",
+   "t": 0.3,
+   "pegel": -17,
+   "laenge": 3.0
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Schritte",
+   "pegel": -12
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Schritte",
+   "pegel": -13,
+   "versatz": 0.4
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "abgeschlossen",
+   "pegel": -15
+  },
+  {
+   "klang": "switches/on",
+   "wort": "Taschenlampe",
+   "pegel": -14
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "knarrt",
+   "n": 1,
+   "pegel": -13
+  },
+  {
+   "klang": "einzeln/swell",
+   "wort": "Licht",
+   "n": 1,
+   "pegel": -18
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Stimmen",
+   "pegel": -15
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "knarrt",
+   "n": 2,
+   "pegel": -10
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Wer",
+   "pegel": -12
+  },
+  {
+   "klang": "geschichte/tuer",
+   "wort": "fliegt",
+   "pegel": -13
+  },
+  {
+   "klang": "einzeln/sweep_hit",
+   "wort": "blendet",
+   "pegel": -15
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "rennst",
+   "pegel": -12
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "rennst",
+   "pegel": -12,
+   "versatz": 0.35
+  },
+  {
+   "klang": "geschichte/tuer",
+   "wort": "zu",
+   "n": 1,
+   "pegel": -11
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "rast",
+   "pegel": -11
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "ruft",
+   "pegel": -11
+  },
+  {
+   "klang": "risers/dark",
+   "wort": "Sie",
+   "pegel": -17
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Morgen",
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Folg",
+   "pegel": -18
+  }
+ ]
+}

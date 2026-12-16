@@ -1,0 +1,19 @@
+# Das Paket · Teil 1 · Marken am Zeilenanfang: [spannung] [flüstern] [rufen] [freude] · [pause s] = gewollte Stille
+[spannung] Vor deiner Tür liegt ein Paket. Ohne Absender.
+[spannung] Niemand hat geklingelt. Es ist einfach da.
+[spannung] Darauf, in krakeliger Schrift:
+[flüstern] {„Nicht vor dem 24. öffnen.“|Nicht vor dem Vierundzwanzigsten öffnen.} [pause 0.5]
+[spannung] Es ist Montag, kurz vor Mitternacht. Das Treppenhaus ist still. Zu still.
+[spannung] Du hebst das Paket hoch. Es ist schwerer, als es aussieht.
+[spannung] Du hältst es ans Ohr. [pause 0.8]
+[flüstern] Es tickt.
+[flüstern] Tick. Tack. Tick. Tack. [pause 0.5]
+[spannung] Klick. Das Licht im Treppenhaus geht aus. [pause 0.6]
+[spannung] Unten knarrt eine Tür. Dann Schritte. Langsam. Sie kommen die Treppe hoch.
+[rufen] Hallo?! Wer ist da?!
+[spannung] Keine Antwort. Nur das Ticken. Und die Schritte. Immer näher. [pause 0.5]
+[spannung] Dein Herz hämmert. Du kannst dich nicht bewegen.
+[spannung] Dann bleiben sie stehen. Direkt hinter dir. [pause 0.6]
+[flüstern] Und eine Stimme flüstert: Du hast es also gefunden. [pause 1.0]
+Wer steht da im Dunkeln? Teil zwei kommt morgen.
+Folg mir, damit du ihn nicht verpasst!

@@ -1,0 +1,102 @@
+{
+ "bett": {
+  "klang": "geschichte/drone",
+  "lautstaerke": 0.24
+ },
+ "cues": [
+  {
+   "klang": "geschichte/ticken",
+   "t": 0.1,
+   "pegel": -16,
+   "laenge": 2.5
+  },
+  {
+   "klang": "whooshes/dark",
+   "wort": "drehst",
+   "pegel": -16
+  },
+  {
+   "klang": "switches/on",
+   "wort": "Licht",
+   "pegel": -12
+  },
+  {
+   "klang": "chimes/glock",
+   "wort": "Kessler",
+   "n": 1,
+   "pegel": -22
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Mach",
+   "pegel": -16
+  },
+  {
+   "klang": "einzeln/sub_sink",
+   "wort": "Schlüssel",
+   "n": 1,
+   "pegel": -16
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "donnert",
+   "pegel": -13
+  },
+  {
+   "klang": "geschichte/tuer",
+   "wort": "weg",
+   "pegel": -15
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "stapft",
+   "pegel": -12
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "sieht",
+   "pegel": -12
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "blass",
+   "pegel": -14
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Wo",
+   "pegel": -13
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "geht",
+   "pegel": -13
+  },
+  {
+   "klang": "risers/tension",
+   "wort": "Drei",
+   "pegel": -19
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "raschelt",
+   "pegel": -11
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "Sie",
+   "n": 1,
+   "pegel": -12
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Welcher",
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Folg",
+   "pegel": -18
+  }
+ ]
+}

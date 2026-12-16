@@ -1,0 +1,110 @@
+{
+ "bett": {
+  "klang": "geschichte/drone",
+  "lautstaerke": 0.24
+ },
+ "cues": [
+  {
+   "klang": "impacts/deep",
+   "wort": "Absender",
+   "pegel": -15
+  },
+  {
+   "klang": "einzeln/sub_sink",
+   "wort": "Nicht",
+   "n": 1,
+   "pegel": -16
+  },
+  {
+   "klang": "geschichte/ticken",
+   "wort": "tickt",
+   "pegel": -13,
+   "laenge": 3.6
+  },
+  {
+   "klang": "switches/off",
+   "wort": "Klick",
+   "pegel": -12
+  },
+  {
+   "klang": "einzeln/air_fall",
+   "wort": "aus",
+   "n": 1,
+   "pegel": -17
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "knarrt",
+   "pegel": -13
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Schritte",
+   "n": 1,
+   "pegel": -13
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Langsam",
+   "pegel": -12
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "hoch",
+   "n": 2,
+   "pegel": -12
+  },
+  {
+   "klang": "geschichte/ticken",
+   "wort": "Ticken",
+   "pegel": -18,
+   "laenge": 2.0
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Schritte",
+   "n": 2,
+   "pegel": -11
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "näher",
+   "pegel": -11
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "Herz",
+   "pegel": -12
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "hämmert",
+   "pegel": -12
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "bewegen",
+   "pegel": -12
+  },
+  {
+   "klang": "risers/dark",
+   "wort": "stehen",
+   "pegel": -17
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Stimme",
+   "pegel": -15
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Wer",
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Folg",
+   "pegel": -18
+  }
+ ]
+}

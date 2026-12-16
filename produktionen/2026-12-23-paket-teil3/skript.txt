@@ -1,0 +1,17 @@
+# Das Paket · Teil 3
+[spannung] Drei Uhr zwölf. Du liegst wach. Auf dem Küchentisch tickt das Paket.
+[spannung] Dann hörst du es. Über dir. Schritte. [pause 0.4]
+[flüstern] Aber über dir ist nur der Dachboden. Und der ist seit Jahren abgeschlossen.
+[spannung] Handy an, Taschenlampe an. Barfuß ins Treppenhaus.
+[spannung] Stufe für Stufe. Die vorletzte knarrt.
+[spannung] Die Dachbodentür. Ein neues Schloss. Und unter der Tür: Licht.
+[flüstern] Stimmen. Du legst dein Ohr ans Holz.
+[flüstern] Nur noch ein Tag. Er darf auf keinen Fall etwas merken. [pause 0.4]
+[spannung] Das ist Brandt. Und Frau Kessler. Und noch jemand.
+[spannung] Du machst einen Schritt zurück. Die Stufe knarrt.
+[rufen] Wer ist da?! Stehen bleiben!
+[spannung] Die Tür fliegt auf. Licht blendet dich. Du rennst.
+[spannung] Tür zu. Dein Herz rast. Und dann ruft jemand durch die Tür deinen Namen. [pause 0.8]
+[flüstern] Sie wissen, wer du bist. [pause 0.8]
+Morgen ist der Vierundzwanzigste. Morgen öffnest du das Paket.
+Folg mir, damit du das Ende nicht verpasst!

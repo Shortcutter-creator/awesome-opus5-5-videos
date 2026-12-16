@@ -1,0 +1,15 @@
+# Das Paket · Teil 4 (Finale)
+[spannung] Heute ist der Vierundzwanzigste. Achtzehn Uhr. Das Paket liegt vor dir.
+[spannung] Drei Tage hat es getickt. Jetzt reißt du das Papier auf. [pause 0.5]
+[spannung] Drinnen: ein alter Küchenwecker. Gestellt auf achtzehn Uhr. [pause 0.3]
+[rufen] Und er klingelt! Genau jetzt!
+[spannung] Darunter liegt ein Schlüssel. Auf dem Anhänger steht: Dachboden.
+[flüstern] Du steigst die Treppe hoch. Die vorletzte Stufe knarrt. Wie gestern Nacht.
+[spannung] Der Schlüssel passt. Du drückst die Tür auf. [pause 0.6]
+[freude] Überraschung! Frohe Weihnachten!
+[spannung] Lichterketten. Ein langer Tisch. Und das ganze Haus ist da. Sogar Brandt. Mit Weihnachtsmütze.
+[freude] Du bist neu hier. Und an Weihnachten bleibt bei uns keiner allein!
+[spannung] Frau Kessler beugt sich zu dir.
+[flüstern] Ich hab doch gesagt: Nicht vor dem Vierundzwanzigsten. [pause 0.6]
+Manchmal ist das unheimlichste Geräusch nur jemand, der dich überraschen will.
+[freude] Frohe Weihnachten! Folg mir für die nächste Geschichte!
