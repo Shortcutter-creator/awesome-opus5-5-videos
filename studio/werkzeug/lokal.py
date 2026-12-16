@@ -171,8 +171,24 @@ def eigene_referenz(beschreibung: str, seed: int) -> Path:
     return ref
 
 
-def qwen(stimme: str, beschreibung: str, text: str, aus: Path, seed: int = 42) -> None:
-    """Qwen3-TTS: mitgelieferte Stimme (Klon), eigene Stimme aus Beschreibung (Klon) oder eingebauter Sprecher."""
+STILE = KLON / "stile"
+
+
+def stil_prompt(modell, stil: str, ref: Path, ref_text: str):
+    """Sprechstil (skript.txt-Marke [flüstern] usw.): Betonung aus der Stil-Referenz, Klangfarbe aus der Stimm-Referenz."""
+    from qwen_tts.inference.qwen3_tts_model import VoiceClonePromptItem
+    info = json.loads((STILE / "stile.json").read_text(encoding="utf-8"))[stil]
+    st = modell.create_voice_clone_prompt(ref_audio=str(STILE / info["datei"]), ref_text=info["ref_text"])[0]
+    if info.get("nur_ref"):  # Referenz ist schon die Stimme selbst (z. B. Max entstimmt)
+        return st, info
+    eigen = modell.create_voice_clone_prompt(ref_audio=str(ref), ref_text=ref_text)[0]
+    return VoiceClonePromptItem(ref_code=st.ref_code, ref_spk_embedding=eigen.ref_spk_embedding, x_vector_only_mode=False,
+                                icl_mode=True, ref_text=st.ref_text), info
+
+
+def qwen(stimme: str, beschreibung: str, text: str, aus: Path, seed: int = 42, stile: list | None = None) -> None:
+    """Qwen3-TTS: mitgelieferte Stimme (Klon), eigene Stimme aus Beschreibung (Klon) oder eingebauter Sprecher.
+    stile = [[Zeilentext, Stil], …] aus den skript.txt-Marken; Stil "" = normal."""
     import numpy as np
     stimme = (stimme or "").lower()
     klone = klon_stimmen()
@@ -185,29 +201,44 @@ def qwen(stimme: str, beschreibung: str, text: str, aus: Path, seed: int = 42) -
     else:
         raise SystemExit(f"Stimme „{stimme}“ gibt es nicht. Möglich: {', '.join(klone)} – oder eine eigene Beschreibung.")
     import hashlib
-    teile = saetze(text) if art == "base" else abschnitte(text)
+    if stile and art == "base" and not ist_mlx():
+        teile = [(t, stil if stil != "normal" else "") for zeile, stil in stile for t in saetze(zeile)]
+    else:  # shortcut: Sprechstile nur mit PyTorch-Klon; auf Mac (mlx) klingt alles normal
+        teile = [(t, "") for t in (saetze(text) if art == "base" else abschnitte(text))]
     # Satz-Zwischenspeicher: Wird nur ein Satz geändert, spricht Qwen nur diesen neu (auf Windows-CPU spart das
     # Minuten). So muss niemand Tonstücke von Hand zusammensetzen – dabei ging an Nahtstellen die Pause verloren.
     speicher = aus.parent / "saetze"
     speicher.mkdir(parents=True, exist_ok=True)
     kennung = f"{art}|{stimme}|{beschreibung}|{seed}|"
-    datei = lambda teil: speicher / f"{hashlib.sha1((kennung + teil).encode('utf-8')).hexdigest()[:16]}.npz"
-    fehlen = [t for t in teile if not datei(t).exists()]
+    datei = lambda teil, stil="": speicher / f"{hashlib.sha1((kennung + (stil and stil + '|') + teil).encode('utf-8')).hexdigest()[:16]}.npz"
+    fehlen = [t for t in teile if not datei(*t).exists()]
     if len(fehlen) < len(teile):
         print(f"  {len(teile) - len(fehlen)} von {len(teile)} Sätzen unverändert (aus dem Zwischenspeicher)", file=sys.stderr, flush=True)
     modell = qwen_modell(art) if fehlen else None
-    stuecke, sr = [], 24000
-    for i, teil in enumerate(teile, 1):
-        f = datei(teil)
+    stuecke, sr, prompts = [], 24000, {}
+    for i, (teil, stil) in enumerate(teile, 1):
+        f = datei(teil, stil)
         if f.exists():
             with np.load(f) as z:
                 audio, sr = z["audio"], int(z["sr"])
         else:
             if not ist_mlx():
-                print(f"  Satz {i} von {len(teile)} …", file=sys.stderr, flush=True)
-            audio, sr = qwen_sprich(modell, art, teil, seed, stimme=stimme, ref=ref, ref_text=ref_text)
+                print(f"  Satz {i} von {len(teile)}{f' ({stil})' if stil else ''} …", file=sys.stderr, flush=True)
+            if stil:
+                if stil not in prompts:
+                    prompts[stil] = stil_prompt(modell, stil, ref, ref_text)
+                import torch
+                torch.manual_seed(seed)
+                wavs, sr = modell.generate_voice_clone(text=teil, language="German", voice_clone_prompt=[prompts[stil][0]],
+                                                       max_new_tokens=1200)
+                audio = wavs[0]
+            else:
+                audio, sr = qwen_sprich(modell, art, teil, seed, stimme=stimme, ref=ref, ref_text=ref_text)
             audio = sanftes_ende(np.asarray(audio, dtype=np.float32), sr)
             np.savez(f, audio=audio, sr=sr)
+        if stil:  # Flüstern leiser, Rufen lauter – bleibt nach der Gesamt-Lautheitsangleichung relativ erhalten
+            pegel = json.loads((STILE / "stile.json").read_text(encoding="utf-8"))[stil].get("pegel_db", 0)
+            audio = np.clip(audio * 10 ** (pegel / 20), -1, 1)
         stuecke += [audio, np.zeros(int(0.3 * sr), dtype=np.float32)]
     schreibe_wav([ohne_anfangsstille(np.concatenate(stuecke), sr)], sr, aus)
 
@@ -236,7 +267,8 @@ def sprechen(a: argparse.Namespace) -> None:
     if a.anbieter == "piper":
         piper(a.stimme, text, Path(a.aus))
     elif a.anbieter == "qwen":
-        qwen(a.stimme or "", a.beschreibung or "", text, Path(a.aus), a.seed)
+        stile = json.loads(Path(a.stile).read_text(encoding="utf-8")) if a.stile else None
+        qwen(a.stimme or "", a.beschreibung or "", text, Path(a.aus), a.seed, stile)
     else:
         raise SystemExit(f"Lokaler Anbieter „{a.anbieter}“ ist unbekannt.")
 
@@ -262,6 +294,7 @@ def main() -> None:
     s.add_argument("--stimme", default="")
     s.add_argument("--beschreibung", default="")
     s.add_argument("--seed", type=int, default=42)
+    s.add_argument("--stile", default="")
     s.add_argument("--text", required=True)
     s.add_argument("--aus", required=True)
     r = sub.add_parser("ausrichten")

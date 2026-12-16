@@ -6789,6 +6789,132 @@
     "tape"
    ],
    "beschreibung_en": "tape stop"
+  },
+  {
+   "id": "geschichte/schritt",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/schritt.wav",
+   "dauer": 1.75,
+   "spitze_s": 0.002,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "schritt"
+   ],
+   "beschreibung_en": "dumpfer Schritt auf Holztreppe"
+  },
+  {
+   "id": "geschichte/knarren",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/knarren.wav",
+   "dauer": 2.3,
+   "spitze_s": 0.431,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "knarren"
+   ],
+   "beschreibung_en": "knarrende Holzstufe oder Tür"
+  },
+  {
+   "id": "geschichte/ticken",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/ticken.wav",
+   "dauer": 6.6,
+   "spitze_s": 4.001,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "ticken"
+   ],
+   "beschreibung_en": "Uhr tickt, 6 s (mit laenge kürzen)"
+  },
+  {
+   "id": "geschichte/herzschlag",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/herzschlag.wav",
+   "dauer": 0.9,
+   "spitze_s": 0.006,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "herzschlag"
+   ],
+   "beschreibung_en": "ein Herzschlag (lub-dub)"
+  },
+  {
+   "id": "geschichte/wecker",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/wecker.wav",
+   "dauer": 3.2,
+   "spitze_s": 0.515,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "wecker"
+   ],
+   "beschreibung_en": "Weckerklingeln 2,4 s"
+  },
+  {
+   "id": "geschichte/tuer",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/tuer.wav",
+   "dauer": 2.3,
+   "spitze_s": 0.012,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "tuer"
+   ],
+   "beschreibung_en": "Tür knallt zu, mit Hall"
+  },
+  {
+   "id": "geschichte/rascheln",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/rascheln.wav",
+   "dauer": 0.9,
+   "spitze_s": 0.615,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "rascheln"
+   ],
+   "beschreibung_en": "Papier raschelt, Zettel unter der Tür"
+  },
+  {
+   "id": "geschichte/konfetti",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/konfetti.wav",
+   "dauer": 1.2,
+   "spitze_s": 0.003,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "konfetti"
+   ],
+   "beschreibung_en": "Partyknaller mit Funkeln"
+  },
+  {
+   "id": "geschichte/drone",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/drone.mp3",
+   "dauer": 80.0,
+   "spitze_s": 22.45,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "drone"
+   ],
+   "beschreibung_en": "düsterer Spannungsteppich 80 s, als bett nutzbar"
   }
  ]
 }

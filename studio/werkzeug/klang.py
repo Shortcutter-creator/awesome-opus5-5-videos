@@ -40,7 +40,7 @@ DECKEL = -11.0  # dBFS: kein Effekt lauter, Stimme bleibt vorne
 STANDARD_PEGEL = {"Whoosh & Wischer": -17, "Riser & Spannung": -21, "Fall & Bass": -18, "Einschlag & Hit": -13,
                   "Pop & Erscheinen": -20, "Klick & Tick": -23, "Tippen & Klopfen": -21, "Tastatur": -24,
                   "Töne & Glocken": -20, "Glanz & Sting": -21, "Zip & Bewegung": -22, "Glitch & Digital": -21,
-                  "Kamera": -20}
+                  "Kamera": -20, "Geschichte": -17}
 NOTEN = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11, "H": 11}
 
 

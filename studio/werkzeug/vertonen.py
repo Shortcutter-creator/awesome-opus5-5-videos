@@ -13,6 +13,8 @@ Ablauf: skript.txt → Sprechtext ({Anzeige|Sprechform} → Sprechform) → Stim
 Ein unveränderter Text wird nicht erneut bezahlt: roh.mp3 wird wiederverwendet.
 Gewollte Stille (z. B. Mitraten mit 3-2-1): ans Zeilenende „[pause 1.6]“ schreiben. Die Stille wird nach dieser Zeile
 eingefügt und von pausen.py nicht gekürzt.
+Sprechstil je Zeile (nur Qwen-Klon): an den Zeilenanfang „[flüstern]“, „[rufen]“, „[spannung]“ oder „[freude]“ schreiben.
+Die Betonung kommt aus stimmen/klon/stile/, die Stimme bleibt dieselbe. Ohne Marke spricht die Stimme normal.
 """
 from __future__ import annotations
 
@@ -49,6 +51,19 @@ def pausen_wunsch(zeilen: list[str]) -> tuple[list[str], dict[int, float]]:
             z = z[: m.start()].rstrip()
         sauber.append(z)
     return sauber, wunsch
+
+
+STIL = re.compile(r"^\[(flüstern|fluestern|rufen|spannung|freude|normal)\]\s*", re.I)
+
+
+def stil_wunsch(zeilen: list[str]) -> tuple[list[str], list[str]]:
+    """Trennt „[flüstern]“, „[rufen]“, „[spannung]“, „[freude]“, „[normal]“ vom Zeilenanfang ab → (Zeilen, Stil je Zeile)."""
+    sauber, stile = [], []
+    for z in zeilen:
+        m = STIL.match(z)
+        stile.append(m.group(1).lower().replace("fluestern", "flüstern") if m else "")
+        sauber.append(z[m.end():] if m else z)
+    return sauber, stile
 
 
 def skript_zeilen(ordner: Path) -> list[str]:
@@ -208,7 +223,7 @@ def kennung(stimme: dict) -> str:
     return stimme.get("voice_id", "")
 
 
-def lokal_sprechen(text: str, stimme: dict, rohdir: Path) -> tuple[Path, dict]:
+def lokal_sprechen(text: str, stimme: dict, rohdir: Path, stile: list | None = None) -> tuple[Path, dict]:
     """Kostenlose lokale Stimme (Piper) + Wortzeiten per faster-whisper → (wav, alignment wie bei ElevenLabs)."""
     txt = rohdir / "sprechtext.txt"
     txt.write_text(text, encoding="utf-8")
@@ -219,6 +234,10 @@ def lokal_sprechen(text: str, stimme: dict, rohdir: Path) -> tuple[Path, dict]:
                                            if stimme.get("anbieter") == "qwen" else ""), flush=True)
     beschreibung = stimme.get("beschreibung") if stimme.get("anbieter") == "qwen" else None
     zusatz = ["--beschreibung", beschreibung, "--seed", str(int(stimme.get("seed", 42)))] if beschreibung else []
+    if stile:
+        sj = rohdir / "stile.json"
+        sj.write_text(json.dumps(stile, ensure_ascii=False), encoding="utf-8")
+        zusatz += ["--stile", str(sj)]
     lokal("sprechen", "--anbieter", stimme.get("anbieter", "piper"), "--stimme", stimme.get("voice_id") or "", *zusatz,
           "--text", str(txt), "--aus", str(roh))
     print("Erkenne Wortzeiten (faster-whisper, lokal) …", flush=True)
@@ -301,8 +320,10 @@ def main() -> None:
     if not 0.8 <= tempo <= hoch:
         raise SystemExit(f"theme.json → stimme.tempo muss zwischen 0,8 und {hoch} liegen.")
 
-    zeilen, wunsch = pausen_wunsch(skript_zeilen(ordner))
+    zeilen, stil_je_zeile = stil_wunsch(skript_zeilen(ordner))
+    zeilen, wunsch = pausen_wunsch(zeilen)
     text, teile = zerlege(zeilen)
+    stile = [[zerlege([z])[0], s] for z, s in zip(zeilen, stil_je_zeile)] if any(stil_je_zeile) else None
     rohdir = ordner / "stimme"
     rohdir.mkdir(exist_ok=True)
     roh = rohdir / ("roh.mp3" if anbieter == "elevenlabs" else "roh.wav")
@@ -310,7 +331,8 @@ def main() -> None:
     meta = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.exists() else {}
     gleich = (roh.exists() and meta.get("text") == text and meta.get("voice_id") == kennung(stimme)
               and meta.get("anbieter", "elevenlabs") == anbieter
-              and meta.get("einstellungen") == [stimme.get("stability"), stimme.get("similarity_boost"), tempo])
+              and meta.get("einstellungen") == [stimme.get("stability"), stimme.get("similarity_boost"), tempo]
+              and meta.get("stile") == stile)
 
     if test:
         antwort = json.loads(Path(test).read_text(encoding="utf-8"))
@@ -320,8 +342,8 @@ def main() -> None:
     elif gleich and "--neu" not in sys.argv:
         print(f"Text und Stimme unverändert: nutze vorhandene Aufnahme ({rel(roh)}).")
     elif anbieter != "elevenlabs":
-        roh, ausrichtung = lokal_sprechen(text, stimme, rohdir)
-        meta = {"text": text, "voice_id": kennung(stimme), "anbieter": anbieter, "modell": anbieter,
+        roh, ausrichtung = lokal_sprechen(text, stimme, rohdir, stile)
+        meta = {"text": text, "voice_id": kennung(stimme), "anbieter": anbieter, "modell": anbieter, "stile": stile,
                 "einstellungen": [stimme.get("stability"), stimme.get("similarity_boost"), tempo], "alignment": ausrichtung}
     else:
         print(f"Vertone {len(text)} Zeichen mit {stimme.get('voice_name') or stimme['voice_id']} "

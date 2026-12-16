@@ -12,7 +12,7 @@ export const SEE = { y: 830, rx: 440, ry: 250 };
 const INK = C.ink;
 const st = { stroke: INK, strokeWidth: 7, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 
-export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "leer";
+export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "treppenhaus" | "dachtuer" | "dachboden" | "leer";
 
 const Fenster: React.FC<{ x: number; y: number; w: number; h: number; nacht?: boolean }> = ({ x, y, w, h, nacht }) => (
   <g>
@@ -109,6 +109,28 @@ export const Kulisse: React.FC<{ name: KulissenName; t?: number }> = ({ name, t 
         <ellipse cx={540} cy={SEE.y} rx={SEE.rx} ry={SEE.ry} fill="#4fb3e8" {...st} />
         <path d={`M${540 - 250} ${SEE.y - 60} q 40 -14 80 0 M${540 + 120} ${SEE.y + 90} q 40 -14 80 0`} stroke="#bfe9ff" strokeWidth={6} fill="none" strokeLinecap="round" />
         <path d={`M0 ${BODEN - 20} L 1080 ${BODEN - 20}`} stroke="#5fae5a" strokeWidth={6} /></g>;
+    case "treppenhaus":
+      return <g>{wand("#d9d0bd", "#8a7560")}<rect x={0} y={880} width={1080} height={380} fill="#b9ad95" /><path d="M0 880 L 1080 880" stroke={INK} strokeWidth={6} />
+        <rect x={80} y={520} width={330} height={740} rx={10} fill="#7a4e2d" {...st} /><rect x={120} y={570} width={250} height={300} rx={8} fill="#8c5b36" {...st} strokeWidth={5} /><rect x={120} y={910} width={250} height={300} rx={8} fill="#8c5b36" {...st} strokeWidth={5} />
+        <circle cx={245} cy={640} r={14} fill="#ffd23f" {...st} strokeWidth={4} /><circle cx={360} cy={900} r={18} fill="#d9c28a" {...st} strokeWidth={5} />
+        <text x={245} y={790} textAnchor="middle" fontSize={64} fontWeight={900} fill="#d9c28a" fontFamily={HEAD}>3</text>
+        <rect x={60} y={1255} width={370} height={30} rx={6} fill="#6b3f6b" {...st} strokeWidth={5} /><rect x={460} y={700} width={40} height={64} rx={6} fill="#fff" {...st} strokeWidth={5} /><circle cx={480} cy={732} r={7} fill="#ff8a3d" />
+        {Array.from({ length: 7 }, (_, i) => <path key={i} d={`M${560 + i * 75} ${1260 - i * 80} L ${635 + i * 75} ${1260 - i * 80} L ${635 + i * 75} ${1180 - i * 80}`} fill="none" stroke={INK} strokeWidth={7} />)}
+        <path d="M560 1260 L 1080 705 L 1080 1260 Z" fill="#a08566" opacity={0.6} />
+        <path d="M600 1060 L 1080 545" stroke="#5a3b22" strokeWidth={18} strokeLinecap="round" />{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${640 + i * 100} ${1018 - i * 107} L ${640 + i * 100} ${1160 - i * 107}`} stroke={INK} strokeWidth={6} />)}
+        <path d="M540 0 L 540 150" stroke={INK} strokeWidth={6} /><path d="M470 150 L 610 150 L 580 220 L 500 220 Z" fill="#f2e6c9" {...st} /></g>;
+    case "dachtuer":
+      return <g><rect x={0} y={0} width={1080} height={1920} fill="#bda98a" /><path d="M0 0 L 300 380 L 780 380 L 1080 0 Z" fill="#9c8467" {...st} />
+        <rect x={360} y={560} width={360} height={700} fill="#6e4528" {...st} />{[0, 1, 2, 3].map((i) => <path key={i} d={`M${360 + i * 90} 560 L ${360 + i * 90} 1260`} stroke={INK} strokeWidth={5} opacity={0.6} />)}
+        <path d="M360 760 L 720 760 M 360 1060 L 720 1060" stroke={INK} strokeWidth={7} /><rect x={612} y={880} width={64} height={70} rx={12} fill="#c9d3dc" {...st} strokeWidth={5} /><path d="M622 880 Q 644 836 666 880" fill="none" stroke="#c9d3dc" strokeWidth={12} /><path d="M622 880 Q 644 836 666 880" fill="none" stroke={INK} strokeWidth={4} />
+        {Array.from({ length: 4 }, (_, i) => <rect key={i} x={250 - i * 40} y={1260 + i * 120} width={580 + i * 80} height={120} fill={i % 2 ? "#8a6e50" : "#9a7c5b"} {...st} />)}</g>;
+    case "dachboden":
+      return <g><rect x={0} y={0} width={1080} height={BODEN} fill="#a88c6c" /><path d="M540 40 L -100 900 M 540 40 L 1180 900" stroke="#5a3b22" strokeWidth={46} />
+        <path d="M540 40 L -100 900 M 540 40 L 1180 900" stroke={INK} strokeWidth={6} opacity={0.5} /><path d="M140 560 L 940 560" stroke="#5a3b22" strokeWidth={30} />
+        <circle cx={540} cy={330} r={90} fill="#2a2f5c" {...st} /><circle cx={565} cy={305} r={28} fill="#fff4c2" /><path d="M450 330 L 630 330 M 540 240 L 540 420" stroke={INK} strokeWidth={8} />
+        <rect x={0} y={BODEN - 20} width={1080} height={700} fill="#7d5d40" />{Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${i * 135 - 60} 1920 L ${540 + (i - 4) * 70} ${BODEN - 20}`} stroke="rgba(0,0,0,0.18)" strokeWidth={5} />)}
+        <path d={`M0 ${BODEN - 20} L 1080 ${BODEN - 20}`} stroke={INK} strokeWidth={8} />
+        <rect x={40} y={1080} width={180} height={180} fill="#c99a6b" {...st} /><rect x={70} y={960} width={130} height={120} fill="#d9b088" {...st} /><rect x={880} y={1100} width={170} height={160} fill="#c99a6b" {...st} /></g>;
     default:
       return <g>{wand(C.paper, "#f0e2bf")}</g>;
   }
@@ -219,3 +241,95 @@ export const Seerosen: React.FC<{ anteil: number; t?: number; bluete?: boolean }
     </g>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Geschichten: Dunkelheit, Paket, Wecker, Schlüssel, Lichterkette, Festtafel, Mütze
+// ---------------------------------------------------------------------------
+/** Nacht über der ganzen Szene (ins svg NACH den Figuren). staerke 0..1; licht = heller Kreis (Taschenlampe, Lampe). */
+export const Dunkel: React.FC<{ staerke: number; licht?: { x: number; y: number; r: number }[]; id?: string; farbe?: string }> = ({ staerke, licht = [], id = "dunkel", farbe = "#070b1c" }) => {
+  if (staerke <= 0.001) return null;
+  return (
+    <g>
+      <defs>
+        <radialGradient id={`${id}-g`}><stop offset="0%" stopColor="#000" /><stop offset="55%" stopColor="#000" stopOpacity={0.85} /><stop offset="100%" stopColor="#000" stopOpacity={0} /></radialGradient>
+        <mask id={`${id}-m`}><rect x={-200} y={-200} width={1480} height={2320} fill="#fff" />{licht.map((l, i) => <circle key={i} cx={l.x} cy={l.y} r={l.r} fill={`url(#${id}-g)`} />)}</mask>
+      </defs>
+      <rect x={-200} y={-200} width={1480} height={2320} fill={farbe} opacity={staerke} mask={`url(#${id}-m)`} />
+    </g>
+  );
+};
+
+/** Paket mit Zettel „NICHT VOR DEM 24. ÖFFNEN“. wackel = Ausschlag in Grad (z. B. beim Ticken). */
+export const Paket: React.FC<{ s?: number; wackel?: number; offen?: number }> = ({ s = 1, wackel = 0, offen = 0 }) => (
+  <g transform={`scale(${s}) rotate(${wackel})`}>
+    <rect x={-110} y={-90} width={220} height={170} rx={6} fill="#c9925a" {...st} />
+    <path d={`M-110 -90 L ${-110 - 40 * offen} ${-150 * offen - 90 * (1 - offen)} M 110 -90 L ${110 + 40 * offen} ${-150 * offen - 90 * (1 - offen)}`} stroke={INK} strokeWidth={7} />
+    {offen < 0.5 && <rect x={-110} y={-100} width={220} height={26} fill="#b07a44" {...st} strokeWidth={5} />}
+    <path d="M-16 -100 L -16 80 M 16 -100 L 16 80" stroke="#e8d1a8" strokeWidth={8} opacity={0.9} />
+    <g transform="rotate(-6)"><rect x={-88} y={-48} width={176} height={92} rx={4} fill="#fff8e6" {...st} strokeWidth={5} />
+      <text x={0} y={-14} textAnchor="middle" fontSize={24} fontWeight={900} fill={C.red} fontFamily={HEAD}>NICHT VOR</text>
+      <text x={0} y={18} textAnchor="middle" fontSize={26} fontWeight={900} fill={C.red} fontFamily={HEAD}>DEM 24.</text>
+      <text x={0} y={40} textAnchor="middle" fontSize={20} fontWeight={900} fill={INK} fontFamily={HEAD}>ÖFFNEN!</text></g>
+  </g>
+);
+
+/** Alter Küchenwecker; klingelt = 0..1 lässt ihn zittern. */
+export const Wecker: React.FC<{ t: number; klingelt?: number; s?: number }> = ({ t, klingelt = 0, s = 1 }) => {
+  const z = klingelt * Math.sin(t * 60) * 7;
+  return (
+    <g transform={`scale(${s}) rotate(${z})`}>
+      {[-1, 1].map((sd) => <circle key={sd} cx={sd * 62} cy={-92} r={34} fill="#ffd23f" {...st} />)}
+      <circle cx={0} cy={0} r={100} fill={C.red} {...st} /><circle cx={0} cy={0} r={78} fill="#fff8e6" {...st} strokeWidth={5} />
+      {Array.from({ length: 12 }, (_, i) => <path key={i} d={`M${Math.sin((i * Math.PI) / 6) * 62} ${-Math.cos((i * Math.PI) / 6) * 62} L ${Math.sin((i * Math.PI) / 6) * 70} ${-Math.cos((i * Math.PI) / 6) * 70}`} stroke={INK} strokeWidth={5} />)}
+      <path d="M0 0 L 0 -52 M 0 0 L 0 46" stroke={INK} strokeWidth={8} /><circle r={8} fill={INK} />
+      <path d="M-60 86 L -78 120 M 60 86 L 78 120" stroke={INK} strokeWidth={10} />
+      {klingelt > 0.1 && [-1, 1].map((sd) => <path key={sd} d={`M${sd * 120} -110 q ${sd * 20} 30 0 60 M ${sd * 145} -125 q ${sd * 28} 45 0 90`} stroke={C.yellow} strokeWidth={8} fill="none" opacity={0.5 + 0.5 * Math.abs(Math.sin(t * 20))} />)}
+    </g>
+  );
+};
+
+/** Schlüssel mit Anhänger. */
+export const Schluessel: React.FC<{ s?: number; text?: string }> = ({ s = 1, text = "DACHBODEN" }) => (
+  <g transform={`scale(${s}) rotate(-20)`}>
+    <circle cx={-70} cy={0} r={34} fill="#d9b44a" {...st} /><circle cx={-70} cy={0} r={12} fill="#1b1b1b" />
+    <path d="M-36 0 L 80 0 M 50 0 L 50 26 M 70 0 L 70 20" stroke="#d9b44a" strokeWidth={16} /><path d="M-36 0 L 80 0 M 50 0 L 50 26 M 70 0 L 70 20" stroke={INK} strokeWidth={4} fill="none" />
+    <path d="M-90 30 L -110 90" stroke={INK} strokeWidth={4} />
+    <g transform="translate(-120 140) rotate(24)"><rect x={-90} y={-40} width={180} height={70} rx={10} fill="#fff8e6" {...st} strokeWidth={5} />
+      <text x={0} y={8} textAnchor="middle" fontSize={26} fontWeight={900} fill={INK} fontFamily={HEAD}>{text}</text></g>
+  </g>
+);
+
+/** Lichterkette quer durchs Bild; an = 0..1 (Glühbirnen gehen nacheinander an). */
+export const Lichterkette: React.FC<{ t: number; y?: number; an?: number; durchhang?: number }> = ({ t, y = 520, an = 1, durchhang = 120 }) => {
+  const farben = [C.red, C.yellow, C.green, "#7fd3ff", "#ff9ec4"];
+  const pkt = (k: number) => ({ x: -40 + k * 1160, y: y + Math.sin(k * Math.PI) * durchhang });
+  return (
+    <g>
+      <path d={`M-40 ${y} Q 540 ${y + durchhang * 2} 1120 ${y}`} stroke={INK} strokeWidth={5} fill="none" />
+      {Array.from({ length: 15 }, (_, i) => {
+        const k = (i + 0.5) / 15, p = pkt(k), leuchtet = an * 15 > i;
+        const f = farben[i % farben.length];
+        return <g key={i}>{leuchtet && <circle cx={p.x} cy={p.y + 22} r={34} fill={f} opacity={0.25 + 0.15 * Math.sin(t * 4 + i)} />}
+          <ellipse cx={p.x} cy={p.y + 22} rx={13} ry={19} fill={leuchtet ? f : "#777"} stroke={INK} strokeWidth={4} /></g>;
+      })}
+    </g>
+  );
+};
+
+/** Lange Festtafel mit Tischdecke, Kerzen und Tellern; y = Tischkante. */
+export const Festtafel: React.FC<{ t: number; y?: number }> = ({ t, y = 1060 }) => (
+  <g>
+    <path d={`M60 ${y} L 1020 ${y} L 1060 ${y + 150} L 20 ${y + 150} Z`} fill="#fff" {...st} /><path d={`M20 ${y + 150} L 1060 ${y + 150}`} stroke={C.red} strokeWidth={16} />
+    {[200, 420, 660, 880].map((x, i) => <ellipse key={x} cx={x} cy={y + 60} rx={70} ry={22} fill="#f2f2f2" {...st} strokeWidth={4} />)}
+    {[310, 770].map((x) => <g key={x}><rect x={x - 12} y={y - 90} width={24} height={90} fill="#fff" {...st} strokeWidth={4} />
+      <path d={`M${x} ${y - 90} q -12 -22 0 -44 q 12 22 0 44`} fill="#ffd23f" stroke={INK} strokeWidth={3} transform={`rotate(${Math.sin(t * 7 + x) * 6} ${x} ${y - 90})`} /></g>)}
+  </g>
+);
+
+/** Weihnachtsmütze, x/y = Mitte der Krempe. Für eine Figur bei (fx, fy, s): x = fx, y = fy - 655·s. */
+export const Muetze: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <path d="M-110 0 Q -60 -170 40 -190 Q 120 -170 150 -60" fill={C.red} {...st} /><circle cx={150} cy={-50} r={30} fill="#fff" {...st} strokeWidth={5} />
+    <rect x={-125} y={-30} width={250} height={56} rx={28} fill="#fff" {...st} />
+  </g>
+);

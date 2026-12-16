@@ -1,0 +1,24 @@
+{
+ "_hinweis": "Sprechstile für skript.txt-Marken [flüstern] [rufen] [spannung] [freude]. Stil (Betonung) kommt aus der Referenz, die Stimme bleibt Max (Sprecher-Embedding aus max.wav). rufen/spannung/freude: per Qwen3 VoiceDesign 1.7B erzeugt; max_fluestern.wav: max.wav per werkzeug/fluestern.py (LPC) entstimmt.",
+ "rufen": {
+  "datei": "rufen.wav",
+  "ref_text": "Wer ist da?! Komm sofort raus! Ich sehe dich! Bleib stehen!",
+  "pegel_db": 2.5
+ },
+ "spannung": {
+  "datei": "spannung.wav",
+  "ref_text": "Das Licht im Treppenhaus geht aus. Und dann hörst du es. Ein leises Ticken. Direkt hinter dir.",
+  "pegel_db": 0
+ },
+ "freude": {
+  "datei": "freude.wav",
+  "ref_text": "Frohe Weihnachten! Überraschung! Komm rein, wir haben alle auf dich gewartet!",
+  "pegel_db": 1.5
+ },
+ "flüstern": {
+  "datei": "max_fluestern.wav",
+  "ref_text": "Weißt du, warum du im Supermarkt fast immer mehr kaufst, als du eigentlich wolltest? Die Antwort ist überraschend einfach.",
+  "pegel_db": -5,
+  "nur_ref": true
+ }
+}

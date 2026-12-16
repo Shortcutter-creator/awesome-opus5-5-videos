@@ -22,6 +22,8 @@ export const BESETZUNG: Record<string, Look> = {
   kind: { haut: "#8d5a3b", haare: "#120c08", frisur: "zopf", oberteil: "#ffd23f", hose: "#3d6fb5", schuhe: "#ff3b30" },
   chef: { haut: "#d7a17c", haare: "#2a2a2a", frisur: "glatze", oberteil: "#3a4a6b", hose: "#22283a", schuhe: "#1b1b1b", brille: true, bart: true },
   verkaeuferin: { haut: "#f5cfae", haare: "#e0a63a", frisur: "lang", oberteil: "#ff8a3d", hose: "#2b3040", schuhe: "#1b1b1b", muster: "streifen" },
+  hausmeister: { haut: "#e8b896", haare: "#8a8580", frisur: "kurz", oberteil: "#5f7d95", hose: "#3a4250", schuhe: "#3a2a20", bart: true },
+  schatten: { haut: "#11131c", haare: "#0b0c12", frisur: "kurz", oberteil: "#0e1018", hose: "#0b0c12", schuhe: "#0b0c12" },
 };
 
 // Armwinkel in Grad (0 = hängt gerade runter, 90 = waagerecht nach außen, 180 = nach oben, negativ = vor den Körper) für Ober- und Unterarm (beide absolut).
@@ -201,15 +203,17 @@ export const herz = (cx: number, cy: number, r: number) =>
   `M${cx} ${cy + r * 0.9} C ${cx - r * 1.6} ${cy - r * 0.2} ${cx - r * 0.7} ${cy - r * 1.3} ${cx} ${cy - r * 0.45} C ${cx + r * 0.7} ${cy - r * 1.3} ${cx + r * 1.6} ${cy - r * 0.2} ${cx} ${cy + r * 0.9} Z`;
 
 /** Sprechblase (HTML, über dem svg). x/y = Spitze (Mund der Figur), Blase sitzt darüber. */
-export const Sprechblase: React.FC<{ t: number; a: number; b?: number; x: number; y: number; text: string; breite?: number; links?: boolean; denken?: boolean }> = ({ t, a, b = Infinity, x, y, text, breite = 520, links, denken }) => {
+export const Sprechblase: React.FC<{ t: number; a: number; b?: number; x: number; y: number; text: string; breite?: number; links?: boolean; denken?: boolean; art?: "fluestern" | "rufen" }> = ({ t, a, b = Infinity, x, y, text, breite = 520, links, denken, art }) => {
   if (t < a || t > b + 0.25) return null;
   const p = Math.min(1, Math.max(0, (t - a) / 0.18)), q = t > b ? 1 - (t - b) / 0.25 : 1;
   const sc = (0.6 + 0.4 * p) * (p < 1 ? 1 + 0.08 * Math.sin(p * Math.PI) : 1);
   const left = links ? x - breite + 60 : x - 60;
   return (
     <div style={{ position: "absolute", left, top: y - 40, width: breite, transform: `translateY(-100%) scale(${sc})`, transformOrigin: links ? "90% 100%" : "10% 100%", opacity: q }}>
-      <div style={{ background: "#fff", border: `6px solid ${C.ink}`, borderRadius: denken ? 80 : 40, padding: "26px 34px", fontFamily: HEAD,
-        fontWeight: 800, fontSize: 52, lineHeight: 1.1, color: C.ink, textAlign: "center", boxShadow: `8px 8px 0 ${C.ink}` }}>{text}</div>
+      <div style={{ background: art === "rufen" ? C.yellow : "#fff", border: `6px ${art === "fluestern" ? "dashed" : "solid"} ${C.ink}`, borderRadius: denken ? 80 : 40, padding: "26px 34px", fontFamily: HEAD,
+        fontWeight: art === "fluestern" ? 600 : art === "rufen" ? 900 : 800, fontSize: art === "rufen" ? 64 : art === "fluestern" ? 46 : 52, lineHeight: 1.1, color: art === "fluestern" ? "#555" : C.ink,
+        fontStyle: art === "fluestern" ? "italic" : "normal", textAlign: "center", boxShadow: `8px 8px 0 ${C.ink}`,
+        transform: art === "rufen" ? `rotate(${Math.sin(t * 40) * 1.5}deg)` : undefined }}>{text}</div>
       {denken
         ? <div style={{ position: "absolute", [links ? "right" : "left"]: 40, bottom: -46, width: 30, height: 30, borderRadius: 99, background: "#fff", border: `5px solid ${C.ink}` }} />
         : <svg width={70} height={60} style={{ position: "absolute", [links ? "right" : "left"]: 36, bottom: -50 }}><path d={links ? "M10 0 L60 0 L58 54 Z" : "M10 0 L60 0 L12 54 Z"} fill="#fff" stroke={C.ink} strokeWidth={6} /><path d="M14 -3 L56 -3" stroke="#fff" strokeWidth={10} /></svg>}

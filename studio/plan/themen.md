@@ -11,9 +11,14 @@ Formate:
 - **falle**: Alltagsfalle, die Geld oder Zeit kostet, mit Mechanik und einem konkreten Gegenmittel (Vorbild: produktionen/2026-12-14-supermarkt-plan)
 - **kopf**: Denkfehler oder Psycho-Effekt aus dem Alltag, mit einer bekannten Studie und einem „Du erkennst dich wieder“-Moment
 - **warum**: „Warum ist das eigentlich so?“ zu einem Alltagsding, überraschende Antwort
+- **geschichte**: Fortsetzungsgeschichte in Teilen, Erzähler mit Sprechstilen ([flüstern]/[rufen]/[spannung]/[freude] in skript.txt), offenes Ende bis zum letzten Teil (Vorbild: produktionen/2026-12-21-paket-teil1 bis -teil4)
 
 | # | Wunschtermin | Format | Thema | Hook-Idee | Status |
 |---|---|---|---|---|---|
+| S1 | Mo 21.12. A | geschichte | Serie „Das Paket“ Teil 1/4 (Fund, tickt, Stimme im Dunkeln) | „Vor deiner Tür liegt ein Paket. Ohne Absender.“ | vorproduziert am 16.12. (produktionen/2026-12-21-paket-teil1), nicht anfassen |
+| S2 | Di 22.12. A | geschichte | Serie „Das Paket“ Teil 2/4 (Frau Kessler, Hausmeister Brandt, Zettel) | „Ein Paket, das tickt.“ | vorproduziert am 16.12. (produktionen/2026-12-22-paket-teil2), nicht anfassen |
+| S3 | Mi 23.12. A | geschichte | Serie „Das Paket“ Teil 3/4 (Dachboden, Stimmen, Flucht) | „Drei Uhr zwölf. Du liegst wach.“ | vorproduziert am 16.12. (produktionen/2026-12-23-paket-teil3), nicht anfassen |
+| S4 | Do 24.12. A | geschichte | Serie „Das Paket“ Teil 4/4 Finale (Überraschungsfeier auf dem Dachboden) | „Heute ist der Vierundzwanzigste.“ | vorproduziert am 16.12. (produktionen/2026-12-24-paket-teil4), nicht anfassen |
 | 1 | Mo 14.12. A | falle | Supermarkt-Psychologie: warum die Milch ganz hinten steht | „Der Supermarkt hat einen Plan für deinen Einkauf.“ | eingeplant (vorproduziert am 12.12.) |
 | 2 | | kopf | Geschenke: Warum teure Geschenke nicht mehr Freude machen (Flynn & Adams 2009) | „Dein teures Geschenk freut ihn weniger, als du denkst.“ | gepostet 14.12.2026 Slot B (eingeplant 12:00) |
 | 3 | | raetsel | Seerosen-Rätsel (CRT-Frage 3, Frederick 2005) | „Die meisten raten hier falsch. Du auch?“ | gepostet 15.12.2026 Slot A (eingeplant 18:00) |
@@ -26,7 +31,7 @@ Formate:
 | 10 | | warum | Warum Gähnen ansteckt | „Du gähnst gleich. Wetten?“ | offen |
 | 11 | | raetsel | Rabatt-Rätsel: Sind 50 % plus 20 % Rabatt 70 %? | „50 % Rabatt und dann nochmal 20 %. Wie viel sparst du?“ | offen |
 | 12 | | falle | „Kostenloser Versand ab 50 €“: Warum wir mehr kaufen als geplant | „Kostenloser Versand kostet dich mehr als der Versand.“ | offen |
-| 13 | Do 24.12. A | warum | Warum Vorfreude glücklicher macht als das Geschenk selbst (Nawijn 2010) | „Das Schönste an Weihnachten ist vorbei, bevor du auspackst.“ | offen |
+| 13 | Mi 23.12. B | warum | Warum Vorfreude glücklicher macht als das Geschenk selbst (Nawijn 2010) | „Das Schönste an Weihnachten ist vorbei, bevor du auspackst.“ | offen |
 | 14 | Fr 25.12. A | kopf | Warum nach dem Essen trotzdem Nachtisch reinpasst (sensorisch-spezifische Sättigung) | „Du bist satt. Und trotzdem passt der Nachtisch rein.“ | offen |
 | 15 | | kopf | Verlustaversion: Verlieren tut doppelt so weh wie Gewinnen freut (Kahneman & Tversky 1979) | „10 € verlieren ärgert dich mehr, als 10 € finden dich freut.“ | offen |
 | 16 | | warum | Warum die besten Ideen unter der Dusche kommen (Inkubation, Baird et al. 2012) | „Deine beste Idee kommt nicht am Schreibtisch.“ | offen |
