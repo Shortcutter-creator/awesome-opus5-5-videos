@@ -23,6 +23,11 @@ Alles liegt im Repo (Branch `claude/epic-bell-qeqjae`) und ist in jeder neuen Si
 | Cover-Stile | `studio/vorlage/src/basis/Cover.tsx`, Vorschauen `remotion/cover/vorschau/` | – |
 | Looks (Farben/Schriften) | `studio/looks/`, `studio/theme.json` | – |
 
+## Requisiten aus einzelnen Videos (zum Kopieren)
+| Requisit | Datei | Hinweis |
+|---|---|---|
+| Preisschild „Statt 99 € – 49 €“ (Strich, Daumen, Verblassen), Anker, Glücksrad (8 Felder, stoppt per Rotation), Würfel, Haus, Daumen | `produktionen/2026-12-16-rabatt-anker/animation/Video.tsx` | exportiert `Preisschild`, `Anker`; Rest im selben File |
+
 ## Fertige Videos (Vorbilder)
 `produktionen/<datum>-<slug>/`: Video, Cover, Skript, Quellen, Klangliste, Animation (`animation/Video.tsx`).
 

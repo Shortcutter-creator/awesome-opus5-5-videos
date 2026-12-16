@@ -1,0 +1,362 @@
+{
+ "bett": {
+  "klang": "musikbett/pizzicato_frech"
+ },
+ "cues": [
+  {
+   "klang": "whooshes/short",
+   "t": 0.05,
+   "pegel": -16
+  },
+  {
+   "klang": "impacts/punch",
+   "t": 0.45,
+   "pegel": -13
+  },
+  {
+   "klang": "ticks/ping",
+   "wort": "99",
+   "n": 1,
+   "pegel": -20
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "nur",
+   "pan": 0.4
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "49",
+   "n": 1
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "49",
+   "n": 1
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Preisschild",
+   "pan": -0.3
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "überzeugt"
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Bevor"
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Der",
+   "n": 1,
+   "versatz": -0.15,
+   "pan": 0.5
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Trick"
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Ankereffekt",
+   "versatz": 0.25
+  },
+  {
+   "klang": "rolls/fastroll",
+   "wort": "Zufallszahlen",
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "rolls/fastroll2",
+   "wort": "Zufallszahlen",
+   "versatz": 0.25,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "Forscher",
+   "versatz": -0.15,
+   "pan": -0.5
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Forscher",
+   "versatz": 0.15
+  },
+  {
+   "klang": "rolls/data",
+   "wort": "drehen",
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "10",
+   "n": 1
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "10",
+   "n": 1
+  },
+  {
+   "klang": "rolls/crunchy",
+   "wort": "oder",
+   "ausrichtung": "start",
+   "pan": 0.3
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "65",
+   "n": 1
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "65",
+   "n": 1
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Dann",
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Prozent"
+  },
+  {
+   "klang": "ticks/ping2",
+   "wort": "UNO"
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "afrikanisch"
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Wer",
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "10",
+   "n": 2
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "25"
+  },
+  {
+   "klang": "pops/tiny2",
+   "wort": "Bei",
+   "ab": 23
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "45"
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "45",
+   "versatz": 0.4
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "45",
+   "versatz": 0.45,
+   "pegel": -20
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Schauen",
+   "versatz": -0.2,
+   "pan": -0.5
+  },
+  {
+   "klang": "chimes/mid_wood",
+   "wort": "genauer"
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "erste",
+   "versatz": -0.2,
+   "pan": 0.5
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "erste"
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "Anker",
+   "versatz": -0.1
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Anker",
+   "versatz": 0.05,
+   "pegel": -17
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "vergleichst",
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/plink3",
+   "wort": "vergleichst"
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "99",
+   "n": 2,
+   "pan": -0.4
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "49",
+   "n": 2
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "Schnäppchen",
+   "versatz": 0.05
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "Schnäppchen",
+   "versatz": 0.1
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Sogar",
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "Profis"
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Immobilienmakler"
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "Haus"
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "Angebotspreis"
+  },
+  {
+   "klang": "risers/air",
+   "wort": "höher",
+   "n": 2,
+   "ausrichtung": "start",
+   "pegel": -20
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "höher",
+   "n": 2,
+   "versatz": 0.3
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "Also",
+   "pan": -0.5
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "Deck"
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Daumen",
+   "pan": 0.5
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "ab",
+   "ab": 43
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Frag",
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "ohne"
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "zahlen"
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Seit",
+   "pan": -0.5
+  },
+  {
+   "klang": "taps/round",
+   "wort": "2022"
+  },
+  {
+   "klang": "rolls/fastroll3",
+   "wort": "niedrigsten",
+   "ausrichtung": "start",
+   "pegel": -20
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "30"
+  },
+  {
+   "klang": "glitch/hit2",
+   "wort": "Rabatt",
+   "ab": 53,
+   "pegel": -21
+  },
+  {
+   "klang": "buttons/fall",
+   "wort": "Rabatt",
+   "ab": 53,
+   "versatz": 0.2
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "zahlst",
+   "versatz": 0.05
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "zahlst",
+   "versatz": 0.12
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Welcher",
+   "pan": 0.4
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "erwischt"
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Kommentare",
+   "versatz": -0.3
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "Folg",
+   "pegel": -20
+  },
+  {
+   "klang": "accents/zip_ping",
+   "wort": "Alltagstricks"
+  }
+ ]
+}
