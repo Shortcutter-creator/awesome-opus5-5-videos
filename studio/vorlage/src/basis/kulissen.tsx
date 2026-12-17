@@ -12,7 +12,7 @@ export const SEE = { y: 830, rx: 440, ry: 250 };
 const INK = C.ink;
 const st = { stroke: INK, strokeWidth: 7, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 
-export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "treppenhaus" | "dachtuer" | "dachboden" | "leer";
+export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "treppenhaus" | "dachtuer" | "dachboden" | "fabrik" | "leer";
 
 const Fenster: React.FC<{ x: number; y: number; w: number; h: number; nacht?: boolean }> = ({ x, y, w, h, nacht }) => (
   <g>
@@ -131,6 +131,13 @@ export const Kulisse: React.FC<{ name: KulissenName; t?: number }> = ({ name, t 
         <rect x={0} y={BODEN - 20} width={1080} height={700} fill="#7d5d40" />{Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${i * 135 - 60} 1920 L ${540 + (i - 4) * 70} ${BODEN - 20}`} stroke="rgba(0,0,0,0.18)" strokeWidth={5} />)}
         <path d={`M0 ${BODEN - 20} L 1080 ${BODEN - 20}`} stroke={INK} strokeWidth={8} />
         <rect x={40} y={1080} width={180} height={180} fill="#c99a6b" {...st} /><rect x={70} y={960} width={130} height={120} fill="#d9b088" {...st} /><rect x={880} y={1100} width={170} height={160} fill="#c99a6b" {...st} /></g>;
+    case "fabrik":
+      return <g>{wand("#dfe6ee", "#a3acb8")}
+        {[90, 400, 710].map((x) => <g key={x}><rect x={x} y={170} width={280} height={190} rx={8} fill="#bfe9ff" {...st} />{[1, 2].map((i) => <path key={i} d={`M${x + (i * 280) / 3} 170 L ${x + (i * 280) / 3} 360`} stroke={INK} strokeWidth={6} />)}</g>)}
+        <path d="M0 420 L 1080 420" stroke="#8a96a6" strokeWidth={22} /><path d="M0 410 L 1080 410" stroke={INK} strokeWidth={4} opacity={0.4} />
+        {[150, 540, 930].map((x) => <g key={x}><path d={`M${x} 420 L ${x} 470`} stroke={INK} strokeWidth={5} /><path d={`M${x - 50} 520 L ${x + 50} 520 L ${x + 30} 470 L ${x - 30} 470 Z`} fill="#ffd23f" {...st} strokeWidth={5} /></g>)}
+        {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${i * 140 - 80} 1920 L ${540 + (i - 4) * 60} ${BODEN - 20}`} stroke="rgba(0,0,0,0.10)" strokeWidth={5} />)}
+        <path d={`M0 ${BODEN + 90} L 1080 ${BODEN + 90}`} stroke="#ffd23f" strokeWidth={18} strokeDasharray="60 40" /></g>;
     default:
       return <g>{wand(C.paper, "#f0e2bf")}</g>;
   }
@@ -333,3 +340,42 @@ export const Muetze: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s
     <rect x={-125} y={-30} width={250} height={56} rx={28} fill="#fff" {...st} />
   </g>
 );
+
+/** Fabrik-Maschine, Fußpunkt (0,0), ca. 260 px hoch bei s=1. `lauf` = Sekunden seit Start (Zahnrad dreht, Lampe grün), `fertig` 0..1 schiebt ein Teil aus der Klappe. */
+export const Maschine: React.FC<{ s?: number; lauf?: number; fertig?: number; farbe?: string }> = ({ s = 1, lauf = -1, fertig = 0, farbe = "#00a6d6" }) => {
+  const an = lauf >= 0, w = an ? lauf * 140 : 0;
+  return (
+    <g transform={`scale(${s})`}>
+      <rect x={-110} y={-230} width={220} height={230} rx={18} fill={farbe} {...st} />
+      <rect x={-80} y={-260} width={50} height={36} rx={6} fill="#8a96a6" {...st} strokeWidth={5} />
+      <circle cx={60} cy={-245} r={18} fill={an ? "#3ddc84" : "#c9d3dc"} {...st} strokeWidth={5} />
+      <g transform={`translate(-30 -150) rotate(${w})`}>
+        <circle r={52} fill="#ffd23f" {...st} />{Array.from({ length: 8 }, (_, i) => <rect key={i} x={-11} y={-70} width={22} height={24} fill="#ffd23f" {...st} strokeWidth={5} transform={`rotate(${i * 45})`} />)}
+        <circle r={16} fill={INK} />
+      </g>
+      <rect x={34} y={-120} width={56} height={70} rx={8} fill="#2b2f3a" {...st} strokeWidth={5} />
+      {fertig > 0 && <g transform={`translate(${62 + 110 * fertig} ${-40})`}><Bauteil s={0.55} /></g>}
+      <rect x={-118} y={-12} width={236} height={22} rx={8} fill="#5c6470" {...st} strokeWidth={5} />
+    </g>
+  );
+};
+/** Ein Bauteil (Zahnrad-Würfel), Mitte (0,0), ca. 100 px. */
+export const Bauteil: React.FC<{ s?: number; farbe?: string }> = ({ s = 1, farbe = "#ff8a3d" }) => (
+  <g transform={`scale(${s})`}>
+    <rect x={-50} y={-50} width={100} height={100} rx={16} fill={farbe} {...st} />
+    <circle r={24} fill="#fff8e6" {...st} strokeWidth={6} /><circle r={8} fill={INK} />
+  </g>
+);
+/** Stoppuhr, Mitte (0,0), Radius 110 bei s=1. `anteil` 0..1 füllt den Ring, `text` steht in der Mitte. */
+export const Stoppuhr: React.FC<{ anteil: number; text?: string; s?: number; farbe?: string }> = ({ anteil, text = "", s = 1, farbe = C.accent }) => {
+  const r = 92, u = 2 * Math.PI * r;
+  return (
+    <g transform={`scale(${s})`}>
+      <rect x={-22} y={-150} width={44} height={30} rx={6} fill="#8a96a6" {...st} strokeWidth={5} />
+      <circle r={118} fill="#fff8e6" {...st} />
+      <circle r={r} fill="none" stroke="#e3e7ec" strokeWidth={26} />
+      <circle r={r} fill="none" stroke={farbe} strokeWidth={26} strokeDasharray={`${u * Math.max(0, Math.min(1, anteil))} ${u}`} transform="rotate(-90)" />
+      <text x={0} y={22} textAnchor="middle" fontSize={64} fontWeight={900} fill={INK} fontFamily={HEAD}>{text}</text>
+    </g>
+  );
+};

@@ -1,0 +1,23 @@
+# Maschinen-Rätsel · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Schaffst du dieses Rätsel in {5|fünf} Sekunden?
+Klingt einfach. Ist es aber nicht!
+In einer Fabrik stehen {5|fünf} Maschinen.
+Zusammen bauen sie {5|fünf} Teile in {5|fünf} Minuten.
+Jetzt stehen da {100|hundert} Maschinen.
+Wie lange brauchen sie für {100|hundert} Teile? [pause 5.3]
+{100|Hundert} Minuten? [pause 0.4]
+Falsch!
+Fünf, fünf, fünf. Also hundert, hundert, hundert!
+Rechne lieber Schritt für Schritt! [pause 0.3]
+Jede Maschine baut ein Teil in {5|fünf} Minuten.
+Alle Maschinen arbeiten gleichzeitig, jede für sich.
+Also bauen {100|hundert} Maschinen auch {100|hundert} Teile in derselben Zeit!
+Die richtige Antwort lautet: [pause 0.4]
+{5|Fünf} Minuten!
+Das Rätsel stammt aus einem berühmten Denktest von Shane Frederick.
+Über {3.000|dreitausend} Menschen haben ihn gemacht.
+Im Schnitt lösten sie nur gut eine von drei Aufgaben!
+Merk dir: Mehr Maschinen brauchen nicht mehr Zeit. Sie schaffen mehr Teile!
+Bonusfrage: Wie lange brauchen {10|zehn} Maschinen für {20|zwanzig} Teile?
+Schreib deine Antwort in die Kommentare!
+Folg mir für mehr Rätsel!
