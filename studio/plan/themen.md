@@ -24,8 +24,8 @@ Formate:
 | 3 | | raetsel | Seerosen-Rätsel (CRT-Frage 3, Frederick 2005) | „Die meisten raten hier falsch. Du auch?“ | gepostet 15.12.2026 Slot A (eingeplant 18:00) |
 | 4 | | warum | Warum fühlt sich die Woche vor Weihnachten so kurz an? (Zeitwahrnehmung) | „Diese Woche ist nicht kürzer. Dein Kopf lügt dich an.“ | gepostet 16.12.2026 Slot B (eingeplant 12:00) |
 | 5 | | falle | Rabatt-Falle „Statt 99 € nur 49 €“ (Ankereffekt, Tversky & Kahneman 1974) | „Dieses Preisschild hat dich schon überzeugt, bevor du die Zahl liest.“ | gepostet 16.12.2026 Slot A (eingeplant 18:00) |
-| 6 | | kopf | Spotlight-Effekt: Niemand achtet so auf dich, wie du denkst (Gilovich 2000) | „Niemand hat deinen peinlichen Moment bemerkt. Wirklich niemand.“ | in Arbeit 17.12.2026 Slot A |
-| 7 | | raetsel | Maschinen-Rätsel (CRT-Frage 2, Frederick 2005) | „5 Maschinen, 5 Minuten, 5 Teile. Wie lange brauchen 100?“ | offen |
+| 6 | | kopf | Spotlight-Effekt: Niemand achtet so auf dich, wie du denkst (Gilovich 2000) | „Niemand hat deinen peinlichen Moment bemerkt. Wirklich niemand.“ | offen (17.12. zugunsten Gewinner-Format Rätsel zurückgestellt) |
+| 7 | | raetsel | Maschinen-Rätsel (CRT-Frage 2, Frederick 2005) | „5 Maschinen, 5 Minuten, 5 Teile. Wie lange brauchen 100?“ | in Arbeit 17.12.2026 Slot A |
 | 8 | | falle | Last-Minute-Geschenke: Knappheit und Countdown-Timer | „Nur noch 2 auf Lager! Stimmt das wirklich?“ | offen |
 | 9 | | kopf | IKEA-Effekt: Selbstgebautes finden wir wertvoller (Norton, Mochon & Ariely 2012) | „Dein schiefes IKEA-Regal ist dir mehr wert als ein perfektes.“ | offen |
 | 10 | | warum | Warum Gähnen ansteckt | „Du gähnst gleich. Wetten?“ | offen |
