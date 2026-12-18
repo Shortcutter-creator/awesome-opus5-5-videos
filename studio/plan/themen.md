@@ -29,7 +29,7 @@ Formate:
 | 8 | | falle | Last-Minute-Geschenke: Knappheit und Countdown-Timer | „Nur noch 2 auf Lager! Stimmt das wirklich?“ | offen |
 | 9 | | kopf | IKEA-Effekt: Selbstgebautes finden wir wertvoller (Norton, Mochon & Ariely 2012) | „Dein schiefes IKEA-Regal ist dir mehr wert als ein perfektes.“ | offen |
 | 10 | | warum | Warum Gähnen ansteckt | „Du gähnst gleich. Wetten?“ | offen |
-| 11 | | raetsel | Rabatt-Rätsel: Sind 50 % plus 20 % Rabatt 70 %? | „50 % Rabatt und dann nochmal 20 %. Wie viel sparst du?“ | in Arbeit 18.12.2026 Slot A |
+| 11 | | raetsel | Rabatt-Rätsel: Sind 50 % plus 20 % Rabatt 70 %? | „50 % Rabatt und dann nochmal 20 %. Wie viel sparst du?“ | gepostet 18.12.2026 Slot A (eingeplant 18:00) |
 | 12 | | falle | „Kostenloser Versand ab 50 €“: Warum wir mehr kaufen als geplant | „Kostenloser Versand kostet dich mehr als der Versand.“ | offen |
 | 13 | Mi 23.12. B | warum | Warum Vorfreude glücklicher macht als das Geschenk selbst (Nawijn 2010) | „Das Schönste an Weihnachten ist vorbei, bevor du auspackst.“ | offen |
 | 14 | Fr 25.12. A | kopf | Warum nach dem Essen trotzdem Nachtisch reinpasst (sensorisch-spezifische Sättigung) | „Du bist satt. Und trotzdem passt der Nachtisch rein.“ | offen |
