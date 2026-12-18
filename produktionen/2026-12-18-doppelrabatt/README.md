@@ -1,0 +1,6 @@
+# Doppelrabatt-Rätsel (Reel, 1080×1920, 63,3 s)
+
+Rätsel-Format (Gewinner-Format nach Schläger-Ball 13.12.): Eine Jacke kostet 100 €, im Laden 50 % Rabatt, an der Kasse nochmal 20 % extra – wie viel Prozent sparst du? Bauchantwort 70 %, richtig 60 % (100 € → 50 € → 40 €). 5-s-Countdown, Schritt für Schritt am Preisschild, Beleg Chen & Rao 2007 (59 % der Studierenden addierten die Rabatte; im Laden lockte der Doppelrabatt mehr Käufer als ein gleich großer Einzelrabatt), Regel „Der zweite Rabatt gilt nur für den neuen Preis“, Bonusfrage 30 % + 30 % (51 %, nicht aufgelöst). Figuren-Szenen in laden, supermarkt (Kasse mit Verkäuferin), wohnzimmer, buero; FigHost als Spielleiter, Kundschaft freundin/kumpel/oma. Neue Requisiten in animation/Video.tsx: Jacke, Kleiderständer, Schild, Aufkleber.
+
+Geplant: Fr 18.12.2026, 18:00 Uhr (Slot A), TikTok + Instagram. Stimme: Qwen3-Stimmklon „Max“. Musik: musikbett/synthwave.
+Prüfung: pruefe.py 14 von 14 Punkten OK (Bild-Beats 0,86/s, längste Ruhe 3,9 s, −13,9 LUFS, erster Satz 2,0 s, 4,64 Silben/s). Zwei Sätze („Fünfzig plus zwanzig gleich siebzig. So rechnet der Bauch!“, „Rechne lieber Schritt für Schritt!“) wurden für die Länge an echter Stille aus der Aufnahme geschnitten.

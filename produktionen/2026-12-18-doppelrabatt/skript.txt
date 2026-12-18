@@ -1,0 +1,21 @@
+# Doppelrabatt-Rätsel · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Schaffst du dieses Rätsel in {5|fünf} Sekunden?
+Klingt einfach. Ist es aber nicht!
+Eine Jacke kostet {100 €.|hundert Euro.}
+Im Laden gibt es {50 %|fünfzig Prozent} Rabatt.
+An der Kasse gibt es nochmal {20 %|zwanzig Prozent} extra.
+Wie viel Prozent sparst du insgesamt? [pause 5.3]
+{70 %?|Siebzig Prozent?} [pause 0.4]
+Falsch!
+Nach {50 %|fünfzig Prozent} Rabatt kostet die Jacke noch {50 €.|fünfzig Euro.}
+Die {20 %|zwanzig Prozent} gelten nur noch für diese {50 €.|fünfzig Euro.}
+Das sind {10 €|zehn Euro} weniger. Du zahlst {40 €!|vierzig Euro!}
+Die richtige Antwort lautet: [pause 0.4]
+{60 %!|Sechzig Prozent!}
+Zwei Forscher aus den USA haben genau das getestet.
+{59 %|Neunundfünfzig Prozent} der Studierenden haben die Rabatte einfach addiert.
+Und im echten Laden lockte der Doppelrabatt sogar mehr Käufer an!
+Merk dir: Der zweite Rabatt gilt immer nur für den neuen Preis!
+Bonusfrage: {30 %|Dreißig Prozent} Rabatt und dann nochmal {30 %.|dreißig Prozent.} Wie viel sparst du?
+Schreib deine Antwort in die Kommentare!
+Folg mir für mehr Rätsel!

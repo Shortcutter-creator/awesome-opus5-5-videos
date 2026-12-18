@@ -26,6 +26,7 @@ Alles liegt im Repo (Branch `claude/epic-bell-qeqjae`) und ist in jeder neuen Si
 ## Requisiten aus einzelnen Videos (zum Kopieren)
 | Requisit | Datei | Hinweis |
 |---|---|---|
+| Jacke am Kleiderständer, Preisschild mit Strich + neuem Preis (`Schild`), Rabatt-Aufkleber (`Aufkleber`, Stern mit „−50 %“), Kasse mit Bildschirm | `produktionen/2026-12-18-doppelrabatt/animation/Video.tsx` | exportiert `Jacke`, `Schild`, `Aufkleber`; Ständer und Kasse im selben File |
 | Preisschild „Statt 99 € – 49 €“ (Strich, Daumen, Verblassen), Anker, Glücksrad (8 Felder, stoppt per Rotation), Würfel, Haus, Daumen | `produktionen/2026-12-16-rabatt-anker/animation/Video.tsx` | exportiert `Preisschild`, `Anker`; Rest im selben File |
 
 ## Fertige Videos (Vorbilder)
