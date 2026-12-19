@@ -1,0 +1,6 @@
+# Spotlight-Effekt (Reel, 1080×1920, 62,7 s)
+
+Kopf-Format: Du stolperst und denkst, alle haben es gesehen? Gilovich, Medvec & Savitsky (2000, Cornell): Studierende im peinlichen T-Shirt schätzten, die Hälfte der Leute im Raum merkt es sich – in Wahrheit war es rund ein Viertel. Mechanik: du erlebst den Moment von innen, die anderen sehen dich nur kurz von außen, jeder steht in seinem eigenen Scheinwerfer. Zweite Studie Savitsky, Epley & Gilovich 2001: nach einer Blamage urteilen andere milder als erwartet. Übertrag Kaffeefleck/Versprecher/Stolpern, Regel „durchatmen, weitermachen“, Pointe „Du stehst im Scheinwerfer. Aber nur in deinem eigenen!“. Figuren-Szenen in strasse, buero, wohnzimmer, supermarkt, schlafzimmer; FigHost, FigGestalt, DuKopf. Neu in animation/Video.tsx: Kegel (Scheinwerfer), Shirt, Look DU_SHIRT.
+
+Geplant: Sa 19.12.2026, 12:00 Uhr (Slot B), TikTok + Instagram. Stimme: Qwen3-Stimmklon „Max“. Musik: musikbett/boombap_warm.
+Prüfung: pruefe.py 14 von 14 Punkten OK (Bild-Beats 1,30/s, längste Ruhe 2,1 s, −14,1 LUFS, erster Satz 2,0 s, 5,52 Silben/s). Satz „Darum heißt das Ganze Spotlight-Effekt.“ und ein Rauschen vor „mir“ wurden für die Länge aus der Aufnahme geschnitten.

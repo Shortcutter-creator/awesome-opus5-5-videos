@@ -1,0 +1,298 @@
+{
+ "bett": {
+  "klang": "musikbett/boombap_warm"
+ },
+ "cues": [
+  {
+   "klang": "whooshes/short",
+   "t": 0.05,
+   "pegel": -16
+  },
+  {
+   "klang": "impacts/punch",
+   "t": 0.45,
+   "pegel": -13
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "alle"
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "gesehen"
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "Falsch"
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "Falsch",
+   "pegel": -19
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Forscher",
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Cornell-Universität"
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "Studenten"
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "T-Shirt"
+  },
+  {
+   "klang": "glitch/stutter",
+   "wort": "peinlich",
+   "pegel": -20
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Dann",
+   "versatz": -0.1,
+   "pan": -0.5
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Raum"
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Leute",
+   "pegel": -17
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Schätzung"
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Hälfte"
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Hälfte",
+   "versatz": 0.2
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "Wahrheit"
+  },
+  {
+   "klang": "chimes/marimba2",
+   "wort": "Viertel"
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Viertel",
+   "versatz": 0.3
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Aber",
+   "n": 1,
+   "versatz": -0.15
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "warum"
+  },
+  {
+   "klang": "risers/air",
+   "wort": "genauer",
+   "pegel": -22
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "erlebst",
+   "versatz": -0.2
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "innen"
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "Herzklopfen"
+  },
+  {
+   "klang": "micro/tick",
+   "wort": "Herzklopfen",
+   "versatz": 0.35
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "rotem"
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "anderen",
+   "n": 1,
+   "pan": 0.5
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "kurz"
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "außen"
+  },
+  {
+   "klang": "buttons/blip",
+   "wort": "jeder"
+  },
+  {
+   "klang": "buttons/boop",
+   "wort": "ihnen"
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "Scheinwerfer",
+   "n": 1
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "Scheinwerfer",
+   "n": 1,
+   "versatz": 0.12
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Eine",
+   "versatz": -0.1,
+   "pan": -0.5
+  },
+  {
+   "klang": "chimes/mid_wood",
+   "wort": "Studie"
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Blamage"
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "milder"
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "denkst",
+   "n": 1
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Kaffeefleck",
+   "versatz": -0.2
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "Meeting"
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Versprecher",
+   "pan": 0.5
+  },
+  {
+   "klang": "glitch/hit2",
+   "wort": "Kasse",
+   "pegel": -20
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "Stolpern",
+   "pan": -0.5
+  },
+  {
+   "klang": "buttons/fall",
+   "wort": "Bus"
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "abends"
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "daran"
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "anderen",
+   "ab": 44
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "bemerkt"
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Also"
+  },
+  {
+   "klang": "glitch/crush",
+   "wort": "Peinliches",
+   "pegel": -21
+  },
+  {
+   "klang": "risers/snatch",
+   "wort": "atme",
+   "pegel": -20
+  },
+  {
+   "klang": "accents/zip_ping",
+   "wort": "weiter"
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "stehst",
+   "versatz": -0.2
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "eigenen",
+   "ab": 52
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "eigenen",
+   "ab": 52,
+   "versatz": 0.15
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Was",
+   "ab": 54,
+   "versatz": -0.1
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "Moment",
+   "n": 2
+  },
+  {
+   "klang": "pops/plink3",
+   "wort": "Kommentare"
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Folg"
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "mehr"
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Alltagspsychologie",
+   "versatz": 0.5
+  }
+ ]
+}
