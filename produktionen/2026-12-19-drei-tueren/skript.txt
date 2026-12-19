@@ -1,0 +1,20 @@
+# Monty-Hall-Rätsel · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Wechselst du die Tür? Du hast {5|fünf} Sekunden!
+Die meisten liegen hier falsch!
+Vor dir sind drei Türen.
+Hinter einer steht ein Auto, hinter den anderen je eine Ziege.
+Du wählst Tür {1.|eins.}
+Der Moderator weiß, wo das Auto steht.
+Er öffnet Tür {3|drei}, und dahinter steht eine Ziege!
+Bleibst du bei Tür {1,|eins,} oder wechselst du zu Tür {2?|zwei?} [pause 5.3]
+Egal, fünfzig zu fünfzig? [pause 0.4]
+Falsch!
+Deine erste Wahl trifft das Auto nur in einem von drei Fällen.
+In zwei von drei Fällen steht es hinter einer anderen Tür.
+Der Moderator öffnet aber nie die Tür mit dem Auto.
+Die richtige Antwort lautet: [pause 0.4]
+Wechseln! Dann gewinnst du in zwei von drei Fällen!
+Als Marilyn vos Savant das {1990|neunzehnhundertneunzig} erklärte, bekam sie rund {10.000|zehntausend} Briefe.
+Die meisten sagten, sie liegt falsch. Doch sie hatte recht!
+Bonusfrage: Hundert Türen, und achtundneunzig Ziegen gehen auf. Wechselst du?
+Folg mir für mehr Rätsel!

@@ -15,7 +15,7 @@ Alles liegt im Repo (Branch `claude/epic-bell-qeqjae`) und ist in jeder neuen Si
 | Was | Wo | Übersicht |
 |---|---|---|
 | Figuren-Baukasten: 7 Figuren, 12 Posen, 10 Gefühle | `studio/vorlage/src/basis/figuren.tsx` | `src/probe/figuren-szenen.jpg`, `figuren-uebersicht.jpg` |
-| Kulissen (neu: `see` mit Teich, Bäumen, Wiese; `fabrik` mit Fenstern, Laufschiene, Lampen), Requisiten (neu: `Maschine` mit drehendem Zahnrad und Teil-Ausgabe, `Bauteil`, `Stoppuhr` mit Ring), Sprechblasen, Kamera; `Seerosen` (Bedeckung 0..1 auf dem See, für Verdopplungs-/Wachstums-Szenen) | `studio/vorlage/src/basis/kulissen.tsx` | wie oben |
+| Kulissen (neu: `show` = Showbühne mit Scheinwerfern; Requisiten `Tuer` (Show-Tür mit Nummer, `offen` 0..1, zeigt `inhalt` auto/ziege), `Ziege`, `Auto`; außerdem `see` mit Teich, Bäumen, Wiese; `fabrik` mit Fenstern, Laufschiene, Lampen), Requisiten (neu: `Maschine` mit drehendem Zahnrad und Teil-Ausgabe, `Bauteil`, `Stoppuhr` mit Ring), Sprechblasen, Kamera; `Seerosen` (Bedeckung 0..1 auf dem See, für Verdopplungs-/Wachstums-Szenen) | `studio/vorlage/src/basis/kulissen.tsx` | wie oben |
 | Personen aus den Kanal-Dateien (Kapuzen-Du, Spielleiter, Gestalt, Comic-Eltern, Reaktionskopf …) | `studio/vorlage/src/basis/personen.tsx` | `src/probe/personen-uebersicht.png` |
 | Illustrationen/Icons der früheren Folgen (Handy, Geld, Küche, Arzt, Gehirn …) | `studio/vorlage/src/videos/kanal/icons*.tsx` | `grep "^export const" …/icons*.tsx` |
 | Hintergründe (Bühnen, Papiere, Welten) | `studio/vorlage/src/hintergruende/` | `…/hintergruende/vorschau/` |

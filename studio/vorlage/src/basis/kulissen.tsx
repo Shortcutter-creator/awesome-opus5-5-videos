@@ -12,7 +12,7 @@ export const SEE = { y: 830, rx: 440, ry: 250 };
 const INK = C.ink;
 const st = { stroke: INK, strokeWidth: 7, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 
-export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "treppenhaus" | "dachtuer" | "dachboden" | "fabrik" | "leer";
+export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "treppenhaus" | "dachtuer" | "dachboden" | "fabrik" | "show" | "leer";
 
 const Fenster: React.FC<{ x: number; y: number; w: number; h: number; nacht?: boolean }> = ({ x, y, w, h, nacht }) => (
   <g>
@@ -138,6 +138,14 @@ export const Kulisse: React.FC<{ name: KulissenName; t?: number }> = ({ name, t 
         {[150, 540, 930].map((x) => <g key={x}><path d={`M${x} 420 L ${x} 470`} stroke={INK} strokeWidth={5} /><path d={`M${x - 50} 520 L ${x + 50} 520 L ${x + 30} 470 L ${x - 30} 470 Z`} fill="#ffd23f" {...st} strokeWidth={5} /></g>)}
         {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${i * 140 - 80} 1920 L ${540 + (i - 4) * 60} ${BODEN - 20}`} stroke="rgba(0,0,0,0.10)" strokeWidth={5} />)}
         <path d={`M0 ${BODEN + 90} L 1080 ${BODEN + 90}`} stroke="#ffd23f" strokeWidth={18} strokeDasharray="60 40" /></g>;
+    case "show":
+      return <g><rect x={0} y={0} width={1080} height={BODEN} fill="#3b1f6e" />
+        {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${i * 135} 0 L ${i * 135 + 67} 0 L ${i * 135 + 40} ${BODEN} L ${i * 135 + 20} ${BODEN} Z`} fill="#4a2a85" />)}
+        {[150, 540, 930].map((x, i) => <path key={x} d={`M${x} -20 L ${x - 230} ${BODEN} L ${x + 230} ${BODEN} Z`} fill="#fff4c2" opacity={0.12} />)}
+        {Array.from({ length: 11 }, (_, i) => <circle key={i} cx={40 + i * 100} cy={60} r={16} fill={i % 2 ? "#ffd23f" : "#ff8a3d"} {...st} strokeWidth={4} />)}
+        <rect x={0} y={BODEN - 120} width={1080} height={100} fill="#c94f7c" {...st} /><path d={`M0 ${BODEN - 80} L 1080 ${BODEN - 80}`} stroke="#ffd23f" strokeWidth={8} strokeDasharray="40 30" />
+        <rect x={0} y={BODEN - 20} width={1080} height={700} fill="#2a1650" /><path d={`M0 ${BODEN - 20} L 1080 ${BODEN - 20}`} stroke={INK} strokeWidth={8} />
+        {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${i * 140 - 80} 1920 L ${540 + (i - 4) * 60} ${BODEN - 20}`} stroke="rgba(255,255,255,0.08)" strokeWidth={5} />)}</g>;
     default:
       return <g>{wand(C.paper, "#f0e2bf")}</g>;
   }
@@ -376,6 +384,54 @@ export const Stoppuhr: React.FC<{ anteil: number; text?: string; s?: number; far
       <circle r={r} fill="none" stroke="#e3e7ec" strokeWidth={26} />
       <circle r={r} fill="none" stroke={farbe} strokeWidth={26} strokeDasharray={`${u * Math.max(0, Math.min(1, anteil))} ${u}`} transform="rotate(-90)" />
       <text x={0} y={22} textAnchor="middle" fontSize={64} fontWeight={900} fill={INK} fontFamily={HEAD}>{text}</text>
+    </g>
+  );
+};
+
+/** Ziege, Fußpunkt (0,0), ca. 190 px breit bei s=1. `meck` 0..1 öffnet das Maul. */
+export const Ziege: React.FC<{ s?: number; meck?: number }> = ({ s = 1, meck = 0 }) => (
+  <g transform={`scale(${s})`}>
+    {[-60, -30, 30, 55].map((x) => <rect key={x} x={x - 8} y={-70} width={16} height={70} rx={6} fill="#f2ede2" {...st} strokeWidth={5} />)}
+    <ellipse cx={0} cy={-100} rx={85} ry={50} fill="#f2ede2" {...st} />
+    <path d="M-85 -110 q -20 -10 -18 10" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+    <g transform="translate(70 -150)">
+      <path d="M-8 -40 q -20 -40 -40 -36 M 14 -42 q 6 -44 -12 -50" fill="none" stroke="#8a7560" strokeWidth={10} strokeLinecap="round" />
+      <path d="M-30 -35 L 40 -30 L 52 10 Q 40 34 14 30 L -24 10 Z" fill="#f2ede2" {...st} />
+      <path d={`M24 ${24} q 14 ${4 + 14 * meck} 28 -4`} fill={meck > 0.1 ? INK : "none"} stroke={INK} strokeWidth={5} />
+      <path d="M10 30 l 6 30 l 10 -26" fill="#d9cfbd" {...st} strokeWidth={5} />
+      <circle cx={18} cy={-12} r={7} fill={INK} /><path d="M-30 -30 l -26 -6 l 20 18 Z" fill="#e6dccb" {...st} strokeWidth={5} />
+    </g>
+  </g>
+);
+/** Auto (Gewinn), Fußpunkt (0,0), ca. 230 px breit bei s=1. `glanz` 0..1 lässt Sterne aufleuchten. */
+export const Auto: React.FC<{ s?: number; glanz?: number; farbe?: string }> = ({ s = 1, glanz = 0, farbe = "#ff3d7f" }) => (
+  <g transform={`scale(${s})`}>
+    <path d="M-115 -30 L -115 -75 Q -110 -95 -80 -98 L -50 -100 L -20 -150 Q -10 -160 10 -160 L 60 -160 Q 80 -160 90 -145 L 115 -100 Q 125 -95 125 -75 L 125 -30 Z" fill={farbe} {...st} />
+    <path d="M-30 -102 L -10 -142 L 20 -142 L 20 -102 Z M 34 -102 L 34 -142 L 62 -142 Q 72 -142 78 -132 L 95 -102 Z" fill="#bfe9ff" {...st} strokeWidth={5} />
+    {[-70, 75].map((x) => <g key={x}><circle cx={x} cy={-28} r={30} fill="#2b2f3a" {...st} /><circle cx={x} cy={-28} r={12} fill="#c9d3dc" /></g>)}
+    <rect x={108} y={-82} width={18} height={14} rx={4} fill="#ffd23f" {...st} strokeWidth={4} />
+    {glanz > 0 && [[-130, -170], [140, -150], [0, -200]].map(([x, y], i) => (
+      <path key={i} transform={`translate(${x} ${y}) scale(${glanz})`} d="M0 -22 L 6 -6 L 22 0 L 6 6 L 0 22 L -6 6 L -22 0 L -6 -6 Z" fill="#ffd23f" {...st} strokeWidth={4} />))}
+  </g>
+);
+/** Show-Tür, Fußpunkt (0,0), 240 × 500 px bei s=1. `offen` 0..1 klappt das Türblatt zur Seite und zeigt `inhalt`. `markiert` färbt den Rahmen. */
+export const Tuer: React.FC<{ nr: number; offen?: number; inhalt?: "auto" | "ziege" | null; s?: number; markiert?: string; t?: number; farbe?: string }> = ({ nr, offen = 0, inhalt = null, s = 1, markiert, t = 0, farbe = "#ff8a3d" }) => {
+  const w = 240, h = 500, blatt = w * (1 - 0.82 * Math.max(0, Math.min(1, offen)));
+  return (
+    <g transform={`scale(${s})`}>
+      <rect x={-w / 2 - 22} y={-h - 22} width={w + 44} height={h + 22} rx={18} fill={markiert ?? "#ffd23f"} {...st} />
+      <rect x={-w / 2} y={-h} width={w} height={h} fill="#1b1035" {...st} />
+      {offen > 0.05 && inhalt === "auto" ? <g transform="translate(10 -20)"><Auto s={0.95} glanz={Math.max(0, offen * 2 - 1)} /></g> : null}
+      {offen > 0.05 && inhalt === "ziege" ? <g transform="translate(-6 -10)"><Ziege s={1.05} meck={Math.max(0, Math.sin(t * 9)) * Math.max(0, offen * 2 - 1)} /></g> : null}
+      <g transform={`translate(${-w / 2} ${-h})`}>
+        <path d={`M0 0 L ${blatt} ${offen > 0 ? 18 * offen : 0} L ${blatt} ${h - (offen > 0 ? 18 * offen : 0)} L 0 ${h} Z`} fill={farbe} {...st} />
+        {blatt > 90 && <>
+          <rect x={blatt * 0.14} y={40} width={blatt * 0.72} height={160} rx={10} fill="none" stroke={INK} strokeWidth={5} opacity={0.5} />
+          <rect x={blatt * 0.14} y={250} width={blatt * 0.72} height={200} rx={10} fill="none" stroke={INK} strokeWidth={5} opacity={0.5} />
+          <circle cx={blatt - 30} cy={h / 2 + 20} r={13} fill="#ffd23f" {...st} strokeWidth={4} />
+          <text x={blatt / 2} y={170} textAnchor="middle" fontSize={130 * (blatt / w)} fontWeight={900} fill="#fff" stroke={INK} strokeWidth={6} paintOrder="stroke" fontFamily={HEAD}>{nr}</text>
+        </>}
+      </g>
     </g>
   );
 };

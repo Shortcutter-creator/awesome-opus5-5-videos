@@ -1,0 +1,484 @@
+{
+ "bett": {
+  "klang": "musikbett/pop_upbeat"
+ },
+ "cues": [
+  {
+   "klang": "impacts/punch",
+   "t": 0.05,
+   "pegel": -13
+  },
+  {
+   "klang": "pops/bubble",
+   "t": 0.05,
+   "pegel": -19,
+   "pan": -0.5
+  },
+  {
+   "klang": "pops/bubble2",
+   "t": 0.19,
+   "pegel": -19,
+   "pan": 0
+  },
+  {
+   "klang": "pops/bubble3",
+   "t": 0.33,
+   "pegel": -19,
+   "pan": 0.5
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "5",
+   "n": 1
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "Sekunden",
+   "pegel": -20
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "die",
+   "n": 2,
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "falsch",
+   "n": 1
+  },
+  {
+   "klang": "glitch/hit2",
+   "wort": "falsch",
+   "n": 1,
+   "versatz": 0.05,
+   "pegel": -19
+  },
+  {
+   "klang": "whooshes/short",
+   "t": 5.109999999999999,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "drei",
+   "n": 1,
+   "versatz": 0.0,
+   "pegel": -18,
+   "pan": -0.5
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "drei",
+   "n": 1,
+   "versatz": 0.14,
+   "pegel": -18,
+   "pan": 0
+  },
+  {
+   "klang": "pops/plink3",
+   "wort": "drei",
+   "n": 1,
+   "versatz": 0.28,
+   "pegel": -18,
+   "pan": 0.5
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "Auto",
+   "n": 1,
+   "pegel": -21
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Ziege",
+   "n": 1
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Ziege",
+   "n": 1,
+   "versatz": 0.12
+  },
+  {
+   "klang": "taps/round",
+   "wort": "1",
+   "n": 1
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Moderator",
+   "n": 1,
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "chimes/mid_wood",
+   "wort": "weiß"
+  },
+  {
+   "klang": "geschichte/tuer",
+   "wort": "3",
+   "n": 1,
+   "pegel": -18
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "Ziege",
+   "n": 2,
+   "versatz": 0.1
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Bleibst",
+   "pan": -0.3
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "wechselst",
+   "ab": 18.08,
+   "pan": 0.4
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "2",
+   "n": 1,
+   "ende": true,
+   "pegel": -15
+  },
+  {
+   "klang": "risers/tension",
+   "t": 21.150000000000002,
+   "ausrichtung": "start",
+   "pegel": -26,
+   "laenge": 4.9
+  },
+  {
+   "klang": "ticks/detent",
+   "t": 21.05,
+   "pegel": -20
+  },
+  {
+   "klang": "clicks/thock",
+   "t": 21.07,
+   "pegel": -22
+  },
+  {
+   "klang": "chimes/glock",
+   "t": 21.05,
+   "pegel": -24
+  },
+  {
+   "klang": "ticks/detent",
+   "t": 22.05,
+   "pegel": -20
+  },
+  {
+   "klang": "clicks/thock",
+   "t": 22.07,
+   "pegel": -22
+  },
+  {
+   "klang": "chimes/glock",
+   "t": 22.05,
+   "pegel": -24
+  },
+  {
+   "klang": "ticks/detent",
+   "t": 23.05,
+   "pegel": -20
+  },
+  {
+   "klang": "clicks/thock",
+   "t": 23.07,
+   "pegel": -22
+  },
+  {
+   "klang": "chimes/glock",
+   "t": 23.05,
+   "pegel": -24
+  },
+  {
+   "klang": "ticks/detent",
+   "t": 24.05,
+   "pegel": -20
+  },
+  {
+   "klang": "clicks/thock",
+   "t": 24.07,
+   "pegel": -22
+  },
+  {
+   "klang": "chimes/glock",
+   "t": 24.05,
+   "pegel": -24
+  },
+  {
+   "klang": "ticks/detent",
+   "t": 25.05,
+   "pegel": -20
+  },
+  {
+   "klang": "clicks/thock",
+   "t": 25.07,
+   "pegel": -22
+  },
+  {
+   "klang": "chimes/glock",
+   "t": 25.05,
+   "pegel": -24
+  },
+  {
+   "klang": "hits/sub",
+   "t": 25.950000000000003,
+   "pegel": -17
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "Egal"
+  },
+  {
+   "klang": "ticks/ping",
+   "wort": "fünfzig",
+   "n": 1
+  },
+  {
+   "klang": "ticks/ping2",
+   "wort": "fünfzig",
+   "n": 2
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "Falsch",
+   "n": 1,
+   "versatz": -0.05
+  },
+  {
+   "klang": "glitch/crush",
+   "wort": "Falsch",
+   "n": 1,
+   "versatz": 0.12
+  },
+  {
+   "klang": "glitch/stutter",
+   "wort": "Falsch",
+   "n": 1,
+   "versatz": 0.3,
+   "pegel": -23
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Deine",
+   "versatz": -0.2,
+   "pan": -0.4
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "einem"
+  },
+  {
+   "klang": "accents/zip_ping",
+   "wort": "zwei",
+   "ab": 29.25
+  },
+  {
+   "klang": "chimes/marimba2",
+   "wort": "drei",
+   "ab": 32.89
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Moderator",
+   "n": 2,
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "nie",
+   "pegel": -20
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Auto",
+   "ab": 37.55,
+   "pan": -0.3
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Auto",
+   "ab": 37.55,
+   "versatz": 0.4
+  },
+  {
+   "klang": "risers/snatch",
+   "wort": "richtige",
+   "ausrichtung": "start",
+   "pegel": -22
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "Wechseln",
+   "n": 1
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "Wechseln",
+   "n": 1,
+   "versatz": 0.1
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "Wechseln",
+   "n": 1,
+   "versatz": 0.3
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "drei",
+   "ab": 40.86
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Als",
+   "versatz": -0.15,
+   "pan": 0.4
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Als",
+   "versatz": 0.15
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "10.000"
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Briefe",
+   "pan": 0.4
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Briefe",
+   "versatz": 0.35,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "meisten",
+   "n": 2,
+   "versatz": 0.0,
+   "pan": -0.5
+  },
+  {
+   "klang": "pops/tiny2",
+   "wort": "meisten",
+   "n": 2,
+   "versatz": 0.22,
+   "pan": 0.5
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "meisten",
+   "n": 2,
+   "versatz": 0.44,
+   "pan": 0
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "recht"
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "recht",
+   "versatz": 0.1
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Bonusfrage",
+   "versatz": -0.1,
+   "pan": -0.5
+  },
+  {
+   "klang": "buttons/blip",
+   "wort": "Bonusfrage",
+   "versatz": 0.05
+  },
+  {
+   "klang": "risers/air",
+   "wort": "Hundert",
+   "ausrichtung": "start",
+   "pegel": -24
+  },
+  {
+   "klang": "blips/tink",
+   "wort": "achtundneunzig",
+   "versatz": 0.0,
+   "pegel": -24,
+   "pan": -0.5
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "achtundneunzig",
+   "versatz": 0.2,
+   "pegel": -24,
+   "pan": 0.5
+  },
+  {
+   "klang": "blips/tink",
+   "wort": "achtundneunzig",
+   "versatz": 0.4,
+   "pegel": -24,
+   "pan": -0.5
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "achtundneunzig",
+   "versatz": 0.6000000000000001,
+   "pegel": -24,
+   "pan": 0.5
+  },
+  {
+   "klang": "blips/tink",
+   "wort": "achtundneunzig",
+   "versatz": 0.8,
+   "pegel": -24,
+   "pan": -0.5
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "achtundneunzig",
+   "versatz": 1.0,
+   "pegel": -24,
+   "pan": 0.5
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "Wechselst",
+   "ab": 54.25
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "Folg",
+   "versatz": -1.0
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Folg",
+   "versatz": -0.1,
+   "pan": 0.4
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "Folg",
+   "versatz": 0.25
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Rätsel",
+   "n": 1
+  }
+ ]
+}
