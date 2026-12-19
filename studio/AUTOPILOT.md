@@ -4,7 +4,7 @@ Diese Datei steuert die automatischen Läufe vom 14.12.2026 bis 10.01.2027 (vier
 
 Ziel des Inhabers: Follower-Wachstum (Wunsch: 10.000 in vier Wochen). Reichweite kommt aus Haltezeit: starker Hook, kein Durchhänger, Schluss, der zum Kommentieren oder Teilen einlädt.
 
-**Mischung (Wunsch des Inhabers ab 19.12.2026):** Nicht nur Wissensvideos. Abwechselnd ein **Spannungsvideo** (Formate `story`, `dilemma`, `geschichte`) und ein **Wissensvideo** (`raetsel`, `falle`, `kopf`, `warum`). **Jedes** Video beginnt mit einem unerwarteten ersten Satz und danach einer kurzen Pause wie ein Komma (`[pause 0.3]` am Ende von Zeile 1, Regeln in REGELBUCH § 1 „Regeln für jeden Hook“).
+**Mischung (Wunsch des Inhabers ab 19.12.2026):** Nicht nur Wissensvideos. Abwechselnd ein **Spannungsvideo** (Formate `story`, `dilemma`, `geschichte`) und ein **Wissensvideo** (`raetsel`, `falle`, `kopf`, `warum`). **Jedes** Video beginnt mit einem unerwarteten ersten Satz und danach einer kurzen Pause wie ein Komma (erster Satz allein in Zeile 1 ohne `[pause]`-Marke; `pausen.py` setzt die Pause automatisch auf 0,3 s; Regeln in REGELBUCH § 1 „Regeln für jeden Hook“).
 
 ## Feste Daten
 
