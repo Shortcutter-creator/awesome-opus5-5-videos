@@ -80,6 +80,8 @@ Wähle einen Typ pro Video und variiere ihn von Folge zu Folge.
 
 ### Regeln für jeden Hook
 
+- **Unerwarteter Einstieg (Wunsch des Inhabers, gilt für jedes Video):** Der erste Satz wirft den Zuschauer mitten in eine Lage, mit der er nicht rechnet, z. B. „Du hast gerade eine Bank ausgeraubt.“ oder „Er sieht seine Familie heute zum letzten Mal.“ Auch Wissensvideos starten so, als Szene statt als Behauptung („Du stehst im Supermarkt, und die Milch ist wieder ganz hinten.“).
+- **Nach dem ersten Satz eine kurze Pause, so kurz wie ein Komma:** Der erste Satz steht allein in Zeile 1 von `skript.txt` und endet mit `[pause 0.3]`. Nicht länger als 0,4 s, sonst wirkt es wie ein Hänger.
 - Erster Satz fertig nach **höchstens 3,5 s**, besser 3 s. Wer länger braucht, verliert die Leute. Ein Satz mit über 7 s Länge blieb in der Auswertung klar unter den schnellen Hooks.
 - Die Hook-Zeile hat **höchstens 6 Wörter**, wenn sie zusätzlich im Bild steht, und steht ab dem ersten Bild.
 - **Satz 2 sagt die These.** Kein "könnte", kein "vielleicht". Muster: "X kannst du nicht kaufen. Es soll dir Y verkaufen."

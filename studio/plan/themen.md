@@ -11,6 +11,8 @@ Formate:
 - **falle**: Alltagsfalle, die Geld oder Zeit kostet, mit Mechanik und einem konkreten Gegenmittel (Vorbild: produktionen/2026-12-14-supermarkt-plan)
 - **kopf**: Denkfehler oder Psycho-Effekt aus dem Alltag, mit einer bekannten Studie und einem „Du erkennst dich wieder“-Moment
 - **warum**: „Warum ist das eigentlich so?“ zu einem Alltagsding, überraschende Antwort
+- **story**: abgeschlossene Kurzgeschichte (~60 s) in Du- oder Er-Form mit Sprechstilen, unerwartetem ersten Satz, Spannung, überraschender Wendung am Ende und einer Frage für die Kommentare; fiktiv, Bildunterschrift mit „(Fiktive Geschichte)“ (Vorbild: produktionen/2026-12-20-bankraub)
+- **dilemma**: „Was würdest du tun?“ – eine spannende Lage, zwei Wege, die Folgen von beiden kurz durchgespielt; die Zuschauer stimmen in den Kommentaren ab (A oder B); fiktiv
 - **geschichte**: Fortsetzungsgeschichte in Teilen, Erzähler mit Sprechstilen ([flüstern]/[rufen]/[spannung]/[freude] in skript.txt), offenes Ende bis zum letzten Teil (Vorbild: produktionen/2026-12-21-paket-teil1 bis -teil4)
 
 | # | Wunschtermin | Format | Thema | Hook-Idee | Status |
@@ -19,6 +21,14 @@ Formate:
 | S2 | Di 22.12. A | geschichte | Serie „Das Paket“ Teil 2/4 (Frau Kessler, Hausmeister Brandt, Zettel) | „Ein Paket, das tickt.“ | vorproduziert + eingeplant am 16.12. (produktionen/2026-12-22-paket-teil2), nicht anfassen |
 | S3 | Mi 23.12. A | geschichte | Serie „Das Paket“ Teil 3/4 (Dachboden, Stimmen, Flucht) | „Drei Uhr zwölf. Du liegst wach.“ | vorproduziert + eingeplant am 16.12. (produktionen/2026-12-23-paket-teil3), nicht anfassen |
 | S4 | Do 24.12. A | geschichte | Serie „Das Paket“ Teil 4/4 Finale (Überraschungsfeier auf dem Dachboden) | „Heute ist der Vierundzwanzigste.“ | vorproduziert + eingeplant am 16.12. (produktionen/2026-12-24-paket-teil4), nicht anfassen |
+| G1 | So 20.12. A | story | Bankraub beim Spieleabend (Wendung: die Bank ist die Bank im Brettspiel) | „Du hast gerade eine Bank ausgeraubt.“ | vorproduziert + eingeplant am 19.12. (produktionen/2026-12-20-bankraub), nicht anfassen |
+| G2 | | story | Abschied für ein halbes Jahr (Wendung: er überwintert auf einer Forschungsstation in der Antarktis, am Ende Wiedersehen) | „Er sieht seine Familie heute zum letzten Mal.“ | offen |
+| G3 | | dilemma | Fund im Taxi: Behalten oder abgeben? | „Du findest 50.000 Euro im Taxi. Niemand hat dich gesehen.“ | offen |
+| G4 | | story | Anruf um 3 Uhr nachts von der eigenen Nummer (Wendung: harmlos, z. B. vertauschtes Handy) | „Um drei Uhr nachts ruft dich deine eigene Nummer an.“ | offen |
+| G5 | | dilemma | Ein Tag zurück in der Zeit, aber nur einmal | „Du kannst einen einzigen Tag noch einmal erleben.“ | offen |
+| G6 | | story | Der Fremde im Zug kennt deinen Namen (Wendung: dein alter Grundschullehrer) | „Der Fremde neben dir im Zug flüstert deinen Namen.“ | offen |
+| G7 | | story | Zehn Sekunden vor der Tür (Wendung: Escape-Room mit Freunden) | „Du hast noch zehn Sekunden. Dann schließt sich die Tür für immer.“ | offen |
+| G8 | | dilemma | Die Nachricht, die nicht für dich war | „Auf dem Handy deines besten Freundes leuchtet dein Name auf.“ | offen |
 | 1 | Mo 14.12. A | falle | Supermarkt-Psychologie: warum die Milch ganz hinten steht | „Der Supermarkt hat einen Plan für deinen Einkauf.“ | eingeplant (vorproduziert am 12.12.) |
 | 2 | | kopf | Geschenke: Warum teure Geschenke nicht mehr Freude machen (Flynn & Adams 2009) | „Dein teures Geschenk freut ihn weniger, als du denkst.“ | gepostet 14.12.2026 Slot B (eingeplant 12:00) |
 | 3 | | raetsel | Seerosen-Rätsel (CRT-Frage 3, Frederick 2005) | „Die meisten raten hier falsch. Du auch?“ | gepostet 15.12.2026 Slot A (eingeplant 18:00) |
