@@ -35,7 +35,7 @@ Formate:
 | 14 | Fr 25.12. A | kopf | Warum nach dem Essen trotzdem Nachtisch reinpasst (sensorisch-spezifische Sättigung) | „Du bist satt. Und trotzdem passt der Nachtisch rein.“ | offen |
 | 15 | | kopf | Verlustaversion: Verlieren tut doppelt so weh wie Gewinnen freut (Kahneman & Tversky 1979) | „10 € verlieren ärgert dich mehr, als 10 € finden dich freut.“ | offen |
 | 16 | | warum | Warum die besten Ideen unter der Dusche kommen (Inkubation, Baird et al. 2012) | „Deine beste Idee kommt nicht am Schreibtisch.“ | offen |
-| 17 | | raetsel | Monty-Hall-Problem | „Wechselst du die Tür? Fast alle sagen nein.“ | offen |
+| 17 | | raetsel | Monty-Hall-Problem | „Wechselst du die Tür? Fast alle sagen nein.“ | in Arbeit 19.12.2026 Slot A |
 | 18 | | falle | Gutschein-Falle: Wie viele Gutscheine nie eingelöst werden | „Dieser Gutschein ist ein Geschenk für den Laden, nicht für dich.“ | offen |
 | 19 | | kopf | Planungsfehlschluss: Warum alles länger dauert als geplant (Buehler, Griffin & Ross 1994) | „Du planst eine Stunde. Es werden drei. Jedes Mal.“ | offen |
 | 20 | | warum | Ohrwürmer: Warum Lieder im Kopf hängen bleiben (Jakubowski et al. 2016) | „Dieses Lied hast du gleich im Kopf. Und zwar den ganzen Tag.“ | offen |
