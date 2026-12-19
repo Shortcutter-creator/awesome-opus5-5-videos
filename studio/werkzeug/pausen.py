@@ -3,6 +3,7 @@
 Aufruf:  python werkzeug/pausen.py videos/<ordner> [--messen] [--satz=0.38] [--komma=0.22]
   --messen   nur zeigen, was gekürzt würde
 Grenzen: nach . ? ! höchstens 0,38 s, nach , : ; höchstens 0,22 s, sonst 0,12 s Pause.
+Nach dem ersten Satz immer genau eine kurze Hook-Pause von höchstens 0,3 s (wie ein Komma), unabhängig von --satz.
 Geschnitten wird nur in wirklich leisen Stellen, mit kurzer Blende. Die vorige Fassung landet in stimme/vor-pausen/.
 Nur Standardbibliothek (wave + array), läuft auf Mac und Windows.
 """
@@ -20,6 +21,7 @@ from pathlib import Path
 from gemeinsam import konsole_utf8, rel, video_ordner
 
 MAX_SATZ, MAX_KOMMA, MAX_WORT = 0.38, 0.22, 0.12
+HOOK_PAUSE = 0.3  # Wunsch des Inhabers: nach dem ersten Satz kurz innehalten, wie bei einem Komma
 BLENDE = 0.012     # s Überblendung an jeder Schnittstelle
 STILL_DB = -40     # unter diesem Pegel (10-ms-Rahmen) gilt der Ton als Pause
 
@@ -94,6 +96,7 @@ def main() -> None:
     daten, sr = lies(wav)
     laenge = len(daten) / sr
 
+    erster = next((i for i, w in enumerate(ws) if re.search(r"[.?!…]$", w["w"])), -1)
     geschuetzt = [(s["s"], s["s"] + s["dauer"] + 0.3) for s in d.get("stille", [])]
     schnitte = []  # (start, ende, wort davor, wort danach, länge vorher)
     for a, b in stillen(daten, sr):
@@ -105,7 +108,7 @@ def main() -> None:
         if not kandidaten:
             continue
         i = min(kandidaten, key=lambda i: abs(ws[i]["e"] - a))
-        zuviel = (b - a) - grenze(ws[i]["w"])
+        zuviel = (b - a) - (HOOK_PAUSE if i == erster else grenze(ws[i]["w"]))
         if zuviel < 0.05:
             continue
         mitte = (a + b) / 2

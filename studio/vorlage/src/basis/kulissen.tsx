@@ -199,8 +199,8 @@ export const Tuete: React.FC<{ farbe?: string }> = ({ farbe = "#e8c48a" }) => (
   <g><path d="M-80 -60 L 80 -60 L 96 120 L -96 120 Z" fill={farbe} {...st} /><path d="M-40 -60 q 40 -70 80 0" fill="none" stroke={INK} strokeWidth={9} />
     <rect x={-50} y={-100} width={40} height={60} fill="#00a862" {...st} strokeWidth={5} /><circle cx={30} cy={-80} r={30} fill={C.red} {...st} strokeWidth={5} /></g>
 );
-export const Geldschein: React.FC<{ wert?: string }> = ({ wert = "50" }) => (
-  <g transform="rotate(-6)"><rect x={-90} y={-46} width={180} height={92} rx={8} fill="#9fd8b0" {...st} strokeWidth={6} /><circle cx={0} cy={0} r={28} fill="none" stroke={INK} strokeWidth={5} />
+export const Geldschein: React.FC<{ wert?: string; farbe?: string }> = ({ wert = "50", farbe = "#9fd8b0" }) => (
+  <g transform="rotate(-6)"><rect x={-90} y={-46} width={180} height={92} rx={8} fill={farbe} {...st} strokeWidth={6} /><circle cx={0} cy={0} r={28} fill="none" stroke={INK} strokeWidth={5} />
     <text x={-70} y={-12} fontSize={30} fontWeight={900} fill={INK}>{wert}</text><text x={70} y={34} fontSize={30} fontWeight={900} fill={INK} textAnchor="end">€</text></g>
 );
 export const Karte: React.FC<{ farbe?: string }> = ({ farbe = "#3a4a6b" }) => (

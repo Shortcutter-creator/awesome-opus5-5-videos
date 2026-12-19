@@ -1,0 +1,148 @@
+{
+ "bett": {
+  "klang": "musikbett/pop_upbeat",
+  "wort": "Richtig",
+  "lautstaerke": 0.2
+ },
+ "cues": [
+  {
+   "klang": "geschichte/drone",
+   "t": 0.0,
+   "pegel": -15,
+   "laenge": 41.09
+  },
+  {
+   "klang": "whooshes/dark",
+   "wort": "Du",
+   "pegel": -14
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "ausgeraubt",
+   "pegel": -12
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "120",
+   "pegel": -12
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "wohin",
+   "pegel": -16
+  },
+  {
+   "klang": "risers/dark",
+   "wort": "Glaubst",
+   "pegel": -18
+  },
+  {
+   "klang": "swipes/cloth",
+   "wort": "Pullover",
+   "pegel": -12
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "dick",
+   "pegel": -14
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Socken",
+   "pegel": -12
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "auffällig",
+   "pegel": -14
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "Herz",
+   "pegel": -10,
+   "laenge": 6.0
+  },
+  {
+   "klang": "risers/tension",
+   "wort": "starrt",
+   "pegel": -18
+  },
+  {
+   "klang": "geschichte/ticken",
+   "wort": "zählt",
+   "pegel": -14,
+   "laenge": 4.5
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Einmal",
+   "pegel": -10
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Zweimal",
+   "pegel": -10
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "fehlen",
+   "pegel": -10
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "Blicke",
+   "pegel": -10,
+   "laenge": 4.0
+  },
+  {
+   "klang": "swipes/cloth",
+   "wort": "schiebst",
+   "pegel": -12
+  },
+  {
+   "klang": "risers/build",
+   "wort": "rutscht",
+   "pegel": -16
+  },
+  {
+   "klang": "foley/domino",
+   "wort": "Ärmel",
+   "pegel": -8
+  },
+  {
+   "klang": "switches/on",
+   "wort": "Betrug",
+   "pegel": -8
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "Betrug",
+   "pegel": -10
+  },
+  {
+   "klang": "dings/ding_2045",
+   "wort": "Gefängnis",
+   "pegel": -16
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Runden",
+   "pegel": -14
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "Brettspiel",
+   "pegel": -16
+  },
+  {
+   "klang": "geschichte/konfetti",
+   "wort": "Spieleabend",
+   "pegel": -14
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Wer",
+   "pegel": -16
+  }
+ ]
+}

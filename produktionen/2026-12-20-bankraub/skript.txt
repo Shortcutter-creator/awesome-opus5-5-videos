@@ -1,0 +1,17 @@
+# Bankraub · Kurzgeschichte mit Wendung · Marken am Zeilenanfang: [spannung] [flüstern] [rufen] [freude] · [pause s] = gewollte Stille
+[spannung] Du hast gerade eine Bank ausgeraubt.
+[spannung] {120 Millionen.|Hundertzwanzig Millionen.} Und du weißt nicht, wohin damit.
+[flüstern] Keiner hat es gesehen. Glaubst du.
+[spannung] Unter den Pullover? Zu dick. In die Socken? Zu auffällig.
+[spannung] Dein Herz rast. Die anderen sind noch im Raum. Direkt neben dir.
+[flüstern] Einer starrt dich an. Hat er was gemerkt? [pause 0.4]
+[spannung] Dann zählt jemand das Geld nach. Einmal. Zweimal. Und wird ganz still.
+[rufen] Da fehlen {120 Millionen!|hundertzwanzig Millionen!}
+[spannung] Alle Blicke wandern zu dir. Ganz langsam.
+[flüstern] Du schiebst die Scheine unter den Tisch. [pause 0.4]
+[spannung] Und genau in dem Moment rutscht ein Bündel aus deinem Ärmel. [pause 0.5]
+[rufen] Betrug! Ab ins Gefängnis! Drei Runden aussetzen!
+[freude] Richtig gehört. Die Bank war die Bank im Brettspiel. Beim Spieleabend mit der Familie.
+[freude] Und ganz ehrlich: Jede Familie hat so jemanden.
+Wer ist das bei euch? Markier ihn in den Kommentaren!
+[freude] Folg mir für mehr Geschichten!
