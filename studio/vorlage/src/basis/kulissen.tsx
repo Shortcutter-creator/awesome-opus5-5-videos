@@ -12,7 +12,7 @@ export const SEE = { y: 830, rx: 440, ry: 250 };
 const INK = C.ink;
 const st = { stroke: INK, strokeWidth: 7, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 
-export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "treppenhaus" | "dachtuer" | "dachboden" | "fabrik" | "show" | "leer";
+export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "treppenhaus" | "dachtuer" | "dachboden" | "fabrik" | "show" | "flughafen" | "eis" | "polarnacht" | "leer";
 
 const Fenster: React.FC<{ x: number; y: number; w: number; h: number; nacht?: boolean }> = ({ x, y, w, h, nacht }) => (
   <g>
@@ -146,6 +146,30 @@ export const Kulisse: React.FC<{ name: KulissenName; t?: number }> = ({ name, t 
         <rect x={0} y={BODEN - 120} width={1080} height={100} fill="#c94f7c" {...st} /><path d={`M0 ${BODEN - 80} L 1080 ${BODEN - 80}`} stroke="#ffd23f" strokeWidth={8} strokeDasharray="40 30" />
         <rect x={0} y={BODEN - 20} width={1080} height={700} fill="#2a1650" /><path d={`M0 ${BODEN - 20} L 1080 ${BODEN - 20}`} stroke={INK} strokeWidth={8} />
         {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${i * 140 - 80} 1920 L ${540 + (i - 4) * 60} ${BODEN - 20}`} stroke="rgba(255,255,255,0.08)" strokeWidth={5} />)}</g>;
+    case "flughafen":
+      return <g>{wand("#e4ecf3", "#c7ccd3", true)}
+        <rect x={40} y={200} width={1000} height={560} rx={10} fill="#9fd6f5" {...st} />
+        {[290, 540, 790].map((x) => <path key={x} d={`M${x} 200 L ${x} 760`} stroke={INK} strokeWidth={8} />)}
+        <path d="M40 640 L 1040 640 L 1040 760 L 40 760 Z" fill="#8a919c" {...st} />
+        <path d="M120 600 q 40 -40 80 0 q 30 -30 70 0 Z" fill="#fff" /><path d="M700 330 q 40 -40 80 0 q 30 -30 70 0 Z" fill="#fff" />
+        <g transform="translate(560 560)"><Flugzeug s={1.2} /></g>
+        <rect x={300} y={830} width={480} height={150} rx={10} fill="#1d2433" {...st} />
+        <text x={540} y={882} textAnchor="middle" fontSize={34} fontWeight={900} fill="#ffd23f" fontFamily={HEAD}>ABFLUG</text>
+        <text x={540} y={940} textAnchor="middle" fontSize={30} fontWeight={800} fill="#fff" fontFamily={HEAD}>GATE 7 · BOARDING</text>
+        {[80, 220, 860, 1000].map((x) => <g key={x}><rect x={x - 50} y={1110} width={100} height={70} rx={12} fill="#3d6fb5" {...st} /><rect x={x - 46} y={1180} width={8} height={90} fill={INK} /><rect x={x + 38} y={1180} width={8} height={90} fill={INK} /></g>)}</g>;
+    case "eis":
+    case "polarnacht": {
+      const nacht = name === "polarnacht";
+      return <g><rect x={0} y={0} width={1080} height={BODEN} fill={nacht ? "#0d1633" : "#bfe3f7"} />
+        {nacht ? Array.from({ length: 40 }, (_, i) => <circle key={i} cx={(i * 263) % 1080} cy={(i * 137) % 900 + 40} r={i % 3 ? 3 : 5} fill="#fff" opacity={0.5 + 0.5 * Math.abs(Math.sin(t * 0.8 + i))} />)
+          : <circle cx={860} cy={240} r={70} fill="#fff7b0" />}
+        {nacht && <path d="M-50 380 Q 300 200 560 330 T 1130 260" stroke="#4dffb0" strokeWidth={70} fill="none" opacity={0.18 + 0.06 * Math.sin(t)} strokeLinecap="round" />}
+        <path d="M0 760 L 160 600 L 300 720 L 470 560 L 640 740 L 820 610 L 1080 760 Z" fill={nacht ? "#2a3a62" : "#e9f6ff"} {...st} />
+        <rect x={0} y={760} width={1080} height={1160} fill={nacht ? "#33456e" : "#f6fbff"} />
+        <path d="M0 760 L 1080 760" stroke={INK} strokeWidth={6} />
+        {Array.from({ length: 6 }, (_, i) => <path key={i} d={`M${i * 200 - 40} ${880 + (i % 3) * 140} q 80 -24 160 0`} stroke={nacht ? "#4a5f8f" : "#cfe6f5"} strokeWidth={8} fill="none" strokeLinecap="round" />)}
+        </g>;
+    }
     default:
       return <g>{wand(C.paper, "#f0e2bf")}</g>;
   }
@@ -435,3 +459,55 @@ export const Tuer: React.FC<{ nr: number; offen?: number; inhalt?: "auto" | "zie
     </g>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Reisen und Antarktis: Flugzeug, Forschungsstation, Koffer, Kalender (Kästchen zum Durchstreichen)
+// ---------------------------------------------------------------------------
+/** Flugzeug von der Seite, Nase rechts, um (0,0). */
+export const Flugzeug: React.FC<{ s?: number; farbe?: string }> = ({ s = 1, farbe = "#ffffff" }) => (
+  <g transform={`scale(${s})`}>
+    <path d="M-260 -10 L -300 -110 L -250 -110 L -170 -30 Z" fill="#ff3d7f" {...st} />
+    <path d="M-280 -30 Q -280 -50 -240 -50 L 200 -50 Q 270 -50 290 -10 Q 270 30 200 30 L -240 30 Q -280 30 -280 -30 Z" fill={farbe} {...st} />
+    <path d="M-40 0 L -150 110 L -100 110 L 40 10 Z" fill="#c9d3dc" {...st} />
+    {Array.from({ length: 8 }, (_, i) => <circle key={i} cx={-180 + i * 44} cy={-18} r={10} fill="#7fd3ff" stroke={INK} strokeWidth={4} />)}
+    <path d="M240 -40 Q 268 -36 280 -14 L 244 -14 Z" fill="#2b2f3a" />
+  </g>
+);
+
+/** Forschungsstation auf Stelzen, Fußpunkt (0,0). licht 0..1 = Fenster leuchten. */
+export const Station: React.FC<{ s?: number; licht?: number }> = ({ s = 1, licht = 0 }) => (
+  <g transform={`scale(${s})`}>
+    {[-200, -80, 80, 200].map((x) => <rect key={x} x={x - 12} y={-150} width={24} height={150} fill="#8a96a6" {...st} strokeWidth={5} />)}
+    <rect x={-250} y={-330} width={500} height={180} rx={10} fill="#ff6a3d" {...st} />
+    <rect x={-250} y={-200} width={500} height={24} fill="#ffd23f" {...st} strokeWidth={5} />
+    {[-190, -100, -10, 80, 170].map((x) => <rect key={x} x={x} y={-300} width={56} height={70} rx={6} fill={licht > 0.5 ? "#ffe27a" : "#bfe9ff"} {...st} strokeWidth={5} />)}
+    <path d="M150 -330 L 150 -420 M 150 -420 L 200 -400 L 150 -380" stroke={INK} strokeWidth={6} fill="#fff" />
+    <circle cx={-170} cy={-360} r={30} fill="#fff" {...st} strokeWidth={5} />
+  </g>
+);
+
+/** Koffer mit Griff, Fußpunkt (0,0). */
+export const Koffer: React.FC<{ s?: number; farbe?: string }> = ({ s = 1, farbe = "#00a6d6" }) => (
+  <g transform={`scale(${s})`}>
+    <path d="M-40 -230 L -40 -270 L 40 -270 L 40 -230" stroke={INK} strokeWidth={12} fill="none" />
+    <rect x={-110} y={-230} width={220} height={210} rx={22} fill={farbe} {...st} />
+    {[-50, 0, 50].map((x) => <path key={x} d={`M${x} -220 L ${x} -30`} stroke={INK} strokeWidth={5} opacity={0.4} />)}
+    <rect x={-60} y={-160} width={120} height={50} rx={6} fill="#ffd23f" {...st} strokeWidth={5} />
+    <circle cx={-80} cy={-8} r={14} fill={INK} /><circle cx={80} cy={-8} r={14} fill={INK} />
+  </g>
+);
+
+/** Kalender mit 180 Kästchen (18 × 10), um (0,0); durch = wie viele schon durchgestrichen sind (0..180). */
+export const Kalender: React.FC<{ s?: number; durch?: number; titel?: string }> = ({ s = 1, durch = 0, titel = "180 TAGE" }) => (
+  <g transform={`scale(${s})`}>
+    <rect x={-300} y={-260} width={600} height={520} rx={18} fill="#fffaf0" {...st} />
+    <rect x={-300} y={-260} width={600} height={100} rx={18} fill="#ff3d7f" {...st} />
+    {[-200, -70, 70, 200].map((x) => <rect key={x} x={x - 10} y={-290} width={20} height={60} rx={8} fill="#c9d3dc" {...st} strokeWidth={5} />)}
+    <text x={0} y={-188} textAnchor="middle" fontSize={56} fontWeight={900} fill="#fff" fontFamily={HEAD}>{titel}</text>
+    {Array.from({ length: 180 }, (_, i) => {
+      const c = i % 18, r = Math.floor(i / 18), x = -270 + c * 30, y = -140 + r * 38, d = i < Math.floor(durch);
+      return <g key={i}><rect x={x} y={y} width={24} height={30} rx={3} fill={d ? "#ffe0ea" : "#fff"} stroke={INK} strokeWidth={2.5} />
+        {d && <path d={`M${x + 3} ${y + 4} L ${x + 21} ${y + 26} M ${x + 21} ${y + 4} L ${x + 3} ${y + 26}`} stroke="#ff3d7f" strokeWidth={4} strokeLinecap="round" />}</g>;
+    })}
+  </g>
+);

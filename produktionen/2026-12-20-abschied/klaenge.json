@@ -1,0 +1,254 @@
+{
+ "bett": {
+  "klang": "musikbett/kalimba_sanft",
+  "wort": "Antarktis",
+  "lautstaerke": 0.2
+ },
+ "cues": [
+  {
+   "klang": "geschichte/drone",
+   "t": 0.0,
+   "pegel": -16,
+   "laenge": 40.5
+  },
+  {
+   "klang": "impacts/deep",
+   "t": 0.05,
+   "pegel": -14
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "letzten",
+   "pegel": -14
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Koffer",
+   "pegel": -15
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Deine",
+   "ab": 5,
+   "pegel": -18,
+   "pan": 0.4
+  },
+  {
+   "klang": "swipes/cloth",
+   "wort": "klammert",
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Am",
+   "pegel": -15,
+   "pan": -0.4
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "Flughafen",
+   "pegel": -18
+  },
+  {
+   "klang": "swipes/cloth",
+   "wort": "umarmt",
+   "pegel": -15
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "fest",
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/dark",
+   "wort": "hingehst",
+   "pegel": -17,
+   "pan": 0.4
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Denn",
+   "pegel": -15,
+   "pan": -0.5
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Straßen",
+   "pegel": -15
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "Straßen",
+   "pegel": -17,
+   "versatz": 0.35
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "Bäume",
+   "pegel": -15
+  },
+  {
+   "klang": "glitch/hit2",
+   "wort": "Bäume",
+   "pegel": -17,
+   "versatz": 0.35
+  },
+  {
+   "klang": "pops/plink3",
+   "wort": "Kinder",
+   "pegel": -15
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "Kinder",
+   "pegel": -17,
+   "versatz": 0.35
+  },
+  {
+   "klang": "whooshes/windy",
+   "wort": "Nur",
+   "pegel": -13
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "Eis",
+   "pegel": -15
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Flugzeug",
+   "pegel": -14,
+   "pan": 0.5
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "monatelang",
+   "pegel": -16
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "Sonne",
+   "pegel": -14
+  },
+  {
+   "klang": "einzeln/sub_sink",
+   "wort": "wochenlang",
+   "pegel": -14
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Kommst",
+   "pegel": -14
+  },
+  {
+   "klang": "swipes/glide",
+   "wort": "kniest",
+   "pegel": -17,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Kalender",
+   "pegel": -14
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Hundertachtzig",
+   "pegel": -16
+  },
+  {
+   "klang": "micro/tick",
+   "wort": "durchstreichen",
+   "pegel": -14,
+   "versatz": 0.2
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "Versprochen",
+   "pegel": -16,
+   "versatz": 0.35
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "steigst",
+   "pegel": -15
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "ein",
+   "ab": 38,
+   "pegel": -16
+  },
+  {
+   "klang": "risers/air",
+   "wort": "Antarktis",
+   "pegel": -16,
+   "ausrichtung": "spitze"
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "Antarktis",
+   "pegel": -13
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "Antarktis",
+   "pegel": -15
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Forschungsstation",
+   "pegel": -14
+  },
+  {
+   "klang": "dings/ding_1822",
+   "wort": "halbes",
+   "pegel": -15
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Hundertachtzig",
+   "n": 2,
+   "pegel": -15,
+   "pan": -0.4
+  },
+  {
+   "klang": "rolls/fastroll",
+   "wort": "Tage",
+   "pegel": -18,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "durchgestrichen",
+   "pegel": -14,
+   "versatz": 0.3
+  },
+  {
+   "klang": "geschichte/tuer",
+   "wort": "Tür",
+   "n": 2,
+   "pegel": -13
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "lässt",
+   "pegel": -15
+  },
+  {
+   "klang": "geschichte/konfetti",
+   "wort": "los",
+   "pegel": -17
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "Könntest",
+   "pegel": -14
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Folg",
+   "pegel": -15
+  }
+ ]
+}
