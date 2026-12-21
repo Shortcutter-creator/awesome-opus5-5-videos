@@ -49,7 +49,7 @@ Formate:
 | 18 | | falle | Gutschein-Falle: Wie viele Gutscheine nie eingelöst werden | „Dieser Gutschein ist ein Geschenk für den Laden, nicht für dich.“ | offen |
 | 19 | | kopf | Planungsfehlschluss: Warum alles länger dauert als geplant (Buehler, Griffin & Ross 1994) | „Du planst eine Stunde. Es werden drei. Jedes Mal.“ | offen |
 | 20 | | warum | Ohrwürmer: Warum Lieder im Kopf hängen bleiben (Jakubowski et al. 2016) | „Dieses Lied hast du gleich im Kopf. Und zwar den ganzen Tag.“ | offen |
-| 21 | | raetsel | Spielerfehlschluss: 5-mal Kopf, was kommt jetzt? | „Fünfmal Kopf hintereinander. Worauf setzt du?“ | offen |
+| 21 | | raetsel | Spielerfehlschluss: 5-mal Kopf, was kommt jetzt? | „Fünfmal Kopf hintereinander. Worauf setzt du?“ | in Arbeit 21.12.2026 Slot B |
 | 22 | | falle | Preise auf ,99: Linksziffer-Effekt (Thomas & Morwitz 2005) | „4,99 € fühlt sich nach 4 an. Ist es aber nicht.“ | offen |
 | 23 | Mi 30.12. A | kopf | Warum Neujahrsvorsätze scheitern und was hilft (Wenn-dann-Pläne, Gollwitzer) | „Dein Vorsatz scheitert nicht an dir. Er scheitert an einem Satz.“ | offen |
 | 24 | Do 31.12. A | warum | Silvester: Warum man beim Böller zuckt, obwohl man es weiß (Schreckreflex) | „Du weißt, dass es knallt. Und du zuckst trotzdem.“ | offen |
