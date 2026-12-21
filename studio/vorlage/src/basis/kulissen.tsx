@@ -12,7 +12,7 @@ export const SEE = { y: 830, rx: 440, ry: 250 };
 const INK = C.ink;
 const st = { stroke: INK, strokeWidth: 7, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 
-export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "treppenhaus" | "dachtuer" | "dachboden" | "fabrik" | "show" | "flughafen" | "eis" | "polarnacht" | "leer";
+export type KulissenName = "supermarkt" | "kueche" | "wohnzimmer" | "buero" | "strasse" | "weihnachten" | "schlafzimmer" | "laden" | "see" | "treppenhaus" | "dachtuer" | "dachboden" | "fabrik" | "show" | "flughafen" | "eis" | "polarnacht" | "kasino" | "leer";
 
 const Fenster: React.FC<{ x: number; y: number; w: number; h: number; nacht?: boolean }> = ({ x, y, w, h, nacht }) => (
   <g>
@@ -157,6 +157,12 @@ export const Kulisse: React.FC<{ name: KulissenName; t?: number }> = ({ name, t 
         <text x={540} y={882} textAnchor="middle" fontSize={34} fontWeight={900} fill="#ffd23f" fontFamily={HEAD}>ABFLUG</text>
         <text x={540} y={940} textAnchor="middle" fontSize={30} fontWeight={800} fill="#fff" fontFamily={HEAD}>GATE 7 · BOARDING</text>
         {[80, 220, 860, 1000].map((x) => <g key={x}><rect x={x - 50} y={1110} width={100} height={70} rx={12} fill="#3d6fb5" {...st} /><rect x={x - 46} y={1180} width={8} height={90} fill={INK} /><rect x={x + 38} y={1180} width={8} height={90} fill={INK} /></g>)}</g>;
+    case "kasino":
+      return <g><rect x={0} y={0} width={1080} height={BODEN} fill="#5a1a2b" />
+        {Array.from({ length: 8 }, (_, i) => <rect key={i} x={i * 140 + 20} y={0} width={60} height={BODEN} fill="#6b2236" />)}
+        {[200, 540, 880].map((x) => <g key={x}><path d={`M${x} 0 L ${x} 120`} stroke={INK} strokeWidth={6} /><path d={`M${x - 90} 190 L ${x + 90} 190 L ${x + 50} 120 L ${x - 50} 120 Z`} fill="#ffd23f" {...st} /><path d={`M${x - 90} 190 L ${x - 260} ${BODEN} L ${x + 260} ${BODEN} L ${x + 90} 190 Z`} fill="#fff4c2" opacity={0.08} /></g>)}
+        <rect x={0} y={BODEN - 20} width={1080} height={700} fill="#2c0f18" /><path d={`M0 ${BODEN - 20} L 1080 ${BODEN - 20}`} stroke={INK} strokeWidth={8} />
+        <rect x={-20} y={BODEN - 170} width={1120} height={150} rx={20} fill="#1f7a4a" {...st} /><path d={`M0 ${BODEN - 150} L 1080 ${BODEN - 150}`} stroke="#ffd23f" strokeWidth={6} opacity={0.6} /></g>;
     case "eis":
     case "polarnacht": {
       const nacht = name === "polarnacht";
@@ -511,3 +517,38 @@ export const Kalender: React.FC<{ s?: number; durch?: number; titel?: string }> 
     })}
   </g>
 );
+
+/** Münze, Mitte (0,0), Radius 110 bei s=1. `kopf` zeigt die Kopfseite (Profil), sonst die Zahlseite („1“). `flip` 0..1 = Anteil einer halben Drehung (dünn bei 0,5). */
+export const Muenze: React.FC<{ s?: number; kopf?: boolean; flip?: number; farbe?: string }> = ({ s = 1, kopf = true, flip = 0, farbe = "#f2c14e" }) => {
+  const sy = Math.max(0.06, Math.abs(Math.cos(flip * Math.PI)));
+  return (
+    <g transform={`scale(${s} ${s * sy})`}>
+      <circle r={110} fill="#c9962e" {...st} transform="translate(0 10)" />
+      <circle r={110} fill={farbe} {...st} />
+      <circle r={86} fill="none" stroke="#c9962e" strokeWidth={8} />
+      {sy > 0.25 ? (kopf
+        ? <g><circle cx={6} cy={-18} r={36} fill="#c9962e" /><path d="M-26 -6 q -16 8 -8 16 l 10 2 M-30 50 q 34 -44 70 0 Z" fill="#c9962e" stroke="#c9962e" strokeWidth={8} /></g>
+        : <text x={0} y={42} textAnchor="middle" fontSize={130} fontWeight={900} fill="#c9962e" fontFamily={HEAD}>1</text>) : null}
+    </g>
+  );
+};
+/** Roulette-Kessel in Aufsicht, Mitte (0,0), Radius 260 bei s=1. `dreh` Grad für den Kessel, `kugel` Grad für die Kugel (null = keine). */
+export const Roulette: React.FC<{ s?: number; dreh?: number; kugel?: number | null }> = ({ s = 1, dreh = 0, kugel = null }) => {
+  const n = 18, r1 = 240, r2 = 150;
+  return (
+    <g transform={`scale(${s})`}>
+      <circle r={270} fill="#7a4a2a" {...st} />
+      <g transform={`rotate(${dreh})`}>
+        {Array.from({ length: n }, (_, i) => {
+          const a0 = (i / n) * 2 * Math.PI, a1 = ((i + 1) / n) * 2 * Math.PI;
+          const p = (r: number, a: number) => `${r * Math.cos(a)} ${r * Math.sin(a)}`;
+          return <path key={i} d={`M${p(r2, a0)} L ${p(r1, a0)} A ${r1} ${r1} 0 0 1 ${p(r1, a1)} L ${p(r2, a1)} A ${r2} ${r2} 0 0 0 ${p(r2, a0)} Z`} fill={i === 0 ? "#1f9a55" : i % 2 ? "#1d1d24" : "#d6283b"} stroke="#e9d9a8" strokeWidth={4} />;
+        })}
+        <circle r={r2} fill="#b07a45" {...st} />
+        <circle r={60} fill="#e9c46a" {...st} />
+        {[0, 90, 180, 270].map((w) => <rect key={w} x={-10} y={-130} width={20} height={80} rx={8} fill="#e9c46a" {...st} strokeWidth={5} transform={`rotate(${w})`} />)}
+      </g>
+      {kugel !== null ? <circle cx={200 * Math.cos((kugel * Math.PI) / 180)} cy={200 * Math.sin((kugel * Math.PI) / 180)} r={18} fill="#fff" {...st} strokeWidth={5} /> : null}
+    </g>
+  );
+};

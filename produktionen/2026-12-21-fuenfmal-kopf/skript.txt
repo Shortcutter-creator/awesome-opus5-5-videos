@@ -1,0 +1,19 @@
+# Spielerfehlschluss-Rätsel · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Fünfmal Kopf hintereinander!
+Worauf setzt du jetzt? Du hast {5|fünf} Sekunden!
+Die meisten liegen hier falsch!
+Dein Kumpel wirft eine ganz normale Münze.
+Kopf. Kopf. Kopf. Kopf. Und wieder Kopf!
+Jetzt wirft er ein sechstes Mal. Kopf oder Zahl? [pause 5.3]
+Zahl ist jetzt endlich dran, oder? [pause 0.4]
+Falsch!
+Die Münze hat kein Gedächtnis.
+Jeder Wurf ist wieder fünfzig zu fünfzig.
+Klar, sechsmal Kopf ist selten: nur einmal in {64|vierundsechzig} Fällen.
+Aber fünf Würfe sind schon passiert. Offen ist nur noch einer.
+Die richtige Antwort lautet: [pause 0.4]
+Egal! Kopf und Zahl sind genau gleich wahrscheinlich!
+{1913|Neunzehnhundertdreizehn} kam in Monte Carlo beim Roulette {26-mal|sechsundzwanzigmal} hintereinander Schwarz.
+Viele setzten immer wieder auf Rot. Und verloren!
+Bonusfrage: Was ist wahrscheinlicher? Kopf, Kopf, Kopf, Kopf oder Kopf, Zahl, Kopf, Zahl?
+Folg mir für mehr Rätsel!
