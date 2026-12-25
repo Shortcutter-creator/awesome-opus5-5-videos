@@ -42,7 +42,7 @@ Formate:
 | 11 | | raetsel | Rabatt-Rätsel: Sind 50 % plus 20 % Rabatt 70 %? | „50 % Rabatt und dann nochmal 20 %. Wie viel sparst du?“ | gepostet 18.12.2026 Slot A (eingeplant 18:00) |
 | 12 | | falle | „Kostenloser Versand ab 50 €“: Warum wir mehr kaufen als geplant | „Kostenloser Versand kostet dich mehr als der Versand.“ | offen |
 | 13 | Mi 23.12. B | warum | Warum Vorfreude glücklicher macht als das Geschenk selbst (Nawijn 2010) | „Das Schönste an Weihnachten ist vorbei, bevor du auspackst.“ | verpasst: Lauf 23.12. Slot B ausgefallen, Thema an Weihnachten gebunden |
-| 14 | Fr 25.12. A | kopf | Warum nach dem Essen trotzdem Nachtisch reinpasst (sensorisch-spezifische Sättigung) | „Du bist satt. Und trotzdem passt der Nachtisch rein.“ | in Arbeit 25.12.2026 Slot A |
+| 14 | Fr 25.12. A | kopf | Warum nach dem Essen trotzdem Nachtisch reinpasst (sensorisch-spezifische Sättigung) | „Du bist satt. Und trotzdem passt der Nachtisch rein.“ | gepostet 25.12.2026 Slot A (eingeplant 18:00) |
 | 15 | | kopf | Verlustaversion: Verlieren tut doppelt so weh wie Gewinnen freut (Kahneman & Tversky 1979) | „10 € verlieren ärgert dich mehr, als 10 € finden dich freut.“ | offen |
 | 16 | | warum | Warum die besten Ideen unter der Dusche kommen (Inkubation, Baird et al. 2012) | „Deine beste Idee kommt nicht am Schreibtisch.“ | offen |
 | 17 | | raetsel | Monty-Hall-Problem | „Wechselst du die Tür? Fast alle sagen nein.“ | gepostet 19.12.2026 Slot A (eingeplant 18:00) |
