@@ -374,7 +374,7 @@ export const Festtafel: React.FC<{ t: number; y?: number }> = ({ t, y = 1060 }) 
 /** Weihnachtsmütze, x/y = Mitte der Krempe. Für eine Figur bei (fx, fy, s): x = fx, y = fy - 655·s. */
 export const Muetze: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <path d="M-110 0 Q -60 -170 40 -190 Q 120 -170 150 -60" fill={C.red} {...st} /><circle cx={150} cy={-50} r={30} fill="#fff" {...st} strokeWidth={5} />
+    <path d="M-110 0 Q -60 -170 40 -190 Q 120 -170 150 -60 L 112 0 Z" fill={C.red} {...st} /><circle cx={150} cy={-50} r={30} fill="#fff" {...st} strokeWidth={5} />
     <rect x={-125} y={-30} width={250} height={56} rx={28} fill="#fff" {...st} />
   </g>
 );
@@ -552,3 +552,72 @@ export const Roulette: React.FC<{ s?: number; dreh?: number; kugel?: number | nu
     </g>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Essen & Festessen (25.12.): alles steht mit der Unterkante bei (0,0), Tellerbreite ca. 260 px bei s=1.
+// ---------------------------------------------------------------------------
+/** Esstisch mit Tischdecke bis zum Boden, y = hintere Tischkante. Figuren vorher zeichnen, Speisen danach bei y + 60. */
+export const Esstisch: React.FC<{ y?: number; farbe?: string }> = ({ y = 1010, farbe = C.red }) => (
+  <g>
+    <path d={`M70 ${y} L 1010 ${y} L 1060 ${y + 90} L 20 ${y + 90} Z`} fill="#fff" {...st} />
+    <path d={`M20 ${y + 90} L 1060 ${y + 90} L 1060 ${BODEN + 10} ${Array.from({ length: 8 }, (_, i) => `Q ${995 - i * 130} ${BODEN - 26} ${930 - i * 130} ${BODEN + 10}`).join(" ")} Z`} fill={farbe} {...st} />
+    <path d={`M20 ${y + 116} L 1060 ${y + 116}`} stroke="#fff" strokeWidth={10} />
+  </g>
+);
+const Teller: React.FC = () => <g><ellipse cx={0} cy={-10} rx={140} ry={26} fill="#f4f4f4" {...st} strokeWidth={6} /><ellipse cx={0} cy={-15} rx={104} ry={15} fill="#dfe6ea" /></g>;
+export type Speise = "braten" | "pudding" | "torte" | "wurst" | "brot" | "schoko" | "banane" | "eis" | "kekse";
+export const Essen: React.FC<{ art: Speise; s?: number; t?: number; rest?: number }> = ({ art, s = 1, t = 0, rest = 1 }) => {
+  const w = { ...st, strokeWidth: 6 };
+  const wab = Math.sin(t * 7) * 2.5;
+  const inhalt = (() => {
+    switch (art) {
+      case "braten": return <g transform={`translate(${-50 * (1 - rest)} 0) scale(${0.35 + 0.65 * rest})`}>
+        <path d="M-100 -20 Q -120 -120 -10 -130 Q 90 -130 100 -60 Q 100 -20 60 -18 Z" fill="#a85a2a" {...w} /><path d="M-70 -84 Q -40 -110 0 -108 M -50 -56 Q -10 -82 40 -80" stroke="#e0a05a" strokeWidth={12} fill="none" strokeLinecap="round" />
+        <ellipse cx={78} cy={-58} rx={24} ry={38} fill="#e8b08a" {...w} /><circle cx={80} cy={-58} r={10} fill="#fff" {...w} strokeWidth={4} />
+        {[0, 1, 2].map((i) => <path key={i} d={`M${-50 + i * 45} -150 q 14 -18 0 -36 q -14 -18 0 -36`} stroke="#fff" strokeWidth={8} fill="none" opacity={0.45 + 0.35 * Math.sin(t * 3 + i * 2)} strokeLinecap="round" />)}</g>;
+      case "pudding": return <g transform={`skewX(${wab})`}><path d="M-88 -18 L -62 -130 Q 0 -150 62 -130 L 88 -18 Q 0 4 -88 -18 Z" fill="#ffd98a" {...w} /><path d="M-66 -112 L -62 -130 Q 0 -150 62 -130 L 68 -104 Q 54 -70 42 -100 Q 26 -56 8 -98 Q -14 -68 -28 -100 Q -50 -76 -66 -112 Z" fill="#8a4a1c" {...w} />
+        <circle cx={0} cy={-164} r={24} fill={C.red} {...w} /><path d="M0 -186 q 8 -30 32 -34" stroke={INK} strokeWidth={6} fill="none" /></g>;
+      case "torte": return <g><path d="M-100 -20 L -100 -110 L 90 -110 L 90 -20 Z" fill="#ffe3ee" {...w} /><path d="M-100 -66 L 90 -66" stroke={C.accent} strokeWidth={16} /><path d="M-106 -110 Q -5 -160 96 -110 q -12 34 -34 0 q -16 34 -34 0 q -18 34 -36 0 q -16 34 -34 0 q -16 34 -34 0 q -10 24 -30 0 Z" fill="#fff" {...w} /><circle cx={-5} cy={-146} r={20} fill={C.red} {...w} /></g>;
+      case "wurst": return <g>{[0, 1, 2].map((i) => <path key={i} d={`M-74 ${-30 - i * 30} Q 0 ${-6 - i * 30} 74 ${-30 - i * 30}`} stroke={INK} strokeWidth={42} strokeLinecap="round" fill="none" />)}{[0, 1, 2].map((i) => <path key={i} d={`M-74 ${-30 - i * 30} Q 0 ${-6 - i * 30} 74 ${-30 - i * 30}`} stroke="#c4552d" strokeWidth={30} strokeLinecap="round" fill="none" />)}</g>;
+      case "brot": return <g><path d="M-80 -20 L -80 -90 Q -100 -130 -50 -132 L 50 -132 Q 100 -130 80 -90 L 80 -20 Z" fill="#e8b46a" {...w} /><path d="M-60 -32 L -60 -86 Q -74 -114 -42 -114 L 42 -114 Q 74 -114 60 -86 L 60 -32 Z" fill="#fff0cf" /><rect x={-34} y={-94} width={64} height={40} rx={6} fill="#ffd23f" {...w} strokeWidth={5} /></g>;
+      case "schoko": return <g><path d="M-80 -100 L 80 -100 L 50 -18 L -50 -18 Z" fill="#bfe9ff" {...w} /><path d="M-70 -84 L 70 -84 L 47 -22 L -47 -22 Z" fill="#5a2c14" /><path d="M-60 -100 Q -50 -140 -10 -136 Q 0 -166 20 -140 Q 60 -140 60 -100 Z" fill="#fff" {...w} /></g>;
+      case "banane": return <g><path d="M-90 -76 Q -30 6 84 -50 Q 98 -74 80 -84 Q -10 -56 -64 -104 Q -86 -100 -90 -76 Z" fill="#ffd23f" {...w} /><path d="M-64 -104 l -8 -22" stroke="#7a5c3a" strokeWidth={14} strokeLinecap="round" /></g>;
+      case "eis": return <g><circle cx={-40} cy={-96} r={44} fill="#ff9cc0" {...w} /><circle cx={40} cy={-96} r={44} fill="#fff3c4" {...w} /><circle cx={0} cy={-140} r={44} fill="#8fdcc0" {...w} /><path d="M-90 -80 L 90 -80 L 54 -18 L -54 -18 Z" fill="#bfe9ff" {...w} /></g>;
+      default: return <g>{[[-56, -36], [10, -34], [66, -38], [-24, -76], [40, -78], [6, -114]].map(([x, y], i) => <g key={i}><ellipse cx={x} cy={y} rx={42} ry={28} fill="#d99a4e" {...w} strokeWidth={5} />{[-14, 6, 18].map((d, j) => <circle key={j} cx={x + d} cy={y - 6 + j * 7} r={5} fill="#5a2c14" />)}</g>)}</g>;
+    }
+  })();
+  return <g transform={`scale(${s})`}><Teller />{inhalt}</g>;
+};
+
+/** Runder, satter Bauch über einer <Figur> mit gleichem x/y/s: Shirt spannt, Hosenknopf hält (oder ist weg). */
+export const Bauch: React.FC<{ x: number; y: number; s: number; dick?: number; knopf?: boolean; farbe?: string }> = ({ x, y, s, dick = 1, knopf = true, farbe = C.accent }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <path d="M-66 -226 Q -90 -176 -52 -150 L 52 -150 Q 90 -176 66 -226 Z" fill="#2f3a56" {...st} strokeWidth={6} />
+    <ellipse cx={0} cy={-300} rx={66 + 42 * dick} ry={74 + 18 * dick} fill={farbe} {...st} />
+    <path d={`M${-40 - 26 * dick} -330 q 18 -34 46 -42`} stroke="#fff" strokeWidth={9} fill="none" opacity={0.5} strokeLinecap="round" />
+    {knopf ? <g><circle cx={0} cy={-200} r={17} fill="#f2c14e" {...st} strokeWidth={5} /><circle cx={-5} cy={-200} r={3} fill={INK} /><circle cx={5} cy={-200} r={3} fill={INK} /></g>
+      : <path d="M-14 -212 L 14 -186 M 14 -212 L -14 -186" stroke="#f2c14e" strokeWidth={6} strokeLinecap="round" />}
+  </g>
+);
+
+/** Labormaus, Fußpunkt (0,0), ca. 330 px hoch. satt 0..1 = runder Bauch, froh = strahlt. */
+export const Maus: React.FC<{ s?: number; satt?: number; froh?: boolean; t?: number }> = ({ s = 1, satt = 1, froh = false, t = 0 }) => (
+  <g transform={`scale(${s})`}>
+    <path d={`M90 -40 Q 210 -30 200 ${-120 + 14 * Math.sin(t * 3)} Q 196 -170 240 -170`} stroke="#f0a0b4" strokeWidth={14} fill="none" strokeLinecap="round" />
+    <ellipse cx={0} cy={-90} rx={88 + 24 * satt} ry={92} fill="#f3f3f5" {...st} /><ellipse cx={0} cy={-76} rx={56 + 20 * satt} ry={62} fill="#fff" />
+    {[-1, 1].map((d) => <g key={d}><circle cx={d * 78} cy={-300} r={52} fill="#f3f3f5" {...st} /><circle cx={d * 78} cy={-300} r={30} fill="#f7b3c4" /><ellipse cx={d * 50} cy={-4} rx={38} ry={16} fill="#f7b3c4" {...st} strokeWidth={6} /><circle cx={d * (70 + 16 * satt)} cy={-112} r={18} fill="#f7b3c4" {...st} strokeWidth={6} /></g>)}
+    <ellipse cx={0} cy={-226} rx={94} ry={78} fill="#f3f3f5" {...st} />
+    {[-1, 1].map((d) => froh ? <path key={d} d={`M${d * 36 - 16} -232 q 16 -24 32 0`} stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" /> : <circle key={d} cx={d * 36} cy={-238} r={12} fill={INK} />)}
+    <ellipse cx={0} cy={-206} rx={15} ry={11} fill={C.accent} {...st} strokeWidth={5} /><path d={froh ? "M-20 -188 Q 0 -160 20 -188 Z" : "M-14 -182 Q 0 -174 14 -182"} fill={froh ? "#7a1f2b" : "none"} stroke={INK} strokeWidth={6} />
+    {[-1, 1].map((d) => <path key={d} d={`M${d * 30} -204 l ${d * 74} -12 M ${d * 30} -196 l ${d * 74} 8`} stroke={INK} strokeWidth={4} />)}
+  </g>
+);
+
+/** Nervenzelle, Mitte (0,0), ca. 520 px breit. an 0..1 lässt sie leuchten. */
+export const Nervenzelle: React.FC<{ s?: number; an?: number; farbe?: string }> = ({ s = 1, an = 0, farbe = "#ffd23f" }) => (
+  <g transform={`scale(${s})`}>
+    {an > 0 ? <circle r={190} fill={farbe} opacity={0.28 * an} /> : null}
+    {[[INK, 40], [an > 0.5 ? farbe : "#b9a7e0", 26]].map(([f, b], i) => <path key={i} d="M-60 -30 Q -150 -60 -170 -140 M -120 -78 Q -170 -80 -230 -70 M -60 40 Q -140 70 -160 150 M -118 74 Q -170 70 -220 110 M 0 -70 Q 10 -130 -30 -180 M 60 0 Q 170 -20 250 0 M 230 -2 L 280 -50 M 230 -2 L 284 40" stroke={f as string} strokeWidth={b as number} fill="none" strokeLinecap="round" />)}
+    <circle r={92} fill={an > 0.5 ? farbe : "#b9a7e0"} {...st} strokeWidth={8} /><circle r={36} fill="#fff" {...st} strokeWidth={6} />
+  </g>
+);

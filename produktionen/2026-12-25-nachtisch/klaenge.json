@@ -1,0 +1,440 @@
+{
+ "bett": {
+  "klang": "musikbett/lofi_chill"
+ },
+ "cues": [
+  {
+   "klang": "risers/snatch",
+   "t": 0.5,
+   "pegel": -19
+  },
+  {
+   "klang": "foley/mouth_plop",
+   "wort": "auf",
+   "versatz": -0.15
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "auf",
+   "versatz": -0.12,
+   "pegel": -13
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "auf",
+   "versatz": 0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "auf",
+   "versatz": 0.7,
+   "pegel": -22
+  },
+  {
+   "klang": "swishes/soft",
+   "wort": "bist",
+   "versatz": -0.2,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "randvoll"
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "Kein",
+   "pegel": -20
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "mehr",
+   "versatz": -0.05
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Dann"
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Nachtisch"
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "plötzlich",
+   "pegel": -19
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "Platz",
+   "versatz": 0.1
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "Platz",
+   "versatz": 0.2
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Aber",
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "wo"
+  },
+  {
+   "klang": "risers/air",
+   "wort": "genauer",
+   "pegel": -22
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Forscher",
+   "versatz": -0.1,
+   "pan": -0.5
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Forscher",
+   "versatz": 0.15
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Essen",
+   "versatz": 0.0
+  },
+  {
+   "klang": "taps/round2",
+   "wort": "Essen",
+   "versatz": 0.24
+  },
+  {
+   "klang": "taps/round3",
+   "wort": "Essen",
+   "versatz": 0.48
+  },
+  {
+   "klang": "taps/deep",
+   "wort": "Essen",
+   "versatz": 0.72
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "viermal",
+   "versatz": -0.45
+  },
+  {
+   "klang": "knocks/soft",
+   "wort": "viermal"
+  },
+  {
+   "klang": "knocks/soft2",
+   "wort": "viermal",
+   "versatz": 0.32
+  },
+  {
+   "klang": "swishes/zing2",
+   "wort": "anderen",
+   "pan": 0.5
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "jedes"
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "jedes",
+   "versatz": 0.32
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Neues",
+   "versatz": 0.1
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Abwechslung",
+   "versatz": -0.3
+  },
+  {
+   "klang": "risers/rush",
+   "wort": "60",
+   "pegel": -20
+  },
+  {
+   "klang": "impacts/deep",
+   "wort": "60",
+   "versatz": 0.5
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Kalorien"
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Grund",
+   "versatz": -0.2,
+   "pan": -0.4
+  },
+  {
+   "klang": "swishes/heavy",
+   "wort": "vor",
+   "ab": 23.14
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "Braten",
+   "versatz": 0.05
+  },
+  {
+   "klang": "accents/spark",
+   "wort": "Braten",
+   "versatz": 0.15,
+   "pegel": -20
+  },
+  {
+   "klang": "surface-taps/finger",
+   "wort": "Mit",
+   "ab": 24.94
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "Bissen",
+   "n": 2
+  },
+  {
+   "klang": "foley/lip_pop2",
+   "wort": "schmeckt"
+  },
+  {
+   "klang": "foley/lip_pop3",
+   "wort": "Braten",
+   "n": 2
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "weniger"
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "Pudding"
+  },
+  {
+   "klang": "sweeps/up",
+   "wort": "Pudding",
+   "versatz": 0.3
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "klingt"
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "lecker"
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Und",
+   "ab": 31.59,
+   "versatz": -0.1
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "Zucker"
+  },
+  {
+   "klang": "clicks/tink2",
+   "wort": "Zucker",
+   "versatz": 0.24
+  },
+  {
+   "klang": "shutter/quick",
+   "wort": "Kölner"
+  },
+  {
+   "klang": "blips/chirp",
+   "wort": "satte"
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "Mäuse",
+   "versatz": 0.1
+  },
+  {
+   "klang": "whooshes/dark",
+   "wort": "Dieselben",
+   "versatz": -0.1
+  },
+  {
+   "klang": "glitch/data",
+   "wort": "Nervenzellen",
+   "pegel": -21
+  },
+  {
+   "klang": "chimes/mid_wood",
+   "wort": "Sättigung"
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "Lust"
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "Lust"
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "Süßes"
+  },
+  {
+   "klang": "swishes/crisp",
+   "wort": "Auch",
+   "versatz": -0.1,
+   "pan": -0.5
+  },
+  {
+   "klang": "accents/reverse_bloom",
+   "wort": "Hirnregion",
+   "pegel": -19
+  },
+  {
+   "klang": "dings/ding_2045",
+   "wort": "Zucker",
+   "n": 2
+  },
+  {
+   "klang": "whooshes/tonal",
+   "wort": "Buffet",
+   "versatz": -0.25,
+   "pegel": -19
+  },
+  {
+   "klang": "clicks-short/glass",
+   "wort": "Buffet",
+   "versatz": 0.1
+  },
+  {
+   "klang": "clicks-short/glass2",
+   "wort": "Buffet",
+   "versatz": 0.44999999999999996
+  },
+  {
+   "klang": "clicks-short/glass3",
+   "wort": "Buffet",
+   "versatz": 0.7999999999999999
+  },
+  {
+   "klang": "clicks-short/glass",
+   "wort": "Buffet",
+   "versatz": 1.15
+  },
+  {
+   "klang": "pops/bloop2",
+   "wort": "Neue",
+   "ab": 44.6
+  },
+  {
+   "klang": "chimes/marimba2",
+   "wort": "neuer",
+   "ab": 44.6
+  },
+  {
+   "klang": "accents/zip_ping",
+   "wort": "Appetit"
+  },
+  {
+   "klang": "swishes/flick",
+   "wort": "Also",
+   "versatz": -0.1
+  },
+  {
+   "klang": "buttons/blip",
+   "wort": "früher"
+  },
+  {
+   "klang": "swishes/reverse",
+   "wort": "weniger",
+   "n": 2
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "weniger",
+   "n": 2,
+   "versatz": 0.3
+  },
+  {
+   "klang": "knocks/knock",
+   "wort": "Tisch"
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Tisch",
+   "versatz": 0.6
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "zweiten"
+  },
+  {
+   "klang": "glitch/hit2",
+   "wort": "Magen",
+   "pegel": -20
+  },
+  {
+   "klang": "risers/swell",
+   "wort": "neugierigen",
+   "pegel": -21
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Kopf",
+   "versatz": 0.1
+  },
+  {
+   "klang": "chimes/flourish2",
+   "wort": "Kopf",
+   "versatz": 0.2
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Welcher",
+   "versatz": -0.1
+  },
+  {
+   "klang": "pops/plink3",
+   "wort": "Nachtisch",
+   "n": 2
+  },
+  {
+   "klang": "pops/drop3",
+   "wort": "Nachtisch",
+   "n": 2,
+   "versatz": 0.4
+  },
+  {
+   "klang": "chimes/celesta2",
+   "wort": "immer"
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "Kommentare",
+   "versatz": -0.2
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Folg"
+  },
+  {
+   "klang": "clicks/soft",
+   "wort": "mehr",
+   "ab": 59.69
+  },
+  {
+   "klang": "dings/ding_2167",
+   "wort": "Alltagspsychologie",
+   "versatz": 0.5
+  }
+ ]
+}
