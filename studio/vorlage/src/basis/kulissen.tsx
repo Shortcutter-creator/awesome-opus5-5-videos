@@ -710,3 +710,56 @@ export const Strand: React.FC<{ t: number }> = ({ t }) => (
     <path d="M900 1240 Q 850 860 930 560" stroke={INK} strokeWidth={58} fill="none" strokeLinecap="round" /><path d="M900 1240 Q 850 860 930 560" stroke="#a9743f" strokeWidth={44} fill="none" strokeLinecap="round" />
     {[-165, -120, -60, -15, 30].map((w, i) => <path key={w} transform={`translate(930 560) rotate(${w + Math.sin(t * 1.6 + i) * 3})`} d="M0 0 Q 130 -80 290 20 Q 140 10 0 0 Z" fill={i % 2 ? "#2e9e66" : "#3fb57a"} {...st} />)}</g>
 );
+
+// ---------------------------------------------------------------------------
+// Party & Fußball (Geburtstagsrätsel, 26.12.2026)
+// ---------------------------------------------------------------------------
+const GAST_HAUT = ["#f2c29b", "#c98a5e", "#e8b38a", "#8d5a3b", "#f5cfae"];
+const GAST_HAAR = ["#3b2a20", "#1d1410", "#c9772f", "#e0a63a", "#d9d6d0", "#7a3b2a"];
+const GAST_HEMD = ["#00c2ff", "#00a862", "#8e6cc7", "#ffd23f", "#ff8a3d", "#3d6fb5", "#e0794a"];
+/** Partygast als Kopf (Mitte 0,0, Radius 42) mit Schultern; `nr` bestimmt das Aussehen, `du` = Hauptfigur-Farben, `hut` = Partyhut, `koerper={false}` = nur Kopf. */
+export const Gast: React.FC<{ nr: number; du?: boolean; hut?: boolean; koerper?: boolean; froh?: boolean }> = ({ nr, du, hut = nr % 3 === 0, koerper = true, froh = true }) => {
+  const haut = du ? "#f2c29b" : GAST_HAUT[(nr * 3 + 1) % 5], haar = du ? "#3b2a20" : GAST_HAAR[(nr * 5 + 2) % 6], hemd = du ? "#ff3d7f" : GAST_HEMD[(nr * 4 + 1) % 7];
+  return (
+    <g>
+      {koerper && <path d="M-54 130 L -54 78 Q -52 48 -20 44 L 20 44 Q 52 48 54 78 L 54 130 Z" fill={hemd} {...st} strokeWidth={5} />}
+      {nr % 2 === 1 && !du && <path d="M-46 0 Q -54 52 -30 56 L 30 56 Q 54 52 46 0 Z" fill={haar} {...st} strokeWidth={5} />}
+      <circle r={42} fill={haut} {...st} strokeWidth={5} />
+      <path d="M-43 0 Q -46 -50 0 -50 Q 46 -50 43 0 Q 32 -26 4 -24 Q -28 -24 -43 0 Z" fill={haar} {...st} strokeWidth={5} />
+      <circle cx={-15} cy={4} r={5} fill={INK} /><circle cx={15} cy={4} r={5} fill={INK} />
+      <path d={froh ? "M-15 18 Q 0 34 15 18" : "M-12 24 L 12 24"} fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />
+      {hut && <g><path d="M-24 -44 L 2 -100 L 26 -42 Z" fill={GAST_HEMD[(nr + 2) % 7]} {...st} strokeWidth={5} /><circle cx={2} cy={-100} r={9} fill="#fff" {...st} strokeWidth={4} /></g>}
+    </g>
+  );
+};
+/** Wimpelkette über die Bildbreite. */
+export const Wimpel: React.FC<{ y?: number }> = ({ y = 170 }) => (
+  <g><path d={`M-20 ${y} Q 540 ${y + 120} 1100 ${y}`} fill="none" stroke={INK} strokeWidth={6} />
+    {Array.from({ length: 11 }, (_, i) => { const k = (i + 0.5) / 11, yy = y + 240 * k * (1 - k); return <path key={i} d={`M${k * 1120 - 58} ${yy} L ${k * 1120 + 18} ${yy} L ${k * 1120 - 20} ${yy + 72} Z`} fill={GAST_HEMD[i % 7]} {...st} strokeWidth={5} />; })}</g>
+);
+/** Das blaue Sofa der Kulisse „wohnzimmer“ noch einmal, um Leute dahinter zu stellen. */
+export const SofaVorn: React.FC = () => (
+  <g><path d="M120 1180 L 120 960 Q 120 900 180 900 L 900 900 Q 960 900 960 960 L 960 1180 Z" fill="#5b7bd5" {...st} />
+    <rect x={160} y={1000} width={760} height={130} rx={30} fill="#7d97e0" {...st} /><rect x={100} y={1170} width={880} height={40} rx={14} fill="#4a63b0" {...st} /></g>
+);
+/** Fußballstadion, ganzes Bild (über die Kulisse „leer“ legen). */
+export const Stadion: React.FC = () => (
+  <g><rect width={1080} height={1920} fill="#8fd3f5" /><path d="M0 420 L 1080 420 L 1080 900 L 0 900 Z" fill="#5b6478" {...st} />
+    {Array.from({ length: 5 }, (_, r) => Array.from({ length: 24 }, (_, i) => <circle key={`${r}-${i}`} cx={i * 46 + (r % 2) * 23} cy={470 + r * 84} r={19} fill={GAST_HEMD[(i * 3 + r * 5) % 7]} opacity={0.55} />))}
+    {[110, 970].map((x) => <g key={x}><rect x={x - 9} y={230} width={18} height={200} fill="#8a96a6" {...st} strokeWidth={5} /><rect x={x - 80} y={150} width={160} height={90} rx={10} fill="#fff7b0" {...st} /></g>)}
+    <rect y={890} width={1080} height={1030} fill="#4fb35a" />{[0, 1, 2, 3].map((i) => <rect key={i} y={960 + i * 240} width={1080} height={120} fill="#5cc268" />)}
+    <path d="M0 890 L 1080 890" stroke="#fff" strokeWidth={14} /><ellipse cx={540} cy={1290} rx={420} ry={90} fill="none" stroke="#fff" strokeWidth={10} /></g>
+);
+/** Fußball, Mitte (0,0), Radius 60 bei s=1. */
+export const Fussball: React.FC<{ s?: number; dreh?: number }> = ({ s = 1, dreh = 0 }) => {
+  const eck = (r: number, w: number) => `${(r * Math.sin((w * Math.PI) / 180)).toFixed(1)} ${(-r * Math.cos((w * Math.PI) / 180)).toFixed(1)}`;
+  return (
+    <g transform={`scale(${s}) rotate(${dreh})`}><circle r={60} fill="#fff" {...st} />
+      <path d={`M${[0, 72, 144, 216, 288].map((w) => eck(24, w)).join(" L ")} Z`} fill={INK} />
+      {[0, 72, 144, 216, 288].map((w) => <g key={w}><path d={`M${eck(24, w)} L ${eck(42, w)}`} stroke={INK} strokeWidth={5} /><path d={`M${eck(42, w)} L ${eck(57, w - 17)} L ${eck(57, w + 17)} Z`} fill={INK} /></g>)}</g>
+  );
+};
+/** Trikot, Mitte (0,0), ca. 84 px breit. */
+export const Trikot: React.FC<{ farbe?: string; s?: number }> = ({ farbe = "#fff", s = 1 }) => (
+  <path transform={`scale(${s})`} d="M-18 -34 Q 0 -20 18 -34 L 42 -18 L 32 4 L 24 0 L 24 36 L -24 36 L -24 0 L -32 4 L -42 -18 Z" fill={farbe} {...st} strokeWidth={5} />
+);

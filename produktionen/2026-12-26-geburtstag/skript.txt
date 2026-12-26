@@ -1,0 +1,18 @@
+# Geburtstagsparadoxon-Rätsel · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Du hast gerade hundert Euro verwettet!
+Gewinnst du? Du hast {5|fünf} Sekunden!
+Klingt einfach. Ist es aber nicht!
+Auf deiner Party sind {23|dreiundzwanzig} Gäste.
+Dein Kumpel wettet: Zwei davon haben am selben Tag Geburtstag!
+Hältst du dagegen? Ja oder nein? [pause 5.3]
+{365|Dreihundertfünfundsechzig} Tage und nur {23|dreiundzwanzig} Leute. Das klappt doch nie, oder? [pause 0.4]
+Falsch!
+Du vergleichst nur dich mit den anderen. Aber hier zählt jedes Paar!
+Der erste Gast hat {22|zweiundzwanzig} mögliche Partner, der zweite noch {21|einundzwanzig}.
+Zusammen sind das {253|zweihundertdreiundfünfzig} Paare!
+Und die Chance auf einen Treffer? [pause 0.4]
+Über fünfzig Prozent! Dein Kumpel ist im Vorteil.
+Bei der Fußball-WM {2014|zweitausendvierzehn} hatte jedes Team {23|dreiundzwanzig} Spieler.
+In rund der Hälfte der Teams gab es so einen doppelten Geburtstag!
+Bonusfrage: Ab wie vielen Gästen sind es {99 %?|neunundneunzig Prozent?}
+Folg mir für mehr Rätsel!
