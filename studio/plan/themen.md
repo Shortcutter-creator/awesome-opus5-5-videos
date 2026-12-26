@@ -54,7 +54,7 @@ Formate:
 | 23 | Mi 30.12. A | kopf | Warum Neujahrsvorsätze scheitern und was hilft (Wenn-dann-Pläne, Gollwitzer) | „Dein Vorsatz scheitert nicht an dir. Er scheitert an einem Satz.“ | offen |
 | 24 | Do 31.12. A | warum | Silvester: Warum man beim Böller zuckt, obwohl man es weiß (Schreckreflex) | „Du weißt, dass es knallt. Und du zuckst trotzdem.“ | offen |
 | 25 | Fr 01.01. A | kopf | Fresh-Start-Effekt: Warum der 1. Januar wirklich hilft (Dai, Milkman & Riis 2014) | „Heute ist der beste Tag im Jahr, um etwas zu ändern.“ | offen |
-| 26 | | raetsel | Geburtstagsparadoxon (23 Personen, 50 %) | „In deiner Schulklasse hatten zwei am selben Tag Geburtstag. Kein Zufall.“ | in Arbeit 26.12.2026 Slot A |
+| 26 | | raetsel | Geburtstagsparadoxon (23 Personen, 50 %) | „In deiner Schulklasse hatten zwei am selben Tag Geburtstag. Kein Zufall.“ | gepostet 26.12.2026 Slot A (eingeplant 18:00) |
 | 27 | | falle | Fitnessstudio-Verträge: Wir überschätzen, wie oft wir hingehen (DellaVigna & Malmendier 2006) | „Du zahlst fürs Fitnessstudio wie jemand, der nie hingeht.“ | offen |
 | 28 | | kopf | Zeigarnik-Effekt: Warum Unfertiges im Kopf bleibt | „Diesen Satz wirst du heute nicht vergessen. Weil er nicht fertig“ | offen |
 | 29 | | warum | Pareidolie: Warum wir Gesichter in Steckdosen sehen | „Diese Steckdose guckt dich an. Und dein Gehirn kann nichts dafür.“ | offen |
