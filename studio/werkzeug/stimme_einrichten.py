@@ -108,7 +108,7 @@ def qwen_einrichten(py: str, arten: list[str]) -> None:
     for art in arten:
         repo, ordner, _ = QWEN_MODELLE[weg][art]
         ziel = STIMMEN / ordner
-        if (ziel / "config.json").exists():
+        if (ziel / "model.safetensors").exists() or (ziel / "model.safetensors.index.json").exists():  # config.json allein = abgebrochener Download
             continue
         print(f"Lade {repo} …", flush=True)
         r = subprocess.run([py, "-c", f"from huggingface_hub import snapshot_download; snapshot_download('{repo}', local_dir=r'{ziel}')"])

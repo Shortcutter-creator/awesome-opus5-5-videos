@@ -123,7 +123,7 @@ export const Figur: React.FC<FigurProps> = ({ x, y, s = 1, t, look = "du", pose 
           </g>
         );
       });
-  const brauen: Record<Gefuehl, [number, number]> = { neutral: [0, -34], froh: [-6, -38], lachen: [-6, -40], traurig: [16, -32], schock: [-4, -48], zweifel: [12, -34], wuetend: [-20, -30], verliebt: [-6, -40], muede: [6, -30], stolz: [-10, -36] };
+  const brauen: Record<Gefuehl, [number, number]> = { neutral: [0, -34], froh: [-6, -38], lachen: [-6, -40], traurig: [-16, -32], schock: [-4, -48], zweifel: [12, -34], wuetend: [20, -30], verliebt: [-6, -40], muede: [6, -30], stolz: [-10, -36] };
   const [bw, by] = brauen[gefuehl];
   const brauenEl = [-1, 1].map((sd) => {
     const w = gefuehl === "zweifel" ? (sd < 0 ? -14 : 14) : bw * sd * -1;

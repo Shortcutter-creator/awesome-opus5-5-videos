@@ -1,0 +1,513 @@
+{
+ "bett": {
+  "klang": "musikbett/synthwave"
+ },
+ "cues": [
+  {
+   "klang": "impacts/deep",
+   "pegel": -14,
+   "t": 0.05
+  },
+  {
+   "klang": "whooshes/dark",
+   "pegel": -19,
+   "t": 0.35,
+   "pan": -0.4
+  },
+  {
+   "klang": "rolls/fastroll",
+   "wort": "50.000",
+   "pegel": -19,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "50.000",
+   "pegel": -16,
+   "versatz": 0.6
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "50.000",
+   "pegel": -15,
+   "versatz": 0.6
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "Taxi",
+   "pegel": -15
+  },
+  {
+   "klang": "swishes/soft",
+   "wort": "niemand",
+   "pan": 0.4
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "gesehen",
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "schwarze",
+   "pegel": -16,
+   "versatz": -0.2,
+   "pan": -0.4
+  },
+  {
+   "klang": "swipes/cloth",
+   "wort": "Tasche",
+   "pegel": -15
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Bündel"
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Bündel",
+   "versatz": 0.09
+  },
+  {
+   "klang": "pops/bloop2",
+   "wort": "Bündel",
+   "versatz": 0.18
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Bündel",
+   "n": 2
+  },
+  {
+   "klang": "pops/bloop2",
+   "wort": "Bündel",
+   "n": 2,
+   "versatz": 0.09
+  },
+  {
+   "klang": "pops/bloop3",
+   "wort": "Bündel",
+   "n": 2,
+   "versatz": 0.18
+  },
+  {
+   "klang": "knocks/soft",
+   "wort": "Kein"
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "Name",
+   "pegel": -20
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Hause",
+   "versatz": -0.3,
+   "pan": 0.5
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "Mahnung",
+   "pegel": -15
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "Mahnung",
+   "pegel": -19,
+   "versatz": 0.3
+  },
+  {
+   "klang": "knocks/knock",
+   "wort": "Letzte"
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "morgen",
+   "pegel": -13
+  },
+  {
+   "klang": "whooshes/tonal",
+   "wort": "hält",
+   "pegel": -17,
+   "versatz": -0.5,
+   "pan": -0.5
+  },
+  {
+   "klang": "geschichte/tuer",
+   "wort": "hält",
+   "pegel": -18,
+   "versatz": 0.15
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "Fahrer",
+   "versatz": -0.1
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "dreht",
+   "pan": 0.4
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "um",
+   "pegel": -15
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "zwei"
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "zwei",
+   "versatz": 0.22
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "A",
+   "pegel": -15,
+   "ab": 16
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "A",
+   "pegel": -18,
+   "ab": 16,
+   "versatz": 0.2
+  },
+  {
+   "klang": "risers/snatch",
+   "wort": "behältst",
+   "pegel": -20
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "behältst",
+   "pegel": -17
+  },
+  {
+   "klang": "geschichte/konfetti",
+   "wort": "behältst",
+   "pegel": -18,
+   "versatz": 0.2
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "Schulden",
+   "pegel": -17,
+   "versatz": -0.2
+  },
+  {
+   "klang": "swishes/heavy",
+   "wort": "weg",
+   "ab": 19.8
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "weg",
+   "ab": 19.8,
+   "versatz": 0.15
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "fliegst",
+   "pegel": -14,
+   "pan": 0.5
+  },
+  {
+   "klang": "whooshes/windy",
+   "wort": "Meer",
+   "pegel": -17
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Meer",
+   "pegel": -16
+  },
+  {
+   "klang": "whooshes/dark",
+   "wort": "Aber",
+   "pegel": -17,
+   "ab": 22.5
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "Klingeln",
+   "pegel": -13
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "Klingeln",
+   "pegel": -13,
+   "versatz": 0.28
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "zuckst",
+   "pegel": -13
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "zusammen",
+   "pegel": -13
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "hängt",
+   "versatz": -0.4,
+   "pan": -0.4
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "hängt",
+   "pegel": -15
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "dieser",
+   "pegel": -16
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Zettel",
+   "pegel": -14
+  },
+  {
+   "klang": "hits/sub2",
+   "wort": "Laterne",
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "verloren",
+   "pegel": -17,
+   "versatz": -0.4
+  },
+  {
+   "klang": "accents/reverse_bloom",
+   "wort": "verloren",
+   "pegel": -19
+  },
+  {
+   "klang": "swishes/reverse",
+   "wort": "Es",
+   "pegel": -18,
+   "ab": 29
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "alles",
+   "pegel": -18
+  },
+  {
+   "klang": "einzeln/sub_sink",
+   "wort": "hatten",
+   "pegel": -15
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "B",
+   "pegel": -15,
+   "ab": 31.5
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "B",
+   "pegel": -18,
+   "ab": 31.5,
+   "versatz": 0.2
+  },
+  {
+   "klang": "swipes/glide",
+   "wort": "gibst",
+   "pegel": -16,
+   "pan": 0.4
+  },
+  {
+   "klang": "taps/deep",
+   "wort": "ab",
+   "ab": 33.2
+  },
+  {
+   "klang": "dings/ding_2045",
+   "wort": "ab",
+   "ab": 33.2,
+   "versatz": 0.15
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "alter",
+   "pegel": -18,
+   "versatz": -0.3,
+   "pan": -0.4
+  },
+  {
+   "klang": "chimes/flourish2",
+   "wort": "weint",
+   "pegel": -17
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "nimmt",
+   "pegel": -17
+  },
+  {
+   "klang": "swipes/cloth",
+   "wort": "fest",
+   "pegel": -14
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "fest",
+   "pegel": -16
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "fest",
+   "versatz": 0.1
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "fest",
+   "versatz": 0.26
+  },
+  {
+   "klang": "sweeps/down",
+   "wort": "Hause",
+   "pegel": -17,
+   "n": 2,
+   "versatz": -0.3
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "Hause",
+   "pegel": -18,
+   "n": 2
+  },
+  {
+   "klang": "knocks/knock2",
+   "wort": "Mahnung",
+   "n": 2
+  },
+  {
+   "klang": "glitch/hit2",
+   "wort": "keinen",
+   "pegel": -18
+  },
+  {
+   "klang": "clicks/tink",
+   "wort": "Cent"
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "mehr",
+   "pegel": -16,
+   "ab": 41
+  },
+  {
+   "klang": "risers/dark",
+   "wort": "Haken",
+   "pegel": -19
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Haken",
+   "pegel": -12
+  },
+  {
+   "klang": "clicks-short/glass",
+   "wort": "Haken",
+   "pegel": -20,
+   "versatz": 0.35
+  },
+  {
+   "klang": "swishes/crisp",
+   "wort": "wenn",
+   "versatz": -0.3,
+   "pan": 0.5
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "Tasche",
+   "pegel": -20,
+   "ab": 45.2
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "Millionär",
+   "pegel": -14
+  },
+  {
+   "klang": "chimes/flourish3",
+   "wort": "Millionär",
+   "pegel": -16,
+   "versatz": 0.25
+  },
+  {
+   "klang": "swishes/flick",
+   "wort": "Änderst",
+   "pan": -0.5
+  },
+  {
+   "klang": "swishes/flick2",
+   "wort": "Änderst",
+   "versatz": 0.25,
+   "pan": 0.5
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Antwort"
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "Fahrer",
+   "pegel": -15,
+   "ab": 49
+  },
+  {
+   "klang": "clicks/tink2",
+   "wort": "wartet",
+   "ab": 49
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "A",
+   "ab": 51
+  },
+  {
+   "klang": "pops/drop3",
+   "wort": "B",
+   "ab": 51.8
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Schreib"
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "Buchstaben"
+  },
+  {
+   "klang": "chimes/celesta2",
+   "wort": "Kommentare",
+   "pegel": -19
+  },
+  {
+   "klang": "sweeps/up",
+   "wort": "ehrlich",
+   "pegel": -19
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "mir",
+   "ab": 57,
+   "versatz": -0.4
+  },
+  {
+   "klang": "dings/ding_2167",
+   "wort": "Entscheidungen",
+   "pegel": -16,
+   "versatz": 0.5
+  }
+ ]
+}

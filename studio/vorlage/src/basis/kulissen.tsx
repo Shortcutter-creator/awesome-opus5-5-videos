@@ -621,3 +621,92 @@ export const Nervenzelle: React.FC<{ s?: number; an?: number; farbe?: string }> 
     <circle r={92} fill={an > 0.5 ? farbe : "#b9a7e0"} {...st} strokeWidth={8} /><circle r={36} fill="#fff" {...st} strokeWidth={6} />
   </g>
 );
+
+// ---------------------------------------------------------------------------
+// Taxi & Geldfund (26.12.)
+// ---------------------------------------------------------------------------
+/** Taxi von innen, Blick nach hinten auf die Rückbank, ganzes Bild. In <Szene kulisse="leer"> zuerst zeichnen, dann Figur (Fuß ≈ y 1440), dann <TaxiVorn/>.
+ *  `weg` = gefahrene Strecke in px (Lichter ziehen vorbei; bleibt der Wert gleich, steht das Taxi). */
+export const TaxiInnen: React.FC<{ weg: number }> = ({ weg }) => (
+  <g>
+    <rect x={-200} y={-200} width={1480} height={2320} fill="#3a3550" />
+    <clipPath id="taxi-scheibe"><path d="M110 330 Q 540 250 970 330 L 1040 800 L 40 800 Z" /></clipPath>
+    <g clipPath="url(#taxi-scheibe)">
+      <rect x={0} y={200} width={1080} height={620} fill="#141a3c" />
+      {Array.from({ length: 9 }, (_, i) => {
+        const b = 190, x = ((i * b - weg * 0.5) % (9 * b) + 9 * b) % (9 * b) - 300, h = 260 + ((i * 97) % 200);
+        return <g key={i}><rect x={x} y={820 - h} width={170} height={h} fill={i % 2 ? "#2a3468" : "#222a57"} />
+          {Array.from({ length: 6 }, (_, k) => <rect key={k} x={x + 24 + (k % 2) * 74} y={850 - h + Math.floor(k / 2) * 74} width={46} height={40} fill={(i + k) % 3 ? "#ffd98a" : "#39457f"} />)}</g>;
+      })}
+      {Array.from({ length: 5 }, (_, i) => {
+        const x = ((i * 330 - weg) % 1650 + 1650) % 1650 - 280;
+        return <g key={i}><rect x={x} y={470} width={14} height={360} fill="#0b0f24" /><circle cx={x + 7} cy={460} r={90} fill="#ffd23f" opacity={0.18} /><circle cx={x + 7} cy={460} r={30} fill="#ffe9a0" /></g>;
+      })}
+    </g>
+    <path d="M110 330 Q 540 250 970 330 L 1040 800 L 40 800 Z" fill="none" {...st} strokeWidth={16} />
+    <path d="M-20 900 Q -20 780 120 780 L 960 780 Q 1100 780 1100 900 L 1100 1500 L -20 1500 Z" fill="#7a4a3a" {...st} />
+    {[270, 540, 810].map((x) => <path key={x} d={`M${x} 800 L ${x} 1200`} stroke={INK} strokeWidth={6} opacity={0.4} />)}
+    {[190, 890].map((x) => <rect key={x} x={x - 100} y={690} width={200} height={120} rx={36} fill="#8f5a47" {...st} />)}
+    <rect x={-20} y={1150} width={1120} height={400} rx={40} fill="#94604c" {...st} />
+  </g>
+);
+/** Vordersitze (verdecken die Beine auf der Rückbank) mit Taxameter. */
+export const TaxiVorn: React.FC<{ betrag?: string }> = ({ betrag = "23,40" }) => (
+  <g>
+    <path d="M-60 1980 L -60 1300 Q -50 1230 60 1230 L 330 1230 Q 440 1230 450 1320 L 470 1980 Z" fill="#24283a" {...st} />
+    <path d="M610 1980 L 630 1320 Q 640 1230 750 1230 L 1020 1230 Q 1130 1230 1140 1300 L 1140 1980 Z" fill="#24283a" {...st} />
+    <rect x={440} y={1410} width={200} height={570} fill="#1a1d2b" {...st} />
+    <rect x={452} y={1480} width={176} height={76} rx={10} fill="#0b0f14" {...st} strokeWidth={5} /><text x={540} y={1535} textAnchor="middle" fontSize={48} fontWeight={900} fill="#ff5a4d" fontFamily={HEAD}>{betrag}</text>
+  </g>
+);
+/** Geldbündel mit Banderole, Mitte (0,0), 150 × 70 px. */
+export const Buendel: React.FC<{ s?: number }> = ({ s = 1 }) => (
+  <g transform={`scale(${s})`}>
+    <path d="M-75 -22 L -55 -42 L 95 -42 L 75 -22 Z" fill="#c9efd2" {...st} strokeWidth={5} /><path d="M75 -22 L 95 -42 L 95 16 L 75 36 Z" fill="#6fb285" {...st} strokeWidth={5} />
+    <rect x={-75} y={-22} width={150} height={58} fill="#9fd8b0" {...st} strokeWidth={5} />{[-8, 7, 21].map((y) => <path key={y} d={`M-75 ${y} L 75 ${y}`} stroke="#5f9f74" strokeWidth={3} />)}
+    <path d="M-20 -22 L 0 -42 L 34 -42 L 14 -22 L 14 36 L -20 36 Z" fill="#ffd23f" {...st} strokeWidth={5} />
+  </g>
+);
+/** Schwarze Geldtasche, Fußpunkt (0,0), 360 × 220 px. `offen` 0..1 lässt die Bündel oben herausschauen. */
+export const Geldtasche: React.FC<{ s?: number; offen?: number }> = ({ s = 1, offen = 0 }) => (
+  <g transform={`scale(${s})`}>
+    <path d="M-80 -200 Q -80 -300 0 -300 Q 80 -300 80 -200" fill="none" stroke={INK} strokeWidth={30} /><path d="M-80 -200 Q -80 -300 0 -300 Q 80 -300 80 -200" fill="none" stroke="#4a5068" strokeWidth={16} />
+    {offen > 0 && <g><path d="M-160 -190 L 160 -190 L 130 -240 L -130 -240 Z" fill="#11131c" {...st} />
+      {[[-95, 0], [0, -26], [95, 0], [-48, 22], [50, 24]].map(([x, y], i) => <g key={i} transform={`translate(${x} ${-150 + y - 75 * offen}) rotate(${(i - 2) * 5})`}><Buendel s={0.85} /></g>)}</g>}
+    <path d="M-180 -10 L -170 -180 Q -168 -200 -148 -200 L 148 -200 Q 168 -200 170 -180 L 180 -10 Q 180 0 160 0 L -160 0 Q -180 0 -180 -10 Z" fill="#2b2f42" {...st} />
+    <path d="M-172 -150 L 172 -150" stroke="#4a5068" strokeWidth={10} /><rect x={-60} y={-120} width={120} height={70} rx={10} fill="#3b4058" {...st} strokeWidth={5} />
+    <path d="M-148 -196 L 148 -196" stroke="#c9d3dc" strokeWidth={8} strokeDasharray="10 7" />
+  </g>
+);
+/** Deutsches Taxi von außen (hellelfenbein mit Dachschild), Fußpunkt (0,0), ca. 240 px breit bei s=1. */
+export const Taxi: React.FC<{ s?: number }> = ({ s = 1 }) => (
+  <g transform={`scale(${s})`}><rect x={-6} y={-192} width={74} height={34} rx={8} fill="#ffd23f" {...st} strokeWidth={5} /><text x={31} y={-166} textAnchor="middle" fontSize={25} fontWeight={900} fill={INK} fontFamily={HEAD}>TAXI</text><Auto farbe="#f3e8c8" /></g>
+);
+/** Straßenlaterne, Fußpunkt (0,0), 860 px hoch. Kinder hängen am Mast (z. B. ein Aushang bei y ≈ −430). */
+export const Laterne: React.FC<{ an?: boolean; children?: React.ReactNode }> = ({ an = true, children }) => (
+  <g>{an && <path d="M-60 -800 L -330 0 L 330 0 L 60 -800 Z" fill="#fff4c2" opacity={0.22} />}
+    <rect x={-46} y={-40} width={92} height={40} rx={8} fill="#3b4058" {...st} /><rect x={-16} y={-780} width={32} height={745} fill="#4a5068" {...st} />
+    <path d="M-66 -780 L 66 -780 L 44 -870 L -44 -870 Z" fill={an ? "#ffe9a0" : "#c9d3dc"} {...st} /><path d="M-56 -870 L 56 -870 L 0 -905 Z" fill="#3b4058" {...st} />{children}</g>
+);
+/** Aushang „Tasche verloren“ mit Zeichnung, Mitte (0,0), 300 × 400 px. */
+export const Aushang: React.FC<{ s?: number }> = ({ s = 1 }) => (
+  <g transform={`scale(${s}) rotate(-3)`}><rect x={-150} y={-200} width={300} height={400} rx={6} fill="#fffdf3" {...st} /><rect x={-50} y={-216} width={100} height={34} fill="#ffd23f" opacity={0.85} />
+    <text x={0} y={-118} textAnchor="middle" fontSize={54} fontWeight={900} fill={C.red} fontFamily={HEAD}>TASCHE</text><text x={0} y={-64} textAnchor="middle" fontSize={50} fontWeight={900} fill={C.red} fontFamily={HEAD}>VERLOREN</text>
+    <g transform="translate(0 90)"><Geldtasche s={0.46} /></g><path d="M-110 126 L 110 126 M -110 158 L 60 158" stroke={C.muted} strokeWidth={9} strokeLinecap="round" /></g>
+);
+/** Mahnung mit Umschlag-Knick, Mitte (0,0), 360 × 460 px. `frist` = Stempeltext. `erledigt` 0..1 streicht sie durch. */
+export const Mahnung: React.FC<{ s?: number; frist?: number; erledigt?: number }> = ({ s = 1, frist = 1, erledigt = 0 }) => (
+  <g transform={`scale(${s}) rotate(3)`}><rect x={-180} y={-230} width={360} height={460} rx={8} fill="#fff" {...st} /><rect x={-180} y={-230} width={360} height={104} rx={8} fill={C.red} {...st} />
+    <text x={0} y={-158} textAnchor="middle" fontSize={62} fontWeight={900} fill="#fff" fontFamily={HEAD}>MAHNUNG</text>
+    {[-84, -44, -4].map((y, i) => <path key={y} d={`M-140 ${y} L ${140 - i * 50} ${y}`} stroke={C.muted} strokeWidth={12} strokeLinecap="round" />)}
+    {frist > 0 && <g transform={`translate(0 120) rotate(-8) scale(${frist})`}><rect x={-150} y={-62} width={300} height={124} rx={12} fill="#fff" stroke={C.red} strokeWidth={10} /><text y={-8} textAnchor="middle" fontSize={40} fontWeight={900} fill={C.red} fontFamily={HEAD}>LETZTE FRIST</text><text y={42} textAnchor="middle" fontSize={48} fontWeight={900} fill={C.red} fontFamily={HEAD}>MORGEN</text></g>}
+    {erledigt > 0 && <path d={`M-200 200 L ${-200 + 400 * erledigt} ${200 - 400 * erledigt}`} stroke={C.green} strokeWidth={34} strokeLinecap="round" />}</g>
+);
+/** Strand mit Meer, Sonne und Palme, ganzes Bild (in <Szene kulisse="leer"> zuerst zeichnen). */
+export const Strand: React.FC<{ t: number }> = ({ t }) => (
+  <g><rect x={-200} y={-200} width={1480} height={1100} fill="#8fdcff" /><circle cx={250} cy={330} r={110} fill="#ffe066" {...st} />
+    <rect x={-200} y={760} width={1480} height={400} fill="#1fa3d8" />{[0, 1, 2, 3].map((i) => <path key={i} d={`M${-160 + Math.sin(t * 1.4 + i) * 40} ${820 + i * 76} ${"q 45 -30 90 0 t 90 0 ".repeat(8)}`} stroke="#bfefff" strokeWidth={9} fill="none" strokeLinecap="round" />)}
+    <path d="M-200 1120 Q 300 1050 1280 1130 L 1280 2120 L -200 2120 Z" fill="#f7dc9a" {...st} />
+    <path d="M900 1240 Q 850 860 930 560" stroke={INK} strokeWidth={58} fill="none" strokeLinecap="round" /><path d="M900 1240 Q 850 860 930 560" stroke="#a9743f" strokeWidth={44} fill="none" strokeLinecap="round" />
+    {[-165, -120, -60, -15, 30].map((w, i) => <path key={w} transform={`translate(930 560) rotate(${w + Math.sin(t * 1.6 + i) * 3})`} d="M0 0 Q 130 -80 290 20 Q 140 10 0 0 Z" fill={i % 2 ? "#2e9e66" : "#3fb57a"} {...st} />)}</g>
+);

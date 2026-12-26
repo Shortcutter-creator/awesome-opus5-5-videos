@@ -1,0 +1,19 @@
+# Taxi-Tasche · Dilemma A oder B · Marken am Zeilenanfang: [spannung] [flüstern] [rufen] [freude] · [pause s] = gewollte Stille
+[spannung] Du findest {50.000 €|fünfzigtausend Euro} im Taxi.
+[spannung] Und niemand hat dich gesehen.
+[flüstern] Eine schwarze Tasche. Bündel an Bündel. Kein Name.
+[spannung] Und zu Hause liegt eine Mahnung. Letzte Frist: morgen!
+[spannung] Das Taxi hält. Der Fahrer dreht sich um. Du hast genau zwei Wege.
+[freude] Weg A! Du behältst die Tasche. Deine Schulden sind weg. Und du fliegst endlich ans Meer!
+[spannung] Aber bei jedem Klingeln zuckst du zusammen.
+[spannung] Und dann hängt da dieser Zettel an der Laterne.
+[flüstern] Tasche verloren. Es war alles, was wir hatten. [pause 0.4]
+[spannung] Weg B! Du gibst die Tasche ab.
+[freude] Ein alter Mann weint vor Glück. Er nimmt dich ganz fest in den Arm!
+[spannung] Aber zu Hause wartet immer noch die Mahnung. Und du hast keinen Cent mehr als vorher.
+[spannung] Und jetzt kommt der Haken.
+[flüstern] Was, wenn die Tasche einem Millionär gehört? [pause 0.4]
+[spannung] Änderst du jetzt deine Antwort? [pause 0.8]
+[spannung] Der Fahrer wartet. A oder B?
+Schreib deinen Buchstaben in die Kommentare! Aber sei ehrlich!
+[freude] Folg mir für mehr knifflige Entscheidungen!
