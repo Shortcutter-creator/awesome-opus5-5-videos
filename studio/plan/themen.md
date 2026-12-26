@@ -23,7 +23,7 @@ Formate:
 | S4 | Do 24.12. A | geschichte | Serie „Das Paket“ Teil 4/4 Finale (Überraschungsfeier auf dem Dachboden) | „Heute ist der Vierundzwanzigste.“ | vorproduziert + eingeplant am 16.12. (produktionen/2026-12-24-paket-teil4), nicht anfassen |
 | G1 | | story | Bankraub beim Spieleabend (Wendung: die Bank ist die Bank im Brettspiel) | „Du hast gerade eine Bank ausgeraubt.“ | verworfen 19.12.: Inhaber fand das fertige Video schlecht, nicht gepostet, nicht wiederverwenden |
 | G2 | | story | Abschied für ein halbes Jahr (Wendung: er überwintert auf einer Forschungsstation in der Antarktis, am Ende Wiedersehen) | „Er sieht seine Familie heute zum letzten Mal.“ | gepostet 20.12.2026 Slot A (eingeplant 18:00) |
-| G3 | | dilemma | Fund im Taxi: Behalten oder abgeben? | „Du findest 50.000 Euro im Taxi. Niemand hat dich gesehen.“ | in Arbeit 26.12.2026 Slot B |
+| G3 | | dilemma | Fund im Taxi: Behalten oder abgeben? | „Du findest 50.000 Euro im Taxi. Niemand hat dich gesehen.“ | gepostet 26.12.2026 Slot B (eingeplant 12:00) |
 | G4 | | story | Anruf um 3 Uhr nachts von der eigenen Nummer (Wendung: harmlos, z. B. vertauschtes Handy) | „Um drei Uhr nachts ruft dich deine eigene Nummer an.“ | offen |
 | G5 | | dilemma | Ein Tag zurück in der Zeit, aber nur einmal | „Du kannst einen einzigen Tag noch einmal erleben.“ | offen |
 | G6 | | story | Der Fremde im Zug kennt deinen Namen (Wendung: dein alter Grundschullehrer) | „Der Fremde neben dir im Zug flüstert deinen Namen.“ | offen |
