@@ -6915,6 +6915,54 @@
     "drone"
    ],
    "beschreibung_en": "düsterer Spannungsteppich 80 s, als bett nutzbar"
+  },
+  {
+   "id": "geschichte/handyklingeln",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/handyklingeln.wav",
+   "dauer": 2.2,
+   "spitze_s": 0.125,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "handy",
+    "telefon",
+    "klingeln"
+   ],
+   "beschreibung_en": "Handy klingelt, eigene Tonfolge zweimal, 2,2 s"
+  },
+  {
+   "id": "geschichte/vibrieren",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/vibrieren.wav",
+   "dauer": 1.0,
+   "spitze_s": 0.217,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "handy",
+    "vibrieren",
+    "nachricht"
+   ],
+   "beschreibung_en": "Handy vibriert zweimal, 1 s"
+  },
+  {
+   "id": "geschichte/atmen",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/atmen.wav",
+   "dauer": 2.4,
+   "spitze_s": 1.904,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "atmen",
+    "grusel",
+    "telefon"
+   ],
+   "beschreibung_en": "Atmen in der Leitung, ein und aus, 2,4 s"
   }
  ]
 }

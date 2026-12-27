@@ -1,0 +1,554 @@
+{
+ "bett": {
+  "klang": "musikbett/pizzicato_frech",
+  "wort": "Kumpel",
+  "lautstaerke": 0.2
+ },
+ "cues": [
+  {
+   "klang": "geschichte/drone",
+   "t": 0,
+   "pegel": -17,
+   "laenge": 39.6
+  },
+  {
+   "klang": "impacts/deep",
+   "t": 0.05,
+   "pegel": -15
+  },
+  {
+   "klang": "geschichte/handyklingeln",
+   "t": 0.15,
+   "pegel": -17,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "geschichte/vibrieren",
+   "t": 0.2,
+   "pegel": -20,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "geschichte/vibrieren",
+   "t": 1.3,
+   "pegel": -20,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "eigene",
+   "pegel": -18,
+   "pan": 0.4
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Auf",
+   "pegel": -17,
+   "n": 1,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Name",
+   "pegel": -14,
+   "n": 1
+  },
+  {
+   "klang": "shutter/snap",
+   "wort": "Foto",
+   "pegel": -14
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "Foto",
+   "pegel": -14,
+   "versatz": 0.2
+  },
+  {
+   "klang": "swishes/reverse",
+   "wort": "Aber",
+   "pegel": -18
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Handy",
+   "pegel": -15,
+   "n": 1
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Hand",
+   "pegel": -17,
+   "versatz": -0.1,
+   "n": 1
+  },
+  {
+   "klang": "blips/double",
+   "wort": "Hand",
+   "pegel": -17,
+   "versatz": 0.12,
+   "n": 1
+  },
+  {
+   "klang": "swishes/soft",
+   "wort": "gehst",
+   "pegel": -17,
+   "versatz": -0.3,
+   "pan": 0.4
+  },
+  {
+   "klang": "clicks/soft",
+   "wort": "ran",
+   "pegel": -13
+  },
+  {
+   "klang": "glitch/dropout",
+   "wort": "Nichts",
+   "pegel": -19
+  },
+  {
+   "klang": "geschichte/atmen",
+   "wort": "Atmen",
+   "pegel": -13,
+   "versatz": -0.1,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "whooshes/dark",
+   "wort": "hast",
+   "pegel": -17,
+   "versatz": -0.1,
+   "pan": -0.4
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "mir",
+   "pegel": -15,
+   "n": 1
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Aufgelegt",
+   "pegel": -13
+  },
+  {
+   "klang": "switches/off",
+   "wort": "Aufgelegt",
+   "pegel": -14,
+   "versatz": 0.1
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Herz",
+   "pegel": -17,
+   "pan": 0.4
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "klopft",
+   "pegel": -12
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "Hals",
+   "pegel": -11
+  },
+  {
+   "klang": "geschichte/vibrieren",
+   "wort": "vibriert",
+   "pegel": -13,
+   "versatz": -0.1,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "accents/zip_ping",
+   "wort": "Nachricht",
+   "pegel": -15
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "dir",
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Schau",
+   "pegel": -16
+  },
+  {
+   "klang": "typing/light",
+   "wort": "Schau",
+   "pegel": -19,
+   "versatz": 0.1
+  },
+  {
+   "klang": "hits/sub2",
+   "wort": "Fenster",
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/windy",
+   "wort": "Unter",
+   "pegel": -16,
+   "pan": -0.5
+  },
+  {
+   "klang": "risers/dark",
+   "wort": "jemand",
+   "pegel": -19
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "jemand",
+   "pegel": -13
+  },
+  {
+   "klang": "whooshes/cymbal",
+   "wort": "jemand",
+   "pegel": -20,
+   "versatz": 0.2
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Jacke",
+   "pegel": -14,
+   "n": 1
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "Jacke",
+   "pegel": -18,
+   "versatz": 0.1,
+   "n": 1
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "winkt",
+   "pegel": -17,
+   "pan": 0.4
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "winkt",
+   "pegel": -19,
+   "versatz": 0.15
+  },
+  {
+   "klang": "swipes/cloth",
+   "wort": "reißt",
+   "pegel": -12,
+   "versatz": 0.1
+  },
+  {
+   "klang": "switches/latch",
+   "wort": "Vorhang",
+   "pegel": -15,
+   "versatz": 0.2
+  },
+  {
+   "klang": "swishes/crisp",
+   "wort": "hörst",
+   "pegel": -18,
+   "versatz": -0.3,
+   "pan": -0.4
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Schritte",
+   "pegel": -13,
+   "versatz": 0.0,
+   "pan": 0.3
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Schritte",
+   "pegel": -12,
+   "versatz": 0.36,
+   "pan": 0.3
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Schritte",
+   "pegel": -11,
+   "versatz": 0.72,
+   "pan": 0.3
+  },
+  {
+   "klang": "whooshes/gritty",
+   "wort": "Erster",
+   "pegel": -18,
+   "pan": 0.5
+  },
+  {
+   "klang": "taps/deep",
+   "wort": "Erster",
+   "pegel": -15
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Stock",
+   "pegel": -13,
+   "n": 1
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Stock",
+   "pegel": -13,
+   "versatz": 0.35,
+   "n": 1
+  },
+  {
+   "klang": "taps/deep2",
+   "wort": "Zweiter",
+   "pegel": -14
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Stock",
+   "pegel": -11,
+   "n": 2
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "Stock",
+   "pegel": -15,
+   "versatz": 0.3,
+   "n": 2
+  },
+  {
+   "klang": "einzeln/sub_sink",
+   "wort": "Stille",
+   "pegel": -14
+  },
+  {
+   "klang": "knocks/knock",
+   "wort": "Mach",
+   "pegel": -11
+  },
+  {
+   "klang": "impacts/blast",
+   "wort": "Mach",
+   "pegel": -15
+  },
+  {
+   "klang": "knocks/knock2",
+   "wort": "auf",
+   "pegel": -11,
+   "versatz": 0.15,
+   "ab": 33
+  },
+  {
+   "klang": "knocks/double",
+   "wort": "Ich",
+   "pegel": -13,
+   "ab": 34
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "wach",
+   "pegel": -14
+  },
+  {
+   "klang": "swishes/sleeve",
+   "wort": "Finger",
+   "pegel": -18,
+   "versatz": -0.3
+  },
+  {
+   "klang": "micro/crackle",
+   "wort": "zittern",
+   "pegel": -16
+  },
+  {
+   "klang": "switches/latch2",
+   "wort": "öffnest",
+   "pegel": -13
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "Tür",
+   "pegel": -12
+  },
+  {
+   "klang": "risers/tension",
+   "wort": "Spalt",
+   "pegel": -19
+  },
+  {
+   "klang": "geschichte/tuer",
+   "wort": "steht",
+   "pegel": -12,
+   "versatz": -0.35,
+   "n": 3
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "Kumpel",
+   "pegel": -13
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "Kumpel",
+   "pegel": -14,
+   "versatz": 0.1
+  },
+  {
+   "klang": "geschichte/konfetti",
+   "wort": "Kumpel",
+   "pegel": -16,
+   "versatz": 0.15
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "Jacke",
+   "pegel": -14,
+   "n": 2
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Jacke",
+   "pegel": -16,
+   "n": 2
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "Handy",
+   "pegel": -14,
+   "n": 2
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Handy",
+   "pegel": -16,
+   "versatz": 0.1,
+   "n": 2
+  },
+  {
+   "klang": "whooshes/tonal",
+   "wort": "Party",
+   "pegel": -16,
+   "versatz": -0.6,
+   "pan": -0.4
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "Party",
+   "pegel": -17
+  },
+  {
+   "klang": "swishes/blade",
+   "wort": "vertauscht",
+   "pegel": -14,
+   "versatz": 0.1,
+   "pan": -0.4
+  },
+  {
+   "klang": "swishes/blade2",
+   "wort": "vertauscht",
+   "pegel": -15,
+   "versatz": 0.4,
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "Gleiche",
+   "pegel": -14,
+   "n": 1
+  },
+  {
+   "klang": "pops/tiny2",
+   "wort": "Gleiche",
+   "pegel": -14,
+   "versatz": 0.12,
+   "n": 1
+  },
+  {
+   "klang": "buttons/step",
+   "wort": "Hülle",
+   "pegel": -15
+  },
+  {
+   "klang": "shutter/quick",
+   "wort": "Modell",
+   "pegel": -15
+  },
+  {
+   "klang": "dings/ding_2045",
+   "wort": "Modell",
+   "pegel": -17
+  },
+  {
+   "klang": "swipes/glide",
+   "wort": "Handy",
+   "pegel": -17,
+   "versatz": -0.3,
+   "n": 3
+  },
+  {
+   "klang": "impacts/metal",
+   "wort": "seins",
+   "pegel": -17
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "seins",
+   "pegel": -13
+  },
+  {
+   "klang": "whooshes/ring",
+   "wort": "Darum",
+   "pegel": -17
+  },
+  {
+   "klang": "geschichte/handyklingeln",
+   "wort": "Darum",
+   "pegel": -19,
+   "versatz": 0.2,
+   "laenge": 1.1,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "Name",
+   "pegel": -14,
+   "n": 2
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "Name",
+   "pegel": -16,
+   "n": 2
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Wärst",
+   "pegel": -18,
+   "pan": 0.4
+  },
+  {
+   "klang": "blips/boop",
+   "wort": "rangegangen",
+   "pegel": -14
+  },
+  {
+   "klang": "buttons/blip",
+   "wort": "Schreib's",
+   "pegel": -14
+  },
+  {
+   "klang": "buttons/blip2",
+   "wort": "Kommentare",
+   "pegel": -14
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "Folg",
+   "pegel": -14
+  },
+  {
+   "klang": "dings/ding_2167",
+   "wort": "Geschichten",
+   "pegel": -16
+  }
+ ]
+}

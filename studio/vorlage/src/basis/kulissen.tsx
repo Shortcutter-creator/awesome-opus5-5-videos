@@ -763,3 +763,70 @@ export const Fussball: React.FC<{ s?: number; dreh?: number }> = ({ s = 1, dreh 
 export const Trikot: React.FC<{ farbe?: string; s?: number }> = ({ farbe = "#fff", s = 1 }) => (
   <path transform={`scale(${s})`} d="M-18 -34 Q 0 -20 18 -34 L 42 -18 L 32 4 L 24 0 L 24 36 L -24 36 L -24 0 L -32 4 L -42 -18 Z" fill={farbe} {...st} strokeWidth={5} />
 );
+
+// ---------------------------------------------------------------------------
+// Handy-Grusel (27.12.): großes Handy, Fensterblick mit Vorhang, Wohnungstür von innen
+// ---------------------------------------------------------------------------
+/** Großes Handy, Mitte (0,0), 460 × 900 px. art: anruf (Hörer grün/rot), nachricht (text erscheint mit textAn 0..1), ende („Aufgelegt“). kinder = Kontaktfoto (Kreis r 120 um 0,0). */
+export const HandyGross: React.FC<{ art: "anruf" | "nachricht" | "ende"; t?: number; name?: string; nameAn?: number; fotoAn?: number; text?: string; textAn?: number; uhr?: string; farbe?: string; children?: React.ReactNode }> = ({ art, t = 0, name = "DU", nameAn = 1, fotoAn = 1, text = "", textAn = 1, uhr = "03:00", farbe = "#2b2f3a", children }) => {
+  const clip = React.useId();
+  const w = Math.sin(t * 9) * 8;
+  return (
+    <g fontFamily={HEAD} fontWeight={900} textAnchor="middle">
+      <rect x={-230} y={-450} width={460} height={900} rx={64} fill={farbe} {...st} strokeWidth={10} />
+      <rect x={-204} y={-424} width={408} height={848} rx={44} fill="#16224a" /><rect x={-60} y={-408} width={120} height={26} rx={13} fill="#05070f" />
+      <text y={-318} fontSize={76} fill="#fff">{uhr}</text>
+      {art !== "nachricht" ? <>
+        <g transform={`translate(0 -120) scale(${fotoAn})`}><defs><clipPath id={clip}><circle r={120} /></clipPath></defs><circle r={120} fill="#bfe9ff" /><g clipPath={`url(#${clip})`}>{children}</g><circle r={120} fill="none" stroke="#fff" strokeWidth={10} /></g>
+        <text y={110} fontSize={name.length > 4 ? 50 : 96} fill="#ffd23f" transform={`translate(0 110) scale(${nameAn}) translate(0 -110)`}>{name}</text>
+        <text y={176} fontSize={36} fill="#cfd8f5">{art === "ende" ? "Aufgelegt" : "ruft an …"}</text>
+        {art === "anruf" ? <><g transform={`translate(-105 ${310 + w})`}><circle r={62} fill="#00a862" stroke="#fff" strokeWidth={6} /><path d="M-26 -14 q 26 -22 52 0 l -6 16 l -14 -4 l 0 -8 q -6 -3 -12 0 l 0 8 l -14 4 Z" transform="rotate(-45) scale(1.2)" fill="#fff" /></g>
+          <g transform="translate(105 310)"><circle r={62} fill={C.red} stroke="#fff" strokeWidth={6} /><path d="M-26 -4 q 26 -22 52 0 l -6 16 l -14 -4 l 0 -8 q -6 -3 -12 0 l 0 8 l -14 4 Z" transform="scale(1.2)" fill="#fff" /></g></>
+          : <circle cy={310} r={62} fill={C.red} stroke="#fff" strokeWidth={6} />}
+      </> : <g transform={`translate(0 ${-160})`}>
+        <rect x={-186} y={-70} width={372} height={330} rx={36} fill="#f3f5ff" {...st} />
+        <text y={-6} fontSize={38} fill="#5b6485">Nachricht von</text><text y={68} fontSize={70} fill={C.accent}>{name}</text>
+        <g opacity={textAn}>{text.split("|").map((z, i) => <text key={i} y={140 + i * 54} fontSize={46} fill={INK}>{z}</text>)}</g>
+      </g>}
+    </g>
+  );
+};
+
+/** Blick aus dem Fenster in die Nachtstraße (ganzes Bild). Kinder stehen draußen; zu 0..1 zieht den Vorhang zu. */
+export const FensterBlick: React.FC<{ zu?: number; children?: React.ReactNode }> = ({ zu = 0, children }) => (
+  <g>
+    <rect x={-200} y={-200} width={1480} height={2320} fill="#1b2350" /><circle cx={790} cy={330} r={62} fill="#fff4c2" />
+    {Array.from({ length: 22 }, (_, i) => <circle key={i} cx={(i * 197) % 1080} cy={180 + ((i * 131) % 360)} r={i % 3 ? 4 : 7} fill="#fff" opacity={0.8} />)}
+    {[[-60, 640, 300, "#4b3a63"], [240, 520, 260, "#3a4272"], [500, 680, 270, "#54406a"], [770, 560, 380, "#36406b"]].map(([x, y, w, f], i) => (
+      <g key={i}><rect x={x as number} y={y as number} width={w as number} height={1130 - (y as number)} fill={f as string} {...st} />
+        {[0, 1].map((r) => [0, 1].map((c) => <rect key={`${r}${c}`} x={(x as number) + 45 + c * 110} y={(y as number) + 60 + r * 170} width={60} height={90} rx={6} fill={(i * 3 + r + c) % 5 ? "#232a52" : "#ffe08a"} {...st} strokeWidth={5} />))}</g>))}
+    <rect x={-200} y={1120} width={1480} height={800} fill="#55597a" /><path d="M-200 1120 L 1280 1120" stroke={INK} strokeWidth={8} /><rect x={-200} y={1310} width={1480} height={610} fill="#353a55" />
+    {children}
+    <path d="M40 120 L 1040 120 L 1040 1500 L 40 1500 Z M 540 120 L 540 150 M -400 -400 L -400 2400 L 1480 2400 L 1480 -400 Z" fillRule="evenodd" fill="#c9bfe6" stroke={INK} strokeWidth={8} />
+    <rect x={40} y={120} width={1000} height={1380} fill="none" stroke="#f4efe2" strokeWidth={34} /><rect x={22} y={102} width={1036} height={1416} fill="none" stroke={INK} strokeWidth={7} />
+    <rect x={-20} y={1490} width={1120} height={60} rx={10} fill="#f4efe2" {...st} />
+    {[0, 1].map((s) => <g key={s} transform={s ? "translate(1080 0) scale(-1 1)" : undefined}>
+      <path d={`M-60 70 L ${110 + 440 * zu} 70 Q ${90 + 470 * zu} 800 ${120 + 440 * zu} 1580 L -60 1580 Z`} fill="#8e6cc7" {...st} strokeWidth={8} />
+      {[0.25, 0.5, 0.75].map((f) => <path key={f} d={`M${(110 + 440 * zu) * f} 76 L ${(110 + 440 * zu) * f} 1574`} stroke="rgba(0,0,0,0.22)" strokeWidth={10} />)}</g>)}
+    <rect x={-60} y={44} width={1200} height={32} rx={16} fill="#7a5c3a" {...st} />
+  </g>
+);
+
+/** Wohnungstür von innen (ganzes Bild), Boden bei BODEN. offen 0..1; Kinder stehen draußen im hellen Treppenhaus. schatten = Füße im Lichtspalt. */
+export const WohnungsTuer: React.FC<{ offen?: number; schatten?: number; ruck?: number; children?: React.ReactNode }> = ({ offen = 0, schatten = 0, ruck = 0, children }) => {
+  const b = 520 * (1 - 0.86 * offen), clip = React.useId();
+  return (
+    <g>
+      <rect x={-200} y={-200} width={1480} height={BODEN + 180} fill="#cfc5e8" /><rect x={-200} y={BODEN - 20} width={1480} height={860} fill="#b9a68f" /><path d={`M-200 ${BODEN - 20} L 1280 ${BODEN - 20}`} stroke={INK} strokeWidth={8} />
+      <rect x={390} y={350} width={580} height={910} fill="#f4efe2" {...st} />
+      <clipPath id={clip}><rect x={420} y={-300} width={520} height={BODEN + 290} /></clipPath>
+      <rect x={420} y={380} width={520} height={880} fill="#fff1c4" {...st} />
+      <g clipPath={`url(#${clip})`}><rect x={420} y={1180} width={520} height={80} fill="#d9c08a" />{children}</g>
+      <g transform={`translate(${940 - b + ruck} 380)`}>
+        <rect width={b} height={864} fill="#8c5b36" {...st} /><rect x={b * 0.14} y={70} width={b * 0.72} height={320} rx={8} fill="#a06c44" {...st} strokeWidth={5} /><rect x={b * 0.14} y={460} width={b * 0.72} height={320} rx={8} fill="#a06c44" {...st} strokeWidth={5} />
+        <circle cx={b * 0.5} cy={230} r={18} fill="#ffe9a0" {...st} strokeWidth={5} /><circle cx={b * 0.09} cy={430} r={22} fill="#d9c28a" {...st} strokeWidth={6} />
+      </g>
+      {offen < 0.05 && <><rect x={424} y={1246} width={512} height={14} fill="#ffe27a" />{[600, 730].map((x) => <rect key={x} x={x} y={1246} width={70} height={14} fill="#2a2030" opacity={schatten} />)}</>}
+    </g>
+  );
+};

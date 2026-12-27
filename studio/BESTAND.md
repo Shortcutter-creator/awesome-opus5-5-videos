@@ -8,6 +8,7 @@ Alles liegt im Repo (Branch `claude/epic-bell-qeqjae`) und ist in jeder neuen Si
 | 526 Soundeffekte (WAV) | `sfx/` | `python3 studio/werkzeug/suche.py --klaenge <Stichwort>` |
 | Klang-Katalog (485 Einträge, ids für `klaenge.json`) | `studio/klaenge/katalog.json` | `suche.py --uebersicht` |
 | Effekt-Paket nach Zweck (Click, Pop, Riser, Boom, Sting, Typing, Whoosh, Swipe, Stopp) | `sfx/pakete/` (ZIP + README mit ids) | README |
+| Handy-Klänge (neu 27.12., selbst erzeugt): `geschichte/handyklingeln`, `geschichte/vibrieren`, `geschichte/atmen` | `studio/klaenge/geschichte/` | `suche.py --klaenge handy` |
 | 9 Hintergrundmusiken (eigene, lizenzfrei) | `studio/klaenge/musikbett/` | Gruppe „Musikbett“; neu erzeugen: `studio/werkzeug/musik_bauen.py` |
 | 8 Stimmen für den Stimmklon (Standard: Max) | `studio/stimmen/klon/`, `sfx/voices/` | `studio/theme.json → stimme` |
 
@@ -21,6 +22,7 @@ Alles liegt im Repo (Branch `claude/epic-bell-qeqjae`) und ist in jeder neuen Si
 | Essen & Festessen (neu 25.12.): `Esstisch` (Decke bis zum Boden), `Essen` (art: braten, pudding, torte, wurst, brot, schoko, banane, eis, kekse; `rest` schrumpft den Braten), `Bauch` (runder, satter Bauch über einer Figur, `knopf`), `Maus` (Labormaus, `satt`, `froh`), `Nervenzelle` (`an` lässt sie leuchten) | `studio/vorlage/src/basis/kulissen.tsx` | Beispiel: `produktionen/2026-12-25-nachtisch` |
 | Taxi & Geldfund (neu 26.12.): `TaxiInnen` (Rückbank bei Nacht, `weg` lässt die Lichter ziehen) mit `TaxiVorn` (Vordersitze, Taxameter), `Taxi` (außen), `Geldtasche` (`offen`), `Buendel`, `Laterne` (Kinder hängen am Mast), `Aushang` („Tasche verloren“), `Mahnung` (`frist`, `erledigt`), `Strand` (Meer, Palme) | `studio/vorlage/src/basis/kulissen.tsx` | Beispiel: `produktionen/2026-12-26-taxi-tasche` (dort auch `Schild` A/B, geteiltes Bild, Haken, Millionär) |
 | Party & Fußball (neu 26.12.): `Gast` (Partygast-Kopf mit Schultern, `nr` = Aussehen, `hut`, `du`), `Wimpel` (Girlande), `SofaVorn` (Leute dahinter stellen), `Stadion` (ganzes Bild), `Fussball` (`dreh`), `Trikot` | `studio/vorlage/src/basis/kulissen.tsx` | Beispiel: `produktionen/2026-12-26-geburtstag` (dort auch 23er-Menge `Menge` und Personenkreis mit Paar-Linien) |
+| Handy-Grusel (neu 27.12.): `HandyGross` (großes Display: `anruf`, `nachricht`, `ende`; Kontaktfoto als Kind), `FensterBlick` (Nachtstraße hinter Fenster, `zu` zieht den Vorhang zu), `WohnungsTuer` (von innen, `offen`, `schatten` = Füße im Lichtspalt, `ruck`; Kinder stehen draußen) | `studio/vorlage/src/basis/kulissen.tsx` | Beispiel: `produktionen/2026-12-27-eigene-nummer` (dort auch `Jacke` und Fremder als Nachtschatten) |
 | Personen aus den Kanal-Dateien (Kapuzen-Du, Spielleiter, Gestalt, Comic-Eltern, Reaktionskopf …) | `studio/vorlage/src/basis/personen.tsx` | `src/probe/personen-uebersicht.png` |
 | Illustrationen/Icons der früheren Folgen (Handy, Geld, Küche, Arzt, Gehirn …) | `studio/vorlage/src/videos/kanal/icons*.tsx` | `grep "^export const" …/icons*.tsx` |
 | Hintergründe (Bühnen, Papiere, Welten) | `studio/vorlage/src/hintergruende/` | `…/hintergruende/vorschau/` |
