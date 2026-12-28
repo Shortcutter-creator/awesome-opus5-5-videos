@@ -1,0 +1,20 @@
+# Wason-Kartenrätsel · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Gleich drehst du die falsche Karte um!
+Wetten? Du hast {5|fünf} Sekunden!
+Vier Karten: {A,|Ah,} {7,|sieben,} {K|Kah} und {4.|vier.}
+Vorne Buchstabe, hinten Zahl, oder umgekehrt.
+Die Regel: Hinter jedem Vokal steckt eine gerade Zahl!
+Welche Karten musst du umdrehen, um das zu prüfen? [pause 5.3]
+{A|Ah} und {4,|vier,} oder? [pause 0.4]
+Falsch! [pause 0.7]
+Hinter der {4|Vier} darf auch ein {K|Kah} stecken. Die Karte ist egal!
+In der Originalstudie schaffte es nicht mal jeder Zehnte.
+Jetzt dasselbe nochmal: Du bist Türsteher!
+Die Regel: Bier erst ab {16!|sechzehn!}
+Wen kontrollierst du? Bier, Cola, {25|fünfundzwanzig} oder {14?|vierzehn?} [pause 0.8]
+Klar: Das Bier und den Jungen mit {14!|vierzehn!}
+Mit so einer Regel schafften es rund drei von vier!
+Also: {A|Ah} und {7!|sieben!} Denn hinter der {7|Sieben} könnte ein Vokal stecken.
+Gleiche Logik, nur eine andere Geschichte!
+Sei ehrlich: Welche Karten hattest du?
+Folg mir für mehr Rätsel!

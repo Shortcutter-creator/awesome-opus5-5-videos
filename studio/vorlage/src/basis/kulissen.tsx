@@ -830,3 +830,41 @@ export const WohnungsTuer: React.FC<{ offen?: number; schatten?: number; ruck?: 
     </g>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Logikkarten & Club (Vier-Karten-Rätsel, 28.12.2026)
+// ---------------------------------------------------------------------------
+/** Rätselkarte (210 × 290, Mitte 0,0) mit zwei Seiten: `dreh` 0 = vorn, 1 = hinten; `rand` färbt den Rahmen, `matt` blendet sie ab. */
+export const Logikkarte: React.FC<{ vorn: string; hinten?: string; dreh?: number; rand?: string; matt?: number }> = ({ vorn, hinten = "?", dreh = 0, rand, matt = 0 }) => {
+  const text = dreh < 0.5 ? vorn : hinten, frage = text === "?";
+  return (
+    <g transform={`scale(${Math.max(0.03, Math.abs(Math.cos(dreh * Math.PI)))} 1)`}>
+      <rect x={-97} y={-137} width={210} height={290} rx={26} fill={INK} />
+      <rect x={-105} y={-145} width={210} height={290} rx={26} fill={frage ? C.accent : "#fff"} stroke={rand ?? INK} strokeWidth={rand ? 16 : 8} />
+      <rect x={-84} y={-124} width={168} height={248} rx={16} fill="none" stroke={frage ? "#ffffff88" : "#e3dccd"} strokeWidth={5} />
+      <text y={62} fontSize={text.length > 1 ? 120 : 180} fontWeight={900} fontFamily={HEAD} fill={frage ? "#fff" : INK} textAnchor="middle">{text}</text>
+      {matt > 0 && <rect x={-105} y={-145} width={210} height={290} rx={26} fill="#8d88a3" opacity={0.72 * matt} />}
+    </g>
+  );
+};
+/** Glas in der Hand (Mitte 0,0): Bier mit Schaum, Cola mit Strohhalm oder verdeckter Becher mit Fragezeichen. */
+export const Getraenk: React.FC<{ art: "bier" | "cola" | "verdeckt"; s?: number }> = ({ art, s = 1 }) => (
+  <g transform={`scale(${s})`}>
+    {art === "bier" && <path d="M36 -30 q 36 0 32 34 q -4 30 -36 28" fill="none" stroke={INK} strokeWidth={14} />}
+    {art === "cola" && <path d="M6 -40 L 26 -104 L 48 -104" fill="none" stroke={C.red} strokeWidth={10} />}
+    <path d="M-40 -56 L 40 -56 L 34 60 L -34 60 Z" fill={art === "bier" ? "#f5b52e" : art === "cola" ? "#5a2a1c" : "#8e95a8"} {...st} strokeWidth={6} />
+    {art === "bier" && <path d="M-46 -48 q -8 -32 20 -30 q 14 -22 34 -4 q 34 -8 36 20 q 4 22 -18 18 L -30 -40 Q -44 -38 -46 -48 Z" fill="#fff" {...st} strokeWidth={6} />}
+    {art === "verdeckt" && <text y={26} fontSize={64} fontWeight={900} fontFamily={HEAD} fill="#fff" textAnchor="middle">?</text>}
+  </g>
+);
+/** Club bei Nacht (ganzes Bild): Ziegelwand, Tür mit Lichtstrahl, Leuchtröhre „CLUB“ (`schrift`), Teppich. */
+export const Club: React.FC<{ t: number; schrift?: boolean }> = ({ t, schrift = true }) => (
+  <g>
+    <rect width={1080} height={BODEN} fill="#2b2450" /><rect y={BODEN} width={1080} height={1920 - BODEN} fill="#1c1838" />
+    {Array.from({ length: 16 }, (_, r) => Array.from({ length: 7 }, (_, i) => <rect key={`${r}-${i}`} x={i * 180 - (r % 2) * 90} y={r * 80} width={168} height={68} rx={8} fill={(i * 5 + r * 3) % 7 === 0 ? "#40356f" : "#352c60"} />))}
+    <rect x={330} y={560} width={420} height={BODEN - 560} fill="#120f26" {...st} /><rect x={362} y={592} width={356} height={BODEN - 592} fill="#6a2fa0" />
+    {[0, 1, 2].map((i) => <path key={i} d={`M540 592 L ${430 + i * 110 + Math.sin(t * 1.6 + i * 2) * 70 - 45} ${BODEN} l 90 0 Z`} fill={["#ff3d7f", "#00c2ff", "#ffd23f"][i]} opacity={0.4} />)}
+    <path d={`M330 ${BODEN} L 750 ${BODEN} L 900 1920 L 180 1920 Z`} fill="#a3183f" />
+    {schrift && <text x={540} y={530} fontSize={120} fontWeight={900} fontFamily={HEAD} letterSpacing={14} textAnchor="middle" fill="#ff9cc6" stroke="#ff3d7f" strokeWidth={5}>CLUB</text>}
+  </g>
+);
