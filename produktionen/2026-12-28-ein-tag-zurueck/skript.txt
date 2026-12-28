@@ -1,0 +1,18 @@
+# Ein Tag zurück · Dilemma A oder B · Marken am Zeilenanfang: [spannung] [flüstern] [rufen] [freude] · [pause s] = gewollte Stille
+[spannung] Du bekommst einen Tag deines Lebens zurück.
+[spannung] Nur einen. Und nur ein einziges Mal!
+[flüstern] In deinem Briefkasten liegt eine alte Taschenuhr. Sie läuft rückwärts.
+[spannung] Um Mitternacht bleibt sie stehen. Bis dahin musst du wählen!
+[freude] Weg A! Du erlebst deinen schönsten Tag noch mal. Oma steht wieder in der Küche. Es duftet nach Kuchen!
+[spannung] Aber du darfst ihr nichts verraten.
+[flüstern] Zum Abschied sagt sie: Bis nächsten Sonntag! Und nur du weißt, dass es keinen mehr gibt. [pause 0.4]
+[spannung] Weg B! Du gehst zurück zu deinem schlimmsten Tag.
+[rufen] Lass mich einfach in Ruhe!
+[spannung] Das hast du deinem besten Freund gesagt. Seitdem redet ihr kein Wort mehr.
+[freude] Diesmal schluckst du den Satz runter. Und ihr seid wieder Freunde!
+[spannung] Und jetzt kommt der Haken.
+[flüstern] Nach dem Streit bist du allein ins Café gelaufen. Und genau dort saß deine große Liebe. [pause 0.3]
+[spannung] Ohne den Streit lernt ihr euch nie kennen! [pause 0.6]
+[spannung] Gleich ist Mitternacht. A oder B?
+Schreib deinen Buchstaben in die Kommentare!
+[freude] Folg mir für mehr knifflige Entscheidungen!

@@ -868,3 +868,59 @@ export const Club: React.FC<{ t: number; schrift?: boolean }> = ({ t, schrift = 
     {schrift && <text x={540} y={530} fontSize={120} fontWeight={900} fontFamily={HEAD} letterSpacing={14} textAnchor="middle" fill="#ff9cc6" stroke="#ff3d7f" strokeWidth={5}>CLUB</text>}
   </g>
 );
+
+// ---------------------------------------------------------------------------
+// Zeitreise & Café (28.12.2026): Taschenuhr, Zeitstrudel, Briefkasten, Regen, Cafe, Kalenderblatt
+// ---------------------------------------------------------------------------
+/** Taschenuhr, Mitte (0,0), Radius 200 bei s=1. `h`/`m` = Zeigerwinkel in Grad (0 = zwölf Uhr); kleiner werdend = läuft rückwärts. */
+export const Taschenuhr: React.FC<{ s?: number; h?: number; m?: number; glut?: number }> = ({ s = 1, h = 0, m = 0, glut = 0 }) => (
+  <g transform={`scale(${s})`}>
+    {glut > 0 && <circle r={260} fill="#ffd23f" opacity={0.28 * glut} />}
+    <path d="M0 -252 q -70 -60 0 -96 q 70 36 0 96 Z" fill="none" stroke={INK} strokeWidth={34} /><path d="M0 -252 q -70 -60 0 -96 q 70 36 0 96 Z" fill="none" stroke="#e0a63a" strokeWidth={18} />
+    <rect x={-30} y={-262} width={60} height={56} rx={12} fill="#c9862e" {...st} />
+    <circle r={212} fill="#e0a63a" {...st} strokeWidth={9} /><circle r={176} fill="#fff8e6" {...st} />
+    {Array.from({ length: 60 }, (_, i) => <path key={i} d={`M0 -164 L 0 ${i % 5 ? -156 : -144}`} transform={`rotate(${i * 6})`} stroke={INK} strokeWidth={i % 5 ? 3 : 7} />)}
+    {["XII", "III", "VI", "IX"].map((z, i) => <text key={z} x={[0, 108, 0, -108][i]} y={[-92, 16, 126, 16][i]} textAnchor="middle" fontSize={46} fontWeight={900} fill={INK} fontFamily={HEAD}>{z}</text>)}
+    <path d="M-10 24 L -7 -86 L 0 -100 L 7 -86 L 10 24 Z" transform={`rotate(${h})`} fill={INK} /><path d="M-7 32 L -4 -134 L 0 -150 L 4 -134 L 7 32 Z" transform={`rotate(${m})`} fill={C.accent} stroke={INK} strokeWidth={4} />
+    <circle r={14} fill="#e0a63a" stroke={INK} strokeWidth={5} /><path d="M-120 -108 Q -70 -158 0 -164" stroke="#fff" strokeWidth={12} fill="none" opacity={0.8} strokeLinecap="round" />
+  </g>
+);
+/** Zeitstrudel, ganzes Bild. `dreh` in Grad (negativ = rückwärts). */
+export const Zeitstrudel: React.FC<{ dreh: number }> = ({ dreh }) => (
+  <g><rect x={-200} y={-200} width={1480} height={2320} fill="#2a1f5c" />
+    <g transform={`translate(540 760) rotate(${dreh})`}>{Array.from({ length: 12 }, (_, i) => <path key={i} d="M0 0 Q 420 -260 520 -1500 L 1040 -1300 Q 640 -160 0 0 Z" transform={`rotate(${i * 30})`} fill={i % 2 ? "#3d2c85" : "#5136a8"} />)}</g>
+    {Array.from({ length: 26 }, (_, i) => { const w = ((i * 137 + dreh * (1 + (i % 3) * 0.4)) * Math.PI) / 180, r = 380 + ((i * 71) % 620); return <circle key={i} cx={540 + Math.cos(w) * r} cy={760 + Math.sin(w) * r} r={5 + (i % 4) * 3} fill="#ffe9a0" />; })}
+  </g>
+);
+/** Briefkasten am Pfosten, Fußpunkt (0,0), ca. 900 px hoch bei s=1. `offen` 0..1 klappt die Tür auf, Kinder liegen im Fach (Mitte 0,-720). */
+export const Briefkasten: React.FC<{ s?: number; offen?: number; children?: React.ReactNode }> = ({ s = 1, offen = 0, children }) => (
+  <g transform={`scale(${s})`}>
+    <rect x={-24} y={-560} width={48} height={560} fill="#7a5c3a" {...st} /><rect x={-190} y={-880} width={380} height={330} rx={26} fill="#3d6fb5" {...st} /><rect x={-160} y={-850} width={320} height={270} rx={14} fill="#16233f" {...st} />
+    {children}
+    <g transform={`translate(-160 0) scale(${1 - 1.35 * offen} 1)`}><rect x={0} y={-850} width={320} height={270} rx={14} fill="#5b8fd8" {...st} />{offen < 0.6 && <><rect x={70} y={-800} width={180} height={26} rx={10} fill="#16233f" {...st} strokeWidth={5} /><circle cx={285} cy={-700} r={14} fill="#ffd23f" {...st} strokeWidth={5} /></>}</g>
+    <path d="M-210 -880 L 0 -960 L 210 -880 Z" fill="#2f5a99" {...st} />
+  </g>
+);
+/** Regen über der Szene (ins svg nach den Figuren). */
+export const Regen: React.FC<{ t: number; n?: number }> = ({ t, n = 46 }) => (
+  <g>{Array.from({ length: n }, (_, i) => { const y = ((i * 197 + t * (1500 + (i % 5) * 160)) % 2100) - 150, x = ((i * 283) % 1240) - 60 - y * 0.12; return <path key={i} d={`M${x} ${y} l -11 78`} stroke="#bfe3ff" strokeWidth={6} strokeLinecap="round" opacity={0.75} />; })}</g>
+);
+/** Café von innen, ganzes Bild: Fenster mit Regennacht, Lampen, Tafel. Tisch separat: <CafeTisch/>. */
+export const Cafe: React.FC<{ t: number }> = ({ t }) => (
+  <g><rect x={-200} y={-200} width={1480} height={1480} fill="#f3c08a" /><rect x={-200} y={960} width={1480} height={320} fill="#a8623c" {...st} />{Array.from({ length: 11 }, (_, i) => <path key={i} d={`M${i * 130 - 120} 960 L ${i * 130 - 120} 1260`} stroke={INK} strokeWidth={5} opacity={0.35} />)}
+    <rect x={-200} y={BODEN - 20} width={1480} height={900} fill="#7d5038" {...st} />
+    <rect x={90} y={330} width={500} height={480} rx={18} fill="#26305e" {...st} strokeWidth={10} />{Array.from({ length: 12 }, (_, i) => <path key={i} d={`M${120 + ((i * 97) % 440)} ${350 + ((i * 83 + t * 420) % 380)} l -8 52`} stroke="#9fc8f0" strokeWidth={6} strokeLinecap="round" />)}<path d="M340 330 L 340 810 M 90 570 L 590 570" stroke={INK} strokeWidth={10} />
+    <rect x={690} y={360} width={300} height={360} rx={12} fill="#2f3b36" stroke="#8c5b36" strokeWidth={18} /><text x={840} y={440} textAnchor="middle" fontSize={54} fontWeight={900} fill="#fff" fontFamily={HEAD}>CAFÉ</text>{[0, 1, 2].map((i) => <path key={i} d={`M730 ${500 + i * 60} L 860 ${500 + i * 60} M 900 ${500 + i * 60} L 950 ${500 + i * 60}`} stroke="#dfe8df" strokeWidth={9} strokeLinecap="round" />)}
+    {[230, 800].map((x) => <g key={x}><path d={`M${x} -200 L ${x} 150`} stroke={INK} strokeWidth={7} /><path d={`M${x - 80} 220 Q ${x} 90 ${x + 80} 220 Z`} fill={C.red} {...st} /><path d={`M${x - 80} 224 L ${x - 280} 1260 L ${x + 280} 1260 L ${x + 80} 224 Z`} fill="#fff4c2" opacity={0.16} /></g>)}
+  </g>
+);
+export const CafeTisch: React.FC<{ x: number; y?: number; t?: number }> = ({ x, y = 1070, t = 0 }) => (
+  <g transform={`translate(${x} ${y})`}><rect x={-18} y={0} width={36} height={230} fill="#5a3b22" {...st} /><ellipse cx={0} cy={236} rx={120} ry={22} fill="#5a3b22" {...st} /><ellipse cx={0} cy={0} rx={300} ry={46} fill="#fff" {...st} />
+    {[-130, 130].map((d) => <g key={d} transform={`translate(${d} -48)`}><Tasse />{[0, 1].map((i) => <path key={i} d={`M${-14 + i * 28} -66 q 14 -18 0 -36 q -14 -18 0 -36`} stroke="#fff" strokeWidth={8} fill="none" strokeLinecap="round" opacity={0.5 + 0.35 * Math.sin(t * 3 + i * 2)} />)}</g>)}</g>
+);
+/** Abreißkalender-Blatt, Mitte (0,0), 300 × 340 bei s=1. */
+export const Kalenderblatt: React.FC<{ kopf: string; text: string; s?: number; durch?: number }> = ({ kopf, text, s = 1, durch = 0 }) => (
+  <g transform={`scale(${s})`}><rect x={-150} y={-170} width={300} height={340} rx={16} fill="#fffaf0" {...st} strokeWidth={9} /><path d="M-150 -84 L -150 -154 Q -150 -170 -134 -170 L 134 -170 Q 150 -170 150 -154 L 150 -84 Z" fill={C.red} {...st} strokeWidth={9} />
+    <text y={-106} textAnchor="middle" fontSize={50} fontWeight={900} fill="#fff" fontFamily={HEAD}>{kopf}</text><text y={102} textAnchor="middle" fontSize={text.length > 2 ? 120 : 190} fontWeight={900} fill={INK} fontFamily={HEAD}>{text}</text>
+    {durch > 0 && <path d={`M-170 160 L ${-170 + 340 * durch} ${160 - 260 * durch}`} stroke={C.red} strokeWidth={26} strokeLinecap="round" />}</g>
+);
