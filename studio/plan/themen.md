@@ -58,7 +58,7 @@ Formate:
 | 27 | | falle | Fitnessstudio-Verträge: Wir überschätzen, wie oft wir hingehen (DellaVigna & Malmendier 2006) | „Du zahlst fürs Fitnessstudio wie jemand, der nie hingeht.“ | offen |
 | 28 | | kopf | Zeigarnik-Effekt: Warum Unfertiges im Kopf bleibt | „Diesen Satz wirst du heute nicht vergessen. Weil er nicht fertig“ | offen |
 | 29 | | warum | Pareidolie: Warum wir Gesichter in Steckdosen sehen | „Diese Steckdose guckt dich an. Und dein Gehirn kann nichts dafür.“ | offen |
-| 30 | | raetsel | Wason-Kartenaufgabe (Wason 1966) | „Vier Karten, eine Regel. Welche drehst du um?“ | offen |
+| 30 | | raetsel | Wason-Kartenaufgabe (Wason 1966) | „Vier Karten, eine Regel. Welche drehst du um?“ | in Arbeit 28.12.2026 Slot B |
 | 31 | | falle | Mogelpackung: gleiche Packung, weniger drin (Verbraucherzentrale Hamburg) | „Gleicher Preis, gleiche Packung. Aber weniger drin.“ | offen |
 | 32 | | kopf | Dunning-Kruger-Effekt (Kruger & Dunning 1999) | „Wer am wenigsten weiß, ist sich oft am sichersten.“ | offen |
 | 33 | | warum | Warum fühlt sich der Januar so lang an? | „Der Januar hat 31 Tage. Gefühlt hat er 60.“ | offen |
