@@ -25,7 +25,7 @@ Formate:
 | G2 | | story | Abschied für ein halbes Jahr (Wendung: er überwintert auf einer Forschungsstation in der Antarktis, am Ende Wiedersehen) | „Er sieht seine Familie heute zum letzten Mal.“ | gepostet 20.12.2026 Slot A (eingeplant 18:00) |
 | G3 | | dilemma | Fund im Taxi: Behalten oder abgeben? | „Du findest 50.000 Euro im Taxi. Niemand hat dich gesehen.“ | gepostet 26.12.2026 Slot B (eingeplant 12:00) |
 | G4 | | story | Anruf um 3 Uhr nachts von der eigenen Nummer (Wendung: harmlos, z. B. vertauschtes Handy) | „Um drei Uhr nachts ruft dich deine eigene Nummer an.“ | gepostet 27.12.2026 A (produktionen/2026-12-27-eigene-nummer) |
-| G5 | | dilemma | Ein Tag zurück in der Zeit, aber nur einmal | „Du kannst einen einzigen Tag noch einmal erleben.“ | in Arbeit 28.12.2026 Slot A |
+| G5 | | dilemma | Ein Tag zurück in der Zeit, aber nur einmal | „Du kannst einen einzigen Tag noch einmal erleben.“ | gepostet 28.12.2026 Slot A (eingeplant 18:00) |
 | G6 | | story | Der Fremde im Zug kennt deinen Namen (Wendung: dein alter Grundschullehrer) | „Der Fremde neben dir im Zug flüstert deinen Namen.“ | offen |
 | G7 | | story | Zehn Sekunden vor der Tür (Wendung: Escape-Room mit Freunden) | „Du hast noch zehn Sekunden. Dann schließt sich die Tür für immer.“ | offen |
 | G8 | | dilemma | Die Nachricht, die nicht für dich war | „Auf dem Handy deines besten Freundes leuchtet dein Name auf.“ | offen |
