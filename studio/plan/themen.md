@@ -64,7 +64,7 @@ Formate:
 | 33 | | warum | Warum fühlt sich der Januar so lang an? | „Der Januar hat 31 Tage. Gefühlt hat er 60.“ | offen |
 | 34 | | falle | Kleingedrucktes „0 % Finanzierung“ | „Null Prozent Zinsen. Und trotzdem zahlst du drauf.“ | offen |
 | 35 | | kopf | Bystander-Effekt (Darley & Latané 1968) | „Je mehr Leute zusehen, desto weniger hilft jemand.“ | offen |
-| 36 | | raetsel | Altersrätsel / Prozent-Rätsel aus dem Alltag | „Die Antwort ist einfacher, als du denkst.“ | offen |
+| 36 | | raetsel | Prozent-Rätsel aus dem Alltag: Kartoffel-Paradoxon (100 kg, 99 % → 98 % Wasser) | „Du hast hundert Kilo Kartoffeln gekauft!“ | in Arbeit 29.12.2026 Slot A |
 | 37 | | warum | Urlaubsparadox: Warum Urlaub schnell vergeht und im Rückblick lang wirkt | „Zwei Wochen Urlaub sind vorbei wie zwei Tage. Warum?“ | offen |
 | 38 | | kopf | Mere-Exposure-Effekt: Was wir öfter sehen, mögen wir mehr (Zajonc 1968) | „Du magst dieses Lied nur, weil du es oft gehört hast.“ | offen |
 | 39 | | falle | Handyvertrag-Lockangebote: Preis im ersten Jahr vs. danach | „Monat 1: 9,99 €. Monat 13: Überraschung.“ | offen |
