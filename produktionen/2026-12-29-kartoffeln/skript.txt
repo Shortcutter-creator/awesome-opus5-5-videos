@@ -1,0 +1,20 @@
+# Kartoffel-Rätsel · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Du hast gerade {100|hundert} Kilo Kartoffeln gekauft!
+Wie viel ist morgen noch da? Du hast {5|fünf} Sekunden!
+Es sind Rätselkartoffeln: {99 %|neunundneunzig Prozent} Wasser, {1 %|ein Prozent} feste Masse.
+Über Nacht trocknen sie ein bisschen.
+Am Morgen sind es nur noch {98 %|achtundneunzig Prozent} Wasser!
+Wie viel wiegt der Haufen jetzt? [pause 5.3]
+{99|Neunundneunzig} Kilo, oder? [pause 0.4]
+Falsch! [pause 0.7]
+Es sind nur noch {50|fünfzig} Kilo! Die Hälfte ist weg!
+Glaubst du nicht? Rechnen wir nach!
+Am Anfang ist genau {1|ein} Kilo fest. Der Rest ist Wasser.
+Das feste Kilo verdunstet nicht. Es bleibt liegen!
+Aber jetzt macht es {2 %|zwei Prozent} vom Haufen aus.
+Und {1|ein} Kilo ist {2 %|zwei Prozent} von genau {50|fünfzig} Kilo!
+Dein Kopf hört nur: ein Prozent weniger Wasser.
+In Wahrheit hat sich der feste Anteil verdoppelt!
+Echte Kartoffeln haben übrigens nur rund {80 %|achtzig Prozent} Wasser.
+Sei ehrlich: Was hast du geschätzt?
+Folg mir für mehr Rätsel!

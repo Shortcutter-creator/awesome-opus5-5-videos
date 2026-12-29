@@ -924,3 +924,29 @@ export const Kalenderblatt: React.FC<{ kopf: string; text: string; s?: number; d
     <text y={-106} textAnchor="middle" fontSize={50} fontWeight={900} fill="#fff" fontFamily={HEAD}>{kopf}</text><text y={102} textAnchor="middle" fontSize={text.length > 2 ? 120 : 190} fontWeight={900} fill={INK} fontFamily={HEAD}>{text}</text>
     {durch > 0 && <path d={`M-170 160 L ${-170 + 340 * durch} ${160 - 260 * durch}`} stroke={C.red} strokeWidth={26} strokeLinecap="round" />}</g>
 );
+
+// ---------------------------------------------------------------------------
+// Kartoffeln & Waage (29.12.): Kartoffel, Kartoffelhaufen, Waage, Tropfen
+// ---------------------------------------------------------------------------
+export const KNOLLE = "M-62 -6 Q -60 -46 -18 -46 Q 20 -54 50 -32 Q 74 -8 58 22 Q 36 48 -4 44 Q -58 46 -62 -6 Z";
+/** Kartoffel, Mitte (0,0), ca. 130 × 95 bei s=1. gesicht = Knopfaugen und Mund, schlapp 0..1 = Schrumpelfalten. */
+export const Kartoffel: React.FC<{ s?: number; gesicht?: "froh" | "schock"; schlapp?: number; farbe?: string }> = ({ s = 1, gesicht, schlapp = 0, farbe = "#d9a45b" }) => (
+  <g transform={`scale(${s})`}><path d={KNOLLE} fill={farbe} {...st} strokeWidth={6} /><path d="M-40 -26 q 14 -12 32 -10" stroke="#f3cf95" strokeWidth={8} fill="none" strokeLinecap="round" />
+    {gesicht ? <g><circle cx={-16} cy={-6} r={gesicht === "schock" ? 10 : 7} fill={gesicht === "schock" ? "#fff" : INK} stroke={INK} strokeWidth={3} /><circle cx={18} cy={-6} r={gesicht === "schock" ? 10 : 7} fill={gesicht === "schock" ? "#fff" : INK} stroke={INK} strokeWidth={3} />
+      {gesicht === "schock" ? <g><circle cx={-16} cy={-6} r={3} fill={INK} /><circle cx={18} cy={-6} r={3} fill={INK} /><ellipse cx={1} cy={20} rx={7} ry={10} fill={INK} /></g> : <path d="M-12 14 q 13 14 26 0" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />}</g>
+      : [[-30, 8], [6, -16], [30, 12], [-4, 24]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={5} ry={3} fill="#8c5b2e" />)}
+    {schlapp > 0 && <path d="M-50 10 q 12 8 22 0 M 26 -28 q 10 8 20 2 M -20 34 q 14 -8 28 0" stroke="#8c5b2e" strokeWidth={5} fill="none" strokeLinecap="round" opacity={schlapp} />}</g>
+);
+const HAUFEN = [7, 6, 5, 4, 3, 2].flatMap((n, r) => Array.from({ length: n }, (_, i) => ({ x: (i - (n - 1) / 2) * 104 + ((r * 7 + i * 13) % 5) * 5 - 10, y: -46 - r * 74, d: ((i * 47 + r * 31) % 50) - 25 })));
+export const HAUFEN_ANZAHL = HAUFEN.length;
+/** Kartoffelhaufen, Fußpunkt (0,0), ca. 760 breit × 490 hoch bei s=1. fall(i) 0..1 lässt Kartoffel i von oben hereinfallen. */
+export const Kartoffelhaufen: React.FC<{ s?: number; fall?: (i: number) => number; schlapp?: number; gesicht?: "froh" | "schock" }> = ({ s = 1, fall = () => 1, schlapp = 0, gesicht }) => (
+  <g transform={`scale(${s})`}>{HAUFEN.map((p, i) => fall(i) > 0 ? <g key={i} transform={`translate(${p.x} ${p.y - (1 - fall(i)) * 1100}) rotate(${p.d + (1 - fall(i)) * 200})`}><Kartoffel schlapp={schlapp} gesicht={gesicht && [9, 15, 11, 20].includes(i) ? gesicht : undefined} farbe={["#d9a45b", "#cf964c", "#e2b26c"][i % 3]} /></g> : null)}</g>
+);
+/** Bodenwaage mit Anzeige, Fußpunkt (0,0), 720 breit; Ladefläche bei y = -130. */
+export const Waage: React.FC<{ text: string; s?: number; farbe?: string; children?: React.ReactNode }> = ({ text, s = 1, farbe = "#7dffb0", children }) => (
+  <g transform={`scale(${s})`}><g transform="translate(0 -128)">{children}</g><rect x={-360} y={-134} width={720} height={34} rx={12} fill="#c9d3dc" {...st} /><path d="M-300 -100 L 300 -100 L 340 0 L -340 0 Z" fill="#3d6fb5" {...st} />
+    <rect x={-170} y={-90} width={340} height={80} rx={12} fill="#15241c" {...st} strokeWidth={5} /><text y={-26} textAnchor="middle" fontSize={68} fontWeight={900} fill={farbe} fontFamily={HEAD}>{text}</text></g>
+);
+/** Wassertropfen, Mitte (0,0), ca. 60 × 84 bei s=1. */
+export const Tropfen: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><path d="M0 -46 Q 32 0 30 16 A 30 28 0 0 1 -30 16 Q -32 0 0 -46 Z" fill="#4fb3e8" {...st} strokeWidth={5} /><path d="M-14 16 q 2 12 12 14" stroke="#fff" strokeWidth={5} fill="none" strokeLinecap="round" /></g>;
