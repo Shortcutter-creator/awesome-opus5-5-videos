@@ -992,3 +992,89 @@ export const Karton: React.FC<{ s?: number; text?: string }> = ({ s = 1, text = 
   <g transform={`scale(${s})`}><rect x={-120} y={-170} width={240} height={170} rx={6} fill="#c9925a" {...st} /><path d="M-120 -170 L -165 -215 M 120 -170 L 165 -215" stroke={INK} strokeWidth={20} strokeLinecap="round" /><path d="M-120 -170 L -165 -215 M 120 -170 L 165 -215" stroke="#b07a44" strokeWidth={10} strokeLinecap="round" />
     <text y={-68} textAnchor="middle" fontSize={50} fontWeight={900} fill={INK} fontFamily={HEAD}>{text}</text></g>
 );
+
+// ---------------------------------------------------------------------------
+// Vorsätze & Gewohnheiten (30.12.2026)
+// ---------------------------------------------------------------------------
+/** Friedhof als ganzes Bild: Abendhimmel, Hügel, kahler Baum, kleine Steine. `hell` 0..1 lässt die Sonne aufgehen. */
+export const Friedhof: React.FC<{ hell?: number }> = ({ hell = 0 }) => (
+  <g>
+    <rect x={-200} y={-200} width={1480} height={2320} fill="#6d6a9c" /><rect x={-200} y={-200} width={1480} height={2320} fill="#bfe9ff" opacity={hell} />
+    <circle cx={850} cy={330 - 60 * hell} r={90} fill={hell > 0.5 ? "#ffd23f" : "#fff4c2"} {...st} />
+    <path d="M-200 900 Q 200 760 560 860 Q 860 760 1280 880 L 1280 1400 L -200 1400 Z" fill={hell > 0.5 ? "#a5dba0" : "#5f8a72"} {...st} />
+    <path d="M90 1000 L 100 620 M 98 760 L 20 660 M 98 700 L 190 590 M 150 640 L 210 640" stroke={INK} strokeWidth={20} fill="none" strokeLinecap="round" />
+    {[[900, 960], [1010, 1010], [330, 930]].map(([x, y]) => <path key={x} d={`M${x - 40} ${y} L ${x - 40} ${y - 70} Q ${x - 40} ${y - 110} ${x} ${y - 110} Q ${x + 40} ${y - 110} ${x + 40} ${y - 70} L ${x + 40} ${y} Z`} fill="#b9bdc9" {...st} strokeWidth={6} />)}
+    <rect x={-200} y={BODEN - 120} width={1480} height={1000} fill={hell > 0.5 ? "#7fc97a" : "#4c7a5f"} /><path d={`M-200 ${BODEN - 120} L 1280 ${BODEN - 120}`} stroke={INK} strokeWidth={8} />
+  </g>
+);
+
+/** Grabstein, Fußpunkt (0,0), 460×620. Zeilen als Inschrift, `riss` 0..1 zeichnet einen Sprung. */
+export const Grabstein: React.FC<{ s?: number; zeilen: string[]; klein?: string; riss?: number }> = ({ s = 1, zeilen, klein, riss = 0 }) => (
+  <g transform={`scale(${s})`} fontFamily={HEAD} fontWeight={900} textAnchor="middle">
+    <path d="M-230 0 L -230 -400 Q -230 -620 0 -620 Q 230 -620 230 -400 L 230 0 Z" fill="#c9cdd8" {...st} strokeWidth={10} /><path d="M-190 -20 L -190 -400 Q -190 -580 0 -580" fill="none" stroke="#fff" strokeWidth={12} opacity={0.6} strokeLinecap="round" />
+    {zeilen.map((z, i) => <text key={z} y={-360 + i * 112} fontSize={108} fill={INK}>{z}</text>)}
+    {klein ? <text y={-110} fontSize={58} fill="#6a6f80">{klein}</text> : null}
+    {riss > 0 ? <path d="M60 -616 L 10 -500 L 80 -400 L -20 -290 L 50 -170 L -10 0" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - riss} fill="none" stroke={INK} strokeWidth={14} strokeLinejoin="round" /> : null}
+    <ellipse cx={0} cy={4} rx={290} ry={34} fill="#8a6548" {...st} />
+  </g>
+);
+
+/** Hantel, Mitte (0,0), 300 breit; `gesicht` macht sie lebendig. */
+export const Hantel: React.FC<{ s?: number; gesicht?: boolean }> = ({ s = 1, gesicht }) => (
+  <g transform={`scale(${s})`}><rect x={-90} y={-18} width={180} height={36} fill="#aeb4c2" {...st} />{[-1, 1].map((k) => <g key={k}><rect x={k * 105 - 30} y={-80} width={60} height={160} rx={16} fill="#ff3d7f" {...st} /><rect x={k * 148 - 16} y={-50} width={32} height={100} rx={10} fill="#ff3d7f" {...st} /></g>)}
+    {gesicht ? <g><circle cx={-28} cy={-14} r={22} fill="#fff" {...st} strokeWidth={5} /><circle cx={28} cy={-14} r={22} fill="#fff" {...st} strokeWidth={5} /><circle cx={-24} cy={-14} r={9} fill={INK} /><circle cx={32} cy={-14} r={9} fill={INK} /><path d="M-26 22 Q 0 52 26 22" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" /></g> : null}</g>
+);
+
+/** Großer Buzzer auf Sockel, Fußpunkt (0,0). `druck` 0..1 drückt ihn ein. */
+export const Startknopf: React.FC<{ s?: number; druck?: number; text?: string }> = ({ s = 1, druck = 0, text = "START" }) => (
+  <g transform={`scale(${s})`}>
+    <g transform={`translate(0 ${50 * druck})`}><path d="M-170 -190 L -170 -250 Q -170 -350 0 -350 Q 170 -350 170 -250 L 170 -190 Z" fill={druck > 0.5 ? "#ff6a5e" : "#e5342b"} {...st} strokeWidth={10} /><path d="M-120 -270 Q -100 -315 -30 -320" stroke="#fff" strokeWidth={16} fill="none" strokeLinecap="round" opacity={0.7} /></g>
+    <path d="M-230 0 L -200 -200 L 200 -200 L 230 0 Z" fill="#ffd23f" {...st} strokeWidth={10} /><text y={-66} textAnchor="middle" fontSize={104} fontWeight={900} fill={INK} fontFamily={HEAD}>{text}</text>
+  </g>
+);
+
+/** Kaffeemaschine, Fußpunkt (0,0), 300×400. `lauf` 0..1 füllt die Kanne, Dampf ab 0,3. */
+export const Kaffeemaschine: React.FC<{ s?: number; t: number; lauf: number }> = ({ s = 1, t, lauf }) => (
+  <g transform={`scale(${s})`}>
+    <path d="M-150 0 L -150 -400 L 150 -400 L 150 -280 L -40 -280 L -40 -40 L 150 -40 L 150 0 Z" fill="#e5342b" {...st} strokeWidth={9} strokeLinejoin="round" /><circle cx={-95} cy={-330} r={20} fill={lauf > 0 ? "#7dffb0" : "#fff"} {...st} strokeWidth={5} />
+    {lauf > 0 && lauf < 1 ? <path d="M55 -280 L 55 -60" stroke="#6b3f22" strokeWidth={14} strokeDasharray="30 12" strokeDashoffset={-t * 260} /> : null}
+    <path d="M-15 -200 L 125 -200 L 115 -44 L -5 -44 Z" fill="#eaf6ff" opacity={0.85} {...st} strokeWidth={7} /><rect x={0} y={-50 - 120 * lauf} width={110} height={120 * lauf} fill="#6b3f22" /><path d="M122 -170 Q 180 -165 172 -120 Q 166 -80 118 -84" fill="none" stroke={INK} strokeWidth={12} />
+    {lauf > 0.3 ? [0, 1, 2].map((i) => <path key={i} d={`M${-60 + i * 60} ${-430 - ((t * 60 + i * 30) % 60)} q 24 -28 0 -56 q -24 -28 0 -56`} stroke="#fff" strokeWidth={12} fill="none" strokeLinecap="round" opacity={0.9 - ((t * 60 + i * 30) % 60) / 90} />) : null}
+  </g>
+);
+
+/** Zahnbürste für `haelt`, Hand (0,0), Borsten oben. */
+export const Zahnbuerste: React.FC = () => <g transform="rotate(20)"><rect x={-10} y={-120} width={20} height={190} rx={10} fill="#00a6d6" {...st} strokeWidth={5} /><rect x={-38} y={-116} width={30} height={58} rx={5} fill="#fff" {...st} strokeWidth={5} /></g>;
+
+/** Badezimmer (ganzes Bild): Fliesen, Spiegel, Waschbecken rechts. */
+export const Bad: React.FC = () => (
+  <g>
+    <rect x={-200} y={-200} width={1480} height={BODEN + 180} fill="#cdeef5" />
+    {Array.from({ length: 11 }, (_, i) => <path key={i} d={`M${i * 120 - 60} -200 L ${i * 120 - 60} ${BODEN - 20} M -200 ${i * 120} L 1280 ${i * 120}`} stroke="#fff" strokeWidth={7} />)}
+    <rect x={-200} y={BODEN - 20} width={1480} height={860} fill="#8fb3c4" /><path d={`M-200 ${BODEN - 20} L 1280 ${BODEN - 20}`} stroke={INK} strokeWidth={8} />
+    <rect x={620} y={470} width={330} height={400} rx={40} fill="#eafaff" {...st} strokeWidth={10} /><path d="M670 640 L 780 520 M 690 740 L 880 530" stroke="#fff" strokeWidth={18} strokeLinecap="round" />
+    <path d="M740 1060 L 750 1270 L 830 1270 L 840 1060 Z" fill="#fff" {...st} /><path d="M590 960 L 990 960 Q 980 1090 850 1090 L 730 1090 Q 600 1090 590 960 Z" fill="#fff" {...st} /><path d="M790 960 L 790 900 Q 790 875 760 875 L 730 875" stroke="#8a96a6" strokeWidth={22} fill="none" strokeLinecap="round" />
+  </g>
+);
+
+/** Sparschwein, Fußpunkt (0,0), 360 breit. `froh` 0..1 lässt es hüpfen. */
+export const Sparschwein: React.FC<{ s?: number; t?: number; froh?: number }> = ({ s = 1, t = 0, froh = 0 }) => (
+  <g transform={`translate(0 ${-24 * froh * Math.abs(Math.sin(t * 9))}) scale(${s})`}>
+    {[-90, -30, 50, 110].map((x) => <rect key={x} x={x - 20} y={-60} width={42} height={60} rx={10} fill="#f08fb0" {...st} />)}
+    <ellipse cx={0} cy={-150} rx={180} ry={125} fill="#ffb3cb" {...st} strokeWidth={9} /><path d="M-180 -160 q -40 -10 -30 -44 q 22 -18 30 8" fill="none" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+    <path d="M70 -260 L 110 -320 L 140 -240 Z" fill="#f08fb0" {...st} /><ellipse cx={176} cy={-140} rx={34} ry={44} fill="#f08fb0" {...st} /><circle cx={168} cy={-146} r={7} fill={INK} /><circle cx={188} cy={-146} r={7} fill={INK} />
+    {froh > 0.5 ? <path d="M96 -186 q 16 -24 32 0" stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" /> : <circle cx={112} cy={-186} r={13} fill={INK} />}
+    <rect x={-60} y={-280} width={110} height={16} rx={8} fill={INK} />
+  </g>
+);
+
+/** Bushaltestelle, Fußpunkt (0,0): Schild mit Zeilen, Bank rechts davon. */
+export const Haltestelle: React.FC<{ zeilen: string[] }> = ({ zeilen }) => (
+  <g><rect x={-10} y={-700} width={20} height={700} fill="#6a6f80" {...st} /><rect x={-190} y={-880} width={380} height={230} rx={24} fill="#ffd23f" {...st} strokeWidth={10} />
+    {zeilen.map((z, i) => <text key={z} y={-782 + i * 84} textAnchor="middle" fontSize={58} fontWeight={900} fontFamily={HEAD} fill={INK}>{z}</text>)}</g>
+);
+
+/** Zielscheibe, Mitte (0,0), Radius 200. */
+export const Zielscheibe: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}>{[[200, "#fff"], [150, "#e5342b"], [100, "#fff"], [50, "#e5342b"]].map(([r, f]) => <circle key={r} r={r as number} fill={f as string} {...st} strokeWidth={8} />)}</g>;
+/** Dartpfeil, Spitze (0,0), zeigt nach rechts oben. */
+export const Pfeil: React.FC<{ farbe?: string }> = ({ farbe = "#00a6d6" }) => <g transform="rotate(-30)"><path d="M0 0 L -130 0" stroke={INK} strokeWidth={12} strokeLinecap="round" /><path d="M-90 0 L -130 -34 L -190 -34 L -160 0 L -190 34 L -130 34 Z" fill={farbe} {...st} strokeWidth={6} /></g>;

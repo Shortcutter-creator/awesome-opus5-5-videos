@@ -1,0 +1,490 @@
+{
+ "bett": {
+  "klang": "musikbett/pop_upbeat"
+ },
+ "cues": [
+  {
+   "klang": "impacts/deep",
+   "t": 0.28,
+   "pegel": -13
+  },
+  {
+   "klang": "knocks/knock",
+   "wort": "Neujahrsvorsatz"
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "gestorben",
+   "pegel": -19
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "gestorben",
+   "versatz": 0.15
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Und",
+   "versatz": -0.1,
+   "pan": -0.4
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "einzigen"
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "Ich",
+   "pegel": -19
+  },
+  {
+   "klang": "blips/bloop",
+   "wort": "Ich",
+   "versatz": 0.15
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Klingt",
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "dings/ding_1822",
+   "wort": "gut"
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "wann",
+   "versatz": -0.05
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "wo"
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Schauen",
+   "pegel": -19
+  },
+  {
+   "klang": "risers/air",
+   "wort": "genauer",
+   "pegel": -23
+  },
+  {
+   "klang": "swishes/soft",
+   "wort": "Forscher",
+   "versatz": -0.4,
+   "pan": -0.4
+  },
+  {
+   "klang": "shutter/quick",
+   "wort": "Forscher",
+   "versatz": 0.15
+  },
+  {
+   "klang": "swipes/flick",
+   "wort": "Bericht"
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "Heiligabend",
+   "pegel": -21
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Zwei",
+   "versatz": 0.05
+  },
+  {
+   "klang": "swipes/glide",
+   "wort": "Tage"
+  },
+  {
+   "klang": "geschichte/ticken",
+   "wort": "hatten",
+   "pegel": -24
+  },
+  {
+   "klang": "swishes/crisp",
+   "wort": "Die",
+   "ab": 15,
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "blips/chirp",
+   "wort": "nahmen",
+   "pegel": -21
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "einfach",
+   "pegel": -21
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Die",
+   "ab": 18,
+   "versatz": -0.1,
+   "pan": -0.5
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "legten"
+  },
+  {
+   "klang": "knocks/soft",
+   "wort": "fest"
+  },
+  {
+   "klang": "keys/thock",
+   "wort": "wann",
+   "ab": 19
+  },
+  {
+   "klang": "keys/lubed",
+   "wort": "wo",
+   "ab": 20
+  },
+  {
+   "klang": "whooshes/tonal",
+   "wort": "Mit",
+   "versatz": -0.15,
+   "pegel": -19
+  },
+  {
+   "klang": "sweeps/up",
+   "wort": "rund",
+   "pegel": -20
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "doppelt",
+   "versatz": 0.1
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "doppelt",
+   "versatz": 0.25
+  },
+  {
+   "klang": "swishes/heavy",
+   "wort": "Warum",
+   "versatz": -0.1
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Warum"
+  },
+  {
+   "klang": "switches/latch",
+   "wort": "Wunsch"
+  },
+  {
+   "klang": "blips/boop",
+   "wort": "wartet"
+  },
+  {
+   "klang": "foley/bamboo_swish",
+   "wort": "perfekten",
+   "pegel": -22
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Ein",
+   "ab": 27.5,
+   "versatz": -0.1
+  },
+  {
+   "klang": "taps/deep",
+   "wort": "macht"
+  },
+  {
+   "klang": "risers/snatch",
+   "wort": "Startknopf",
+   "versatz": 0.05,
+   "pegel": -20
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Startknopf",
+   "versatz": 0.12,
+   "pegel": -13
+  },
+  {
+   "klang": "chimes/flourish2",
+   "wort": "Startknopf",
+   "versatz": 0.3
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "Wenn",
+   "ab": 30,
+   "versatz": -0.15,
+   "pan": 0.4
+  },
+  {
+   "klang": "switches/on",
+   "wort": "Kaffee"
+  },
+  {
+   "klang": "rolls/crunchy",
+   "wort": "durchläuft",
+   "pegel": -25
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "dann",
+   "ab": 31.4
+  },
+  {
+   "klang": "hits/kick",
+   "wort": "zehn",
+   "pegel": -19
+  },
+  {
+   "klang": "hits/kick2",
+   "wort": "Kniebeugen",
+   "versatz": 0.2,
+   "pegel": -19
+  },
+  {
+   "klang": "swishes/flick",
+   "wort": "Wenn",
+   "ab": 33,
+   "versatz": -0.15,
+   "pan": -0.4
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "Zähne"
+  },
+  {
+   "klang": "foley/lip_pop2",
+   "wort": "putze"
+  },
+  {
+   "klang": "swishes/sleeve",
+   "wort": "dann",
+   "ab": 34.4,
+   "versatz": 0.1
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "bleibt",
+   "versatz": 0.02
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Handy",
+   "versatz": 0.05
+  },
+  {
+   "klang": "switches/off",
+   "wort": "Küche"
+  },
+  {
+   "klang": "swishes/bright2",
+   "wort": "Wenn",
+   "ab": 36,
+   "versatz": -0.15,
+   "pan": 0.5
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "Gehalt",
+   "pegel": -20
+  },
+  {
+   "klang": "pops/plink3",
+   "wort": "dann",
+   "ab": 37.5
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "sofort",
+   "versatz": 0.15
+  },
+  {
+   "klang": "dings/ding_2296",
+   "wort": "fünfzig",
+   "versatz": 0.15
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Euro"
+  },
+  {
+   "klang": "swishes/reverse",
+   "wort": "Eine",
+   "ab": 39.7,
+   "versatz": -0.1
+  },
+  {
+   "klang": "rolls/data",
+   "wort": "Auswertung",
+   "pegel": -24
+  },
+  {
+   "klang": "chimes/marimba2",
+   "wort": "94",
+   "versatz": 0.4
+  },
+  {
+   "klang": "accents/reverse_bloom",
+   "wort": "Solche",
+   "pegel": -21
+  },
+  {
+   "klang": "impacts/swell",
+   "wort": "helfen",
+   "versatz": 0.2,
+   "pegel": -15
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "wirklich"
+  },
+  {
+   "klang": "swishes/stick",
+   "wort": "Nicht",
+   "versatz": -0.1,
+   "pan": -0.5
+  },
+  {
+   "klang": "knocks/finger",
+   "wort": "Mal"
+  },
+  {
+   "klang": "buttons/fall",
+   "wort": "Mal",
+   "versatz": 0.15
+  },
+  {
+   "klang": "surface-taps/knuckle",
+   "wort": "deutlich",
+   "versatz": 0.05
+  },
+  {
+   "klang": "surface-taps/knuckle2",
+   "wort": "öfter",
+   "versatz": 0.1
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "öfter",
+   "versatz": 0.2
+  },
+  {
+   "klang": "surface-taps/knuckle3",
+   "wort": "Wille"
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Also",
+   "versatz": -0.2
+  },
+  {
+   "klang": "swishes/blade",
+   "wort": "das",
+   "ab": 49.8,
+   "versatz": 0.05
+  },
+  {
+   "klang": "typing/thock",
+   "wort": "Wenn",
+   "ab": 51.4
+  },
+  {
+   "klang": "typing/deep",
+   "wort": "Dann",
+   "ab": 52.3
+  },
+  {
+   "klang": "dings/ding_2045",
+   "wort": "Dann",
+   "ab": 52.3,
+   "versatz": 0.15
+  },
+  {
+   "klang": "whooshes/ring",
+   "wort": "Wunsch",
+   "ab": 53.4,
+   "pegel": -20
+  },
+  {
+   "klang": "chimes/glock",
+   "wort": "Glück"
+  },
+  {
+   "klang": "swishes/tight2",
+   "wort": "Ein",
+   "ab": 54.8,
+   "versatz": -0.1,
+   "pan": 0.5
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "Plan",
+   "ab": 55
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "Wenn",
+   "ab": 56.2,
+   "versatz": 0.1
+  },
+  {
+   "klang": "geschichte/konfetti",
+   "wort": "Wenn",
+   "ab": 56.2,
+   "versatz": 0.2,
+   "pegel": -18
+  },
+  {
+   "klang": "swishes/soft",
+   "wort": "Wie",
+   "versatz": -0.1
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "Wenn-dann-Satz"
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "Wenn-dann-Satz",
+   "versatz": 0.4
+  },
+  {
+   "klang": "foley/finger_phone",
+   "wort": "Schreib",
+   "ab": 58.6
+  },
+  {
+   "klang": "blips/double",
+   "wort": "Kommentare"
+  },
+  {
+   "klang": "glitch/crush",
+   "wort": "Folg",
+   "versatz": 0.05,
+   "pegel": -22
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "Folg",
+   "versatz": 0.35
+  },
+  {
+   "klang": "clicks/soft",
+   "wort": "mir",
+   "versatz": 0.1
+  },
+  {
+   "klang": "dings/ding_2167",
+   "wort": "Alltagspsychologie",
+   "versatz": 0.5
+  }
+ ]
+}
