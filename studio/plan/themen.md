@@ -28,7 +28,7 @@ Formate:
 | G5 | | dilemma | Ein Tag zurück in der Zeit, aber nur einmal | „Du kannst einen einzigen Tag noch einmal erleben.“ | gepostet 28.12.2026 Slot A (eingeplant 18:00) |
 | G6 | | story | Der Fremde im Zug kennt deinen Namen (Wendung: dein alter Grundschullehrer) | „Der Fremde neben dir im Zug flüstert deinen Namen.“ | offen |
 | G7 | | story | Zehn Sekunden vor der Tür (Wendung: Escape-Room mit Freunden) | „Du hast noch zehn Sekunden. Dann schließt sich die Tür für immer.“ | offen |
-| G8 | | dilemma | Die Nachricht, die nicht für dich war | „Auf dem Handy deines besten Freundes leuchtet dein Name auf.“ | offen |
+| G8 | | dilemma | Die Nachricht, die nicht für dich war | „Auf dem Handy deines besten Freundes leuchtet dein Name auf.“ | in Arbeit 30.12.2026 Slot B |
 | 1 | Mo 14.12. A | falle | Supermarkt-Psychologie: warum die Milch ganz hinten steht | „Der Supermarkt hat einen Plan für deinen Einkauf.“ | eingeplant (vorproduziert am 12.12.) |
 | 2 | | kopf | Geschenke: Warum teure Geschenke nicht mehr Freude machen (Flynn & Adams 2009) | „Dein teures Geschenk freut ihn weniger, als du denkst.“ | gepostet 14.12.2026 Slot B (eingeplant 12:00) |
 | 3 | | raetsel | Seerosen-Rätsel (CRT-Frage 3, Frederick 2005) | „Die meisten raten hier falsch. Du auch?“ | gepostet 15.12.2026 Slot A (eingeplant 18:00) |
