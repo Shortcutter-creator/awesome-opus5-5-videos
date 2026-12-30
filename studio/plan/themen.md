@@ -51,7 +51,7 @@ Formate:
 | 20 | | warum | Ohrwürmer: Warum Lieder im Kopf hängen bleiben (Jakubowski et al. 2016) | „Dieses Lied hast du gleich im Kopf. Und zwar den ganzen Tag.“ | offen |
 | 21 | | raetsel | Spielerfehlschluss: 5-mal Kopf, was kommt jetzt? | „Fünfmal Kopf hintereinander. Worauf setzt du?“ | gepostet 21.12.2026 Slot B (eingeplant 12:00) |
 | 22 | | falle | Preise auf ,99: Linksziffer-Effekt (Thomas & Morwitz 2005) | „4,99 € fühlt sich nach 4 an. Ist es aber nicht.“ | offen |
-| 23 | Mi 30.12. A | kopf | Warum Neujahrsvorsätze scheitern und was hilft (Wenn-dann-Pläne, Gollwitzer) | „Dein Vorsatz scheitert nicht an dir. Er scheitert an einem Satz.“ | offen |
+| 23 | Mi 30.12. A | kopf | Warum Neujahrsvorsätze scheitern und was hilft (Wenn-dann-Pläne, Gollwitzer) | „Dein Vorsatz scheitert nicht an dir. Er scheitert an einem Satz.“ | in Arbeit 30.12.2026 Slot A |
 | 24 | Do 31.12. A | warum | Silvester: Warum man beim Böller zuckt, obwohl man es weiß (Schreckreflex) | „Du weißt, dass es knallt. Und du zuckst trotzdem.“ | offen |
 | 25 | Fr 01.01. A | kopf | Fresh-Start-Effekt: Warum der 1. Januar wirklich hilft (Dai, Milkman & Riis 2014) | „Heute ist der beste Tag im Jahr, um etwas zu ändern.“ | offen |
 | 26 | | raetsel | Geburtstagsparadoxon (23 Personen, 50 %) | „In deiner Schulklasse hatten zwei am selben Tag Geburtstag. Kein Zufall.“ | gepostet 26.12.2026 Slot A (eingeplant 18:00) |
