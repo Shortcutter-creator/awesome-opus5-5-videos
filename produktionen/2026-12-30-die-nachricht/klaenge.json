@@ -1,0 +1,636 @@
+{
+ "bett": {
+  "klang": "musikbett/spannung_puls"
+ },
+ "cues": [
+  {
+   "klang": "impacts/deep",
+   "t": 0.05,
+   "pegel": -14
+  },
+  {
+   "klang": "whooshes/reverse",
+   "t": 0.45,
+   "pegel": -19,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "schreibt",
+   "versatz": -0.2
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "heimlich",
+   "pegel": -20
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "über",
+   "versatz": -0.05,
+   "pegel": -13
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "über",
+   "versatz": 0.05,
+   "pegel": -18
+  },
+  {
+   "klang": "swishes/soft",
+   "wort": "Er",
+   "versatz": -0.1,
+   "pegel": -18,
+   "pan": 0.4
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "kurz",
+   "versatz": 0.05,
+   "pegel": -18,
+   "pan": 0.3
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "im",
+   "versatz": 0.1,
+   "pegel": -18,
+   "pan": 0.3
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Bad",
+   "versatz": 0.2,
+   "pegel": -18,
+   "pan": 0.3
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Bad",
+   "versatz": 0.55,
+   "pegel": -18,
+   "pan": 0.3
+  },
+  {
+   "klang": "geschichte/tuer",
+   "wort": "Und",
+   "versatz": -0.1,
+   "pegel": -24
+  },
+  {
+   "klang": "geschichte/vibrieren",
+   "wort": "leuchtet",
+   "pegel": -15,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "dings/ding_1822",
+   "wort": "leuchtet",
+   "versatz": 0.05,
+   "pegel": -16
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "leuchtet",
+   "pegel": -20
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Da",
+   "versatz": -0.1,
+   "pegel": -18,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Sag",
+   "versatz": -0.05
+  },
+  {
+   "klang": "shutter/film",
+   "wort": "nichts",
+   "versatz": -0.1,
+   "pegel": -18
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "nichts",
+   "pegel": -14
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "davon",
+   "versatz": 0.05,
+   "pegel": -18
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "In",
+   "versatz": -0.1,
+   "pegel": -18
+  },
+  {
+   "klang": "switches/latch",
+   "wort": "In",
+   "versatz": 0.05
+  },
+  {
+   "klang": "geschichte/ticken",
+   "wort": "zehn",
+   "pegel": -14,
+   "ausrichtung": "start",
+   "laenge": 2.4
+  },
+  {
+   "klang": "risers/tension",
+   "wort": "zurück",
+   "pegel": -20
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "genau",
+   "versatz": -0.05,
+   "pegel": -18,
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "zwei",
+   "versatz": -0.08
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "zwei",
+   "versatz": 0.14
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "Wege",
+   "pegel": -15
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "A",
+   "versatz": -0.3,
+   "pegel": -15
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "A",
+   "versatz": 0.1,
+   "pegel": -19
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "liest",
+   "pegel": -17
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "heimlich",
+   "n": 2
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "zieht",
+   "pegel": -13
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "zieht",
+   "versatz": 0.05
+  },
+  {
+   "klang": "whooshes/windy",
+   "wort": "Ans",
+   "pegel": -16,
+   "pan": -0.5,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "whooshes/dark",
+   "wort": "andere",
+   "versatz": 0.2,
+   "pegel": -18,
+   "pan": 0.5
+  },
+  {
+   "klang": "knocks/soft",
+   "wort": "Ende",
+   "pegel": -14
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Schon",
+   "pegel": -16
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "drei",
+   "pegel": -15
+  },
+  {
+   "klang": "einzeln/sub_sink",
+   "wort": "Wochen",
+   "versatz": 0.1,
+   "pegel": -16
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "knarrt",
+   "pegel": -12
+  },
+  {
+   "klang": "whooshes/dark",
+   "wort": "Tür",
+   "pegel": -19
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Tür",
+   "versatz": 0.35,
+   "pegel": -14
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "steht",
+   "pegel": -13,
+   "ab": 21
+  },
+  {
+   "klang": "hits/sub2",
+   "wort": "hinter",
+   "pegel": -13
+  },
+  {
+   "klang": "clicks/snap",
+   "wort": "hinter",
+   "versatz": 0.08,
+   "pegel": -18
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "dir",
+   "versatz": 0.1,
+   "pegel": -15,
+   "ab": 22
+  },
+  {
+   "klang": "impacts/blast",
+   "wort": "liest",
+   "versatz": -0.05,
+   "pegel": -13,
+   "n": 2
+  },
+  {
+   "klang": "swishes/heavy",
+   "wort": "liest",
+   "versatz": -0.15,
+   "pegel": -18,
+   "n": 2
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "Nachrichten",
+   "pegel": -14
+  },
+  {
+   "klang": "swishes/reverse",
+   "wort": "Jetzt",
+   "versatz": -0.1,
+   "pegel": -17
+  },
+  {
+   "klang": "switches/on",
+   "wort": "Jetzt",
+   "versatz": 0.05,
+   "pegel": -16
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "Wahrheit",
+   "versatz": -0.05,
+   "pegel": -17
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Aber",
+   "versatz": 0.1,
+   "pegel": -16,
+   "pan": 0.3
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "vertraut",
+   "versatz": 0.1,
+   "pegel": -16,
+   "pan": 0.4
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "nicht",
+   "pegel": -12,
+   "ab": 27.7
+  },
+  {
+   "klang": "knocks/glass",
+   "wort": "nicht",
+   "versatz": 0.05,
+   "pegel": -15,
+   "ab": 27.7
+  },
+  {
+   "klang": "sweeps/down_warm",
+   "wort": "mehr",
+   "pegel": -17,
+   "ab": 27.7
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "B",
+   "versatz": -0.5,
+   "pegel": -15
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "B",
+   "pegel": -19
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "drehst",
+   "versatz": 0.1,
+   "pegel": -16,
+   "pan": -0.4
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "einfach",
+   "pegel": -17
+  },
+  {
+   "klang": "knocks/soft",
+   "wort": "um",
+   "pegel": -13
+  },
+  {
+   "klang": "whooshes/tonal",
+   "wort": "Ihr",
+   "versatz": -0.1,
+   "pegel": -17
+  },
+  {
+   "klang": "pops/bloop2",
+   "wort": "lacht"
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "ganzen"
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "immer",
+   "pegel": -16
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "immer",
+   "versatz": 0.1,
+   "pegel": -18
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Drei",
+   "versatz": -0.05,
+   "pegel": -16,
+   "n": 1,
+   "ab": 34
+  },
+  {
+   "klang": "chimes/mid_tine",
+   "wort": "Drei",
+   "pegel": -17,
+   "ab": 34
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Wochen",
+   "pegel": -16,
+   "ab": 34,
+   "pan": 0.4
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "später",
+   "versatz": 0.1,
+   "pegel": -16,
+   "pan": 0.2
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "klingelst",
+   "pegel": -13
+  },
+  {
+   "klang": "foley/small_bell",
+   "wort": "klingelst",
+   "versatz": 0.35,
+   "pegel": -14,
+   "halbtoene": -4
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "Die",
+   "pegel": -18,
+   "ab": 37
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "Wohnung",
+   "pegel": -17
+  },
+  {
+   "klang": "hits/rumble",
+   "wort": "leer",
+   "pegel": -14
+  },
+  {
+   "klang": "sweeps/down",
+   "wort": "leer",
+   "versatz": 0.25,
+   "pegel": -18
+  },
+  {
+   "klang": "swishes/soft",
+   "wort": "An",
+   "versatz": -0.1,
+   "pegel": -18,
+   "pan": -0.4
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "Zettel",
+   "versatz": -0.2,
+   "pegel": -14
+  },
+  {
+   "klang": "blips/thup",
+   "wort": "Zettel"
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Ich",
+   "pegel": -18,
+   "ab": 41
+  },
+  {
+   "klang": "taps/round",
+   "wort": "es",
+   "pegel": -18,
+   "ab": 41
+  },
+  {
+   "klang": "taps/round",
+   "wort": "sagen",
+   "pegel": -18,
+   "ab": 41
+  },
+  {
+   "klang": "accents/reverse_bloom",
+   "wort": "sagen",
+   "versatz": 0.35,
+   "pegel": -19
+  },
+  {
+   "klang": "risers/dark",
+   "wort": "Haken",
+   "pegel": -19
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "Haken",
+   "pegel": -12
+  },
+  {
+   "klang": "clicks-short/glass",
+   "wort": "Haken",
+   "versatz": 0.35,
+   "pegel": -20
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Ganz",
+   "versatz": -0.1,
+   "pegel": -18,
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "unten"
+  },
+  {
+   "klang": "clicks/thock",
+   "wort": "Satz",
+   "pegel": -18
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "Wenn",
+   "pegel": -15
+  },
+  {
+   "klang": "pops/drop3",
+   "wort": "Wenn",
+   "versatz": 0.03
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "bittet",
+   "pegel": -15
+  },
+  {
+   "klang": "chimes/flourish2",
+   "wort": "bleibe",
+   "pegel": -15
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "bleibe",
+   "versatz": 0.05
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Du",
+   "versatz": -0.1,
+   "pegel": -18,
+   "ab": 50.4
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "hörst",
+   "pegel": -11
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "hörst",
+   "versatz": 0.38,
+   "pegel": -11
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "seine",
+   "versatz": 0.1,
+   "pegel": -11
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "Schritte",
+   "versatz": 0.1,
+   "pegel": -11
+  },
+  {
+   "klang": "risers/air",
+   "wort": "A",
+   "pegel": -20,
+   "n": 2
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "A",
+   "n": 2
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "B",
+   "n": 2
+  },
+  {
+   "klang": "taps/round",
+   "wort": "Schreib"
+  },
+  {
+   "klang": "blips/tink",
+   "wort": "Buchstaben"
+  },
+  {
+   "klang": "chimes/celesta2",
+   "wort": "Kommentare",
+   "pegel": -19
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Folg"
+  },
+  {
+   "klang": "sweeps/up_hi",
+   "wort": "knifflige",
+   "pegel": -20
+  },
+  {
+   "klang": "dings/ding_2167",
+   "wort": "Entscheidungen",
+   "versatz": 0.5,
+   "pegel": -16
+  }
+ ]
+}

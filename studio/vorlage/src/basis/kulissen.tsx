@@ -950,3 +950,45 @@ export const Waage: React.FC<{ text: string; s?: number; farbe?: string; childre
 );
 /** Wassertropfen, Mitte (0,0), ca. 60 × 84 bei s=1. */
 export const Tropfen: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><path d="M0 -46 Q 32 0 30 16 A 30 28 0 0 1 -30 16 Q -32 0 0 -46 Z" fill="#4fb3e8" {...st} strokeWidth={5} /><path d="M-14 16 q 2 12 12 14" stroke="#fff" strokeWidth={5} fill="none" strokeLinecap="round" /></g>;
+
+// ---------------------------------------------------------------------------
+// Chat & Umzug (Dilemma „Die Nachricht“, 30.12.2026)
+// ---------------------------------------------------------------------------
+export type ChatBlase = { text: string; ich?: boolean; k?: number; farbe?: string };
+/** Großes Handy mit Chatverlauf, Mitte (0,0), 460×900. Zeilen mit | trennen (höchstens 13 Zeichen), k = Aufpoppen 0..1, Kinder liegen über dem Display. */
+export const ChatGross: React.FC<{ name: string; blasen: ChatBlase[]; an?: number; children?: React.ReactNode }> = ({ name, blasen, an = 1, children }) => {
+  let y = -255;
+  return (
+    <g fontFamily={HEAD} fontWeight={900}>
+      <rect x={-230} y={-450} width={460} height={900} rx={64} fill="#2b2f3a" {...st} strokeWidth={10} />
+      <rect x={-204} y={-424} width={408} height={848} rx={44} fill="#e9e2f7" />
+      <path d="M-204 -290 L -204 -380 Q -204 -424 -160 -424 L 160 -424 Q 204 -424 204 -380 L 204 -290 Z" fill="#8e6cc7" /><circle cx={-140} cy={-345} r={36} fill="#ffd23f" {...st} strokeWidth={5} /><text x={-140} y={-329} textAnchor="middle" fontSize={44} fill={INK}>{name[0]}</text>
+      <text x={-86} y={-326} fontSize={52} fill="#fff">{name}</text>
+      {blasen.map(({ text, ich, k = 1, farbe }, i) => {
+        const z = text.split("|"), b = Math.min(384, Math.max(...z.map((q) => q.length)) * 26 + 48), h = z.length * 52 + 40, oben = y;
+        y += h + 26;
+        return k <= 0 ? null : <g key={i} transform={`translate(${ich ? 192 : -192} ${oben}) scale(${k})`}>
+          <rect x={ich ? -b : 0} width={b} height={h} rx={30} fill={farbe ?? (ich ? "#9be8b8" : "#fff")} {...st} strokeWidth={6} />
+          {z.map((q, j) => <text key={j} x={(ich ? -b : 0) + b / 2} y={62 + j * 52} textAnchor="middle" fontSize={44} fill={INK}>{q}</text>)}</g>;
+      })}
+      <rect x={-204} y={-424} width={408} height={848} rx={44} fill="#0b1030" opacity={0.9 * (1 - an)} />
+      {children}
+    </g>
+  );
+};
+
+/** Leergeräumte Wohnung (ganzes Bild): kahle Wand mit hellen Flecken, wo Bilder und Sofa waren, nackte Glühbirne. */
+export const LeereWohnung: React.FC = () => (
+  <g>
+    <rect x={-200} y={-200} width={1480} height={BODEN + 180} fill="#cdd3dd" /><rect x={-200} y={BODEN - 20} width={1480} height={860} fill="#a08a74" /><path d={`M-200 ${BODEN - 20} L 1280 ${BODEN - 20}`} stroke={INK} strokeWidth={8} />
+    <Fenster x={90} y={330} w={270} h={330} />
+    <rect x={120} y={900} width={840} height={290} rx={20} fill="#dfe4ec" />
+    <path d="M540 -200 L 540 210" stroke={INK} strokeWidth={7} /><circle cx={540} cy={250} r={44} fill="#fff4c2" {...st} />
+  </g>
+);
+
+/** Umzugskarton, Boden (0,0). */
+export const Karton: React.FC<{ s?: number; text?: string }> = ({ s = 1, text = "" }) => (
+  <g transform={`scale(${s})`}><rect x={-120} y={-170} width={240} height={170} rx={6} fill="#c9925a" {...st} /><path d="M-120 -170 L -165 -215 M 120 -170 L 165 -215" stroke={INK} strokeWidth={20} strokeLinecap="round" /><path d="M-120 -170 L -165 -215 M 120 -170 L 165 -215" stroke="#b07a44" strokeWidth={10} strokeLinecap="round" />
+    <text y={-68} textAnchor="middle" fontSize={50} fontWeight={900} fill={INK} fontFamily={HEAD}>{text}</text></g>
+);

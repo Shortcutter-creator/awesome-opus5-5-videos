@@ -1,0 +1,18 @@
+# Die Nachricht · Dilemma A oder B · Marken am Zeilenanfang: [spannung] [flüstern] [rufen] [freude] · [pause s] = gewollte Stille
+[spannung] Dein bester Freund schreibt heimlich über dich.
+[flüstern] Er ist kurz im Bad. Und sein Handy leuchtet auf.
+[spannung] Da steht: Sag ihm bloß nichts davon!
+[spannung] In zehn Sekunden ist er zurück. Du hast genau zwei Wege.
+[spannung] Weg A! Du liest heimlich weiter. Er zieht weg. Ans andere Ende der Welt. Schon in drei Wochen!
+[flüstern] Da knarrt die Tür. Er steht direkt hinter dir.
+[rufen] Du liest meine Nachrichten?
+[spannung] Jetzt kennst du die Wahrheit. Aber er vertraut dir nicht mehr. [pause 0.4]
+[spannung] Weg B! Du drehst das Handy einfach um.
+[freude] Ihr lacht den ganzen Abend, so wie immer!
+[spannung] Drei Wochen später klingelst du bei ihm. Die Wohnung ist leer.
+[flüstern] An der Wand klebt nur ein Zettel. Ich konnte es dir nicht sagen. [pause 0.4]
+[spannung] Und jetzt kommt der Haken.
+[flüstern] Ganz unten in der Nachricht stand noch ein Satz. Wenn er mich bittet, dann bleibe ich! [pause 0.6]
+[spannung] Du hörst schon seine Schritte. A oder B?
+Schreib deinen Buchstaben in die Kommentare!
+[freude] Folg mir für mehr knifflige Entscheidungen!
