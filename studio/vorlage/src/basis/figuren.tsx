@@ -5,7 +5,7 @@ import React from "react";
 import { C, HEAD } from "./lib";
 
 type Pt = { x: number; y: number };
-export type Gefuehl = "neutral" | "froh" | "lachen" | "traurig" | "schock" | "zweifel" | "wuetend" | "verliebt" | "muede" | "stolz";
+export type Gefuehl = "neutral" | "froh" | "lachen" | "traurig" | "schock" | "zweifel" | "wuetend" | "verliebt" | "muede" | "stolz" | "zu";
 export type Pose = "stehen" | "gehen" | "zeigen" | "jubeln" | "denken" | "schulter" | "schock" | "halten" | "winken" | "sitzen" | "handy" | "huefte";
 export type Frisur = "kurz" | "lang" | "zopf" | "locken" | "glatze" | "dutt" | "seite";
 export type Look = {
@@ -23,6 +23,7 @@ export const BESETZUNG: Record<string, Look> = {
   chef: { haut: "#d7a17c", haare: "#2a2a2a", frisur: "glatze", oberteil: "#3a4a6b", hose: "#22283a", schuhe: "#1b1b1b", brille: true, bart: true },
   verkaeuferin: { haut: "#f5cfae", haare: "#e0a63a", frisur: "lang", oberteil: "#ff8a3d", hose: "#2b3040", schuhe: "#1b1b1b", muster: "streifen" },
   hausmeister: { haut: "#e8b896", haare: "#8a8580", frisur: "kurz", oberteil: "#5f7d95", hose: "#3a4250", schuhe: "#3a2a20", bart: true },
+  darwin: { haut: "#efc8a8", haare: "#ebe6da", frisur: "glatze", oberteil: "#6b4a32", hose: "#3a3330", schuhe: "#1b1b1b", bart: true },
   schatten: { haut: "#11131c", haare: "#0b0c12", frisur: "kurz", oberteil: "#0e1018", hose: "#0b0c12", schuhe: "#0b0c12" },
 };
 
@@ -55,10 +56,11 @@ export type FigurProps = {
   gefuehl?: Gefuehl; spricht?: boolean; blick?: number; richtung?: 1 | -1;
   haelt?: React.ReactNode;                           // Gegenstand in der vorderen Hand (Mittelpunkt = Hand), in Figur-Größe gezeichnet
   tempo?: number;                                    // Schrittfrequenz für pose="gehen"
+  duck?: number;                                     // 0..1 zieht den Kopf zwischen die Schultern (Schreck)
 };
 
 /** Eine Person. Blinzelt und atmet von selbst; bei spricht=true bewegt sich der Mund. */
-export const Figur: React.FC<FigurProps> = ({ x, y, s = 1, t, look = "du", pose = "stehen", vonPose, k = 1, gefuehl = "neutral", spricht = false, blick = 0, richtung = 1, haelt, tempo = 1.8 }) => {
+export const Figur: React.FC<FigurProps> = ({ x, y, s = 1, t, look = "du", pose = "stehen", vonPose, k = 1, gefuehl = "neutral", spricht = false, blick = 0, richtung = 1, haelt, tempo = 1.8, duck = 0 }) => {
   const L = typeof look === "string" ? BESETZUNG[look] : look;
   let g = vonPose ? misch(POSEN[vonPose], POSEN[pose], Math.max(0, Math.min(1, k))) : POSEN[pose];
   const atem = Math.sin(t * 2.4) * 3;
@@ -76,7 +78,7 @@ export const Figur: React.FC<FigurProps> = ({ x, y, s = 1, t, look = "du", pose 
   const schulterY = huefte.y - RUMPF + atem;
   const neig = rad(g.neig);
   const hals: Pt = { x: Math.sin(neig) * RUMPF, y: schulterY };
-  const kopf: Pt = { x: hals.x + Math.sin(rad(g.kopf)) * 20, y: hals.y - KR * 0.92 };
+  const kopf: Pt = { x: hals.x + Math.sin(rad(g.kopf)) * 20, y: hals.y - KR * 0.92 + 52 * duck };
 
   const glied = (start: Pt, w1: number, w2: number, l1: number, l2: number, seite: number) => {
     const a1 = rad(w1) * seite, a2 = rad(w2) * seite;
@@ -111,6 +113,8 @@ export const Figur: React.FC<FigurProps> = ({ x, y, s = 1, t, look = "du", pose 
   const augeY = kopf.y + 4, bx = blick * 9;
   const augen = gefuehl === "lachen" || gefuehl === "stolz"
     ? [-1, 1].map((sd) => <path key={sd} d={`M${kopf.x + sd * 40 - 16} ${augeY + 4} Q ${kopf.x + sd * 40} ${augeY - 14} ${kopf.x + sd * 40 + 16} ${augeY + 4}`} stroke={C.ink} strokeWidth={8} fill="none" />)
+    : gefuehl === "zu"
+      ? [-1, 1].map((sd) => <path key={sd} d={`M${kopf.x + sd * 58} ${augeY - 16} L ${kopf.x + sd * 24} ${augeY + 2} L ${kopf.x + sd * 58} ${augeY + 20}`} stroke={C.ink} strokeWidth={9} fill="none" />)
     : gefuehl === "verliebt"
       ? [-1, 1].map((sd) => <path key={sd} d={herz(kopf.x + sd * 40, augeY, 17)} fill={C.accent} stroke={C.ink} strokeWidth={4} />)
       : [-1, 1].map((sd) => {
@@ -123,7 +127,7 @@ export const Figur: React.FC<FigurProps> = ({ x, y, s = 1, t, look = "du", pose 
           </g>
         );
       });
-  const brauen: Record<Gefuehl, [number, number]> = { neutral: [0, -34], froh: [-6, -38], lachen: [-6, -40], traurig: [-16, -32], schock: [-4, -48], zweifel: [12, -34], wuetend: [20, -30], verliebt: [-6, -40], muede: [6, -30], stolz: [-10, -36] };
+  const brauen: Record<Gefuehl, [number, number]> = { neutral: [0, -34], froh: [-6, -38], lachen: [-6, -40], traurig: [-16, -32], schock: [-4, -48], zweifel: [12, -34], wuetend: [20, -30], verliebt: [-6, -40], muede: [6, -30], stolz: [-10, -36], zu: [18, -34] };
   const [bw, by] = brauen[gefuehl];
   const brauenEl = [-1, 1].map((sd) => {
     const w = gefuehl === "zweifel" ? (sd < 0 ? -14 : 14) : bw * sd * -1;
@@ -141,6 +145,7 @@ export const Figur: React.FC<FigurProps> = ({ x, y, s = 1, t, look = "du", pose 
       case "schock": return <ellipse cx={mx} cy={my + 6} rx={18} ry={26} fill="#7a1f2b" stroke={C.ink} strokeWidth={6} />;
       case "zweifel": return <path d={`M${mx - 24} ${my + 4} L ${mx + 24} ${my - 6}`} stroke={C.ink} strokeWidth={7} />;
       case "wuetend": return <path d={`M${mx - 26} ${my + 8} Q ${mx} ${my - 4} ${mx + 26} ${my + 8}`} stroke={C.ink} strokeWidth={8} fill="none" />;
+      case "zu": return <path d={`M${mx - 32} ${my + 4} L ${mx - 16} ${my - 8} L ${mx} ${my + 4} L ${mx + 16} ${my - 8} L ${mx + 32} ${my + 4}`} stroke={C.ink} strokeWidth={7} fill="none" />;
       case "muede": return <ellipse cx={mx} cy={my + 2} rx={12} ry={8} fill="#7a1f2b" stroke={C.ink} strokeWidth={5} />;
       default: return <path d={`M${mx - 20} ${my} Q ${mx} ${my + 8} ${mx + 20} ${my}`} stroke={C.ink} strokeWidth={7} fill="none" />;
     }

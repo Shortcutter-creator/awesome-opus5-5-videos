@@ -1078,3 +1078,113 @@ export const Haltestelle: React.FC<{ zeilen: string[] }> = ({ zeilen }) => (
 export const Zielscheibe: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}>{[[200, "#fff"], [150, "#e5342b"], [100, "#fff"], [50, "#e5342b"]].map(([r, f]) => <circle key={r} r={r as number} fill={f as string} {...st} strokeWidth={8} />)}</g>;
 /** Dartpfeil, Spitze (0,0), zeigt nach rechts oben. */
 export const Pfeil: React.FC<{ farbe?: string }> = ({ farbe = "#00a6d6" }) => <g transform="rotate(-30)"><path d="M0 0 L -130 0" stroke={INK} strokeWidth={12} strokeLinecap="round" /><path d="M-90 0 L -130 -34 L -190 -34 L -160 0 L -190 34 L -130 34 Z" fill={farbe} {...st} strokeWidth={6} /></g>;
+
+// ---------------------------------------------------------------------------
+// Silvester & Schreckreflex (31.12.2026)
+// ---------------------------------------------------------------------------
+/** Eine Feuerwerksblüte ab Sekunde `a` (einmalig, verglüht nach 1,6 s). */
+export const Feuerwerk: React.FC<{ t: number; a: number; x: number; y: number; farbe?: string; r?: number }> = ({ t, a, x, y, farbe = "#ffd23f", r = 190 }) => {
+  if (t < a || t > a + 1.6) return null;
+  const k = ease(t, a, a + 0.7), aus = 1 - ease(t, a + 0.7, a + 1.6);
+  return (
+    <g transform={`translate(${x} ${y + 40 * (1 - aus)})`} opacity={aus} strokeLinecap="round">
+      {Array.from({ length: 14 }, (_, i) => { const w = (i / 14) * Math.PI * 2, R = r * k * (i % 2 ? 1 : 0.68); return <g key={i}><path d={`M${Math.cos(w) * R * 0.45} ${Math.sin(w) * R * 0.45} L ${Math.cos(w) * R} ${Math.sin(w) * R}`} stroke={i % 2 ? farbe : "#fff4c2"} strokeWidth={13} /><circle cx={Math.cos(w) * R} cy={Math.sin(w) * R} r={11} fill="#fff" /></g>; })}
+    </g>
+  );
+};
+/** Silvesternacht als ganzes Bild: Himmel, Skyline mit Fenstern, Schnee auf der Straße. */
+export const Silvester: React.FC = () => (
+  <g>
+    <rect x={-200} y={-200} width={1480} height={2320} fill="#1d2350" />
+    {Array.from({ length: 34 }, (_, i) => <circle key={i} cx={(i * 263) % 1080} cy={(i * 137) % 640 + 20} r={i % 3 ? 3 : 5} fill="#fff" opacity={0.7} />)}
+    {[[-60, 780, 230], [170, 660, 210], [380, 850, 190], [570, 710, 230], [800, 800, 180], [980, 640, 220]].map(([x, y, w], i) => (
+      <g key={x}><rect x={x} y={y} width={w} height={BODEN - y} fill={i % 2 ? "#39407c" : "#2d3368"} {...st} /><path d={`M${x} ${y} L ${x + w} ${y}`} stroke="#fff" strokeWidth={18} strokeLinecap="round" />
+        {[0, 1, 2].map((z) => [0, 1].map((c) => <rect key={`${z}${c}`} x={x + 34 + c * (w / 2 - 6)} y={y + 60 + z * 130} width={52} height={70} rx={6} fill={(i + z + c) % 3 ? "#ffd98a" : "#20264f"} {...st} strokeWidth={5} />))}</g>))}
+    <rect x={-200} y={BODEN - 110} width={1480} height={1000} fill="#dfe8fb" /><path d={`M-200 ${BODEN - 110} L 1280 ${BODEN - 110}`} stroke={INK} strokeWidth={8} />
+  </g>
+);
+/** Riesiger Comic-Böller, Fußpunkt (0,0), rund 300×560. `lunte` 1 = lang … 0 = abgebrannt, `brennt` zeigt den Funken, `gesicht` macht ihn frech. */
+export const Boeller: React.FC<{ t: number; s?: number; lunte?: number; brennt?: boolean; gesicht?: boolean }> = ({ t, s = 1, lunte = 1, brennt = true, gesicht }) => {
+  const L = Math.max(0.02, lunte), P = (k: number) => [130 * k + 34 * Math.sin(k * 5), -560 - 190 * Math.sin(k * 1.75)];
+  const [fx, fy] = P(L);
+  return (
+    <g transform={`scale(${s})`}>
+      <path d={`M0 -560 ${Array.from({ length: 12 }, (_, i) => { const [a, b] = P((L * (i + 1)) / 12); return `L ${a} ${b}`; }).join(" ")}`} stroke={INK} strokeWidth={26} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <path d={`M0 -560 ${Array.from({ length: 12 }, (_, i) => { const [a, b] = P((L * (i + 1)) / 12); return `L ${a} ${b}`; }).join(" ")}`} stroke="#d8c39a" strokeWidth={13} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M-150 -520 L -150 -30 Q 0 40 150 -30 L 150 -520 Z" fill="#e5342b" {...st} strokeWidth={10} />
+      <path d="M-150 -430 Q 0 -365 150 -430 L 150 -350 Q 0 -285 -150 -350 Z M-150 -150 Q 0 -85 150 -150 L 150 -70 Q 0 -5 -150 -70 Z" fill="#ffd23f" {...st} strokeWidth={7} />
+      <ellipse cy={-520} rx={150} ry={46} fill="#b8241d" {...st} strokeWidth={10} />
+      <path d="M-112 -470 L -112 -80" stroke="#fff" strokeWidth={18} strokeLinecap="round" opacity={0.45} />
+      {gesicht ? <g><circle cx={-50} cy={-245} r={30} fill="#fff" {...st} /><circle cx={50} cy={-245} r={30} fill="#fff" {...st} /><circle cx={-42} cy={-240} r={12} fill={INK} /><circle cx={42} cy={-240} r={12} fill={INK} /><path d="M-92 -300 L -26 -276 M 92 -300 L 26 -276" stroke={INK} strokeWidth={14} strokeLinecap="round" /><path d="M-48 -190 Q 0 -150 48 -190" stroke={INK} strokeWidth={12} fill="none" strokeLinecap="round" /></g> : null}
+      {brennt ? <g transform={`translate(${fx} ${fy}) rotate(${Math.floor(t * 15) * 47})`}>{Array.from({ length: 9 }, (_, i) => <path key={i} d={`M0 0 L 0 ${-46 - (i % 3) * 24}`} transform={`rotate(${i * 40})`} stroke={i % 2 ? "#ff8a3d" : "#ffd23f"} strokeWidth={13} strokeLinecap="round" />)}<circle r={24} fill="#fff" /></g> : null}
+    </g>
+  );
+};
+/** Comic-Explosion um (0,0), Radius ≈ 330 bei s=1. */
+export const Knall: React.FC<{ s?: number; text?: string }> = ({ s = 1, text = "PENG!" }) => {
+  const stern = (R: number, r: number, n: number, d: number) => Array.from({ length: n * 2 }, (_, i) => { const w = (i / (n * 2)) * Math.PI * 2 + d, q = i % 2 ? r : R * (0.88 + 0.12 * Math.cos(i * 2.3)); return `${i ? "L" : "M"}${(Math.cos(w) * q).toFixed(1)} ${(Math.sin(w) * q).toFixed(1)}`; }).join(" ") + "Z";
+  return (
+    <g transform={`scale(${s})`}><path d={stern(360, 235, 13, 0)} fill="#ff8a3d" {...st} strokeWidth={12} /><path d={stern(275, 185, 12, 0.2)} fill="#ffd23f" {...st} strokeWidth={8} />
+      <text y={42} textAnchor="middle" fontSize={122} fontWeight={900} fontFamily={HEAD} fill="#fff" stroke={INK} strokeWidth={22} paintOrder="stroke" strokeLinejoin="round" transform="rotate(-7)">{text}</text></g>
+  );
+};
+/** Puffotter hinter Glas. Terrarium 470×560, Fußpunkt (0,0); Glasscheibe auf der linken Seite. `stoss` 0..1 schnellt den Kopf an die Scheibe, `glas` lässt sie aufleuchten. */
+export const Terrarium: React.FC<{ stoss?: number; glas?: number; t?: number }> = ({ stoss = 0, glas = 0, t = 0 }) => {
+  const kx = 40 - 205 * stoss, ky = -330 - 20 * stoss + Math.sin(t * 2.4) * 8 * (1 - stoss);
+  return (
+    <g>
+      <rect x={-260} y={-150} width={520} height={150} fill="#7a5c3a" {...st} strokeWidth={9} /><rect x={-235} y={-640} width={470} height={490} fill="#d9ecc8" {...st} strokeWidth={9} />
+      <path d="M-230 -155 L -230 -205 Q -100 -240 20 -205 T 230 -215 L 230 -155 Z" fill="#e8c98a" {...st} strokeWidth={6} /><path d="M170 -210 Q 150 -400 210 -480 M 172 -300 Q 120 -360 110 -420" stroke="#2e9e66" strokeWidth={18} fill="none" strokeLinecap="round" />
+      {[[INK, 82], ["#b98a4e", 64]].map(([f, b]) => <path key={f} d={`M-60 -190 Q 190 -150 190 -225 Q 180 -285 20 -250 Q -70 -225 60 -270 Q 150 -300 ${kx + 90} ${ky + 20} L ${kx + 20} ${ky}`} stroke={f as string} strokeWidth={b as number} fill="none" strokeLinecap="round" strokeLinejoin="round" />)}
+      {[[-40, -190], [40, -178], [120, -182], [178, -220], [110, -262]].map(([x, y]) => <path key={x} d={`M${x - 16} ${y + 16} L ${x} ${y - 20} L ${x + 18} ${y + 16}`} stroke="#5a3b22" strokeWidth={10} fill="none" strokeLinecap="round" />)}
+      <g transform={`translate(${kx} ${ky})`}>
+        {stoss > 0.4 ? <><path d="M30 -46 Q -70 -96 -82 -58 L -10 0 L -72 62 Q -40 88 34 44 Z" fill="#c4344a" {...st} strokeWidth={8} /><path d="M-66 -66 l 6 44 l 16 -34 M -56 62 l 2 -36 l 18 24" fill="#fff" {...st} strokeWidth={5} /></> : <><path d="M-60 6 l -46 6 m 0 0 l -22 -14 m 22 14 l -20 16" stroke="#e5342b" strokeWidth={8} fill="none" strokeLinecap="round" opacity={Math.sin(t * 6) > 0 ? 1 : 0} /><path d="M44 -44 Q -50 -52 -70 0 Q -50 50 44 42 Q 70 0 44 -44 Z" fill="#b98a4e" {...st} strokeWidth={8} /></>}
+        <circle cx={6} cy={-26} r={15} fill="#ffd23f" {...st} strokeWidth={5} /><path d="M4 -36 L 4 -16" stroke={INK} strokeWidth={6} />
+      </g>
+      <rect x={-252} y={-650} width={30} height={500} rx={6} fill="#9fe3ff" opacity={0.75} {...st} strokeWidth={6} />{glas > 0 ? <rect x={-262} y={-660} width={50} height={520} rx={12} fill="none" stroke="#00c2ff" strokeWidth={14} opacity={glas} /> : null}
+      <rect x={-262} y={-690} width={524} height={56} rx={10} fill="#5a3b22" {...st} strokeWidth={9} />
+    </g>
+  );
+};
+/** Kopf im Schnitt, Blick nach rechts, Mitte (0,0), rund 640×680. `kurz` 0..1 = Weg Ohr → Hirnstamm, `lang` 0..1 = Weg Ohr → Großhirn, `alarm` lässt den Stamm leuchten. */
+export const KopfSchnitt: React.FC<{ kurz?: number; lang?: number; alarm?: number }> = ({ kurz = 0, lang = 0, alarm = 0 }) => (
+  <g strokeLinecap="round" strokeLinejoin="round">
+    <path d="M-150 360 L -160 215 Q -300 150 -310 -40 Q -310 -330 -20 -340 Q 240 -335 255 -110 L 252 -70 L 322 40 L 262 62 L 266 112 L 240 132 L 246 172 Q 232 232 140 222 L 96 226 L 110 360 Z" fill="#f2c29b" {...st} strokeWidth={12} />
+    <path d="M-235 -60 Q -290 -150 -205 -215 Q -160 -300 -60 -280 Q 40 -320 110 -250 Q 200 -220 185 -130 Q 200 -50 110 -40 Q 40 -5 -40 -30 Q -150 20 -235 -60 Z" fill="#f2a5b8" {...st} strokeWidth={9} />
+    <path d="M-170 -180 Q -110 -200 -90 -140 M -30 -240 Q -20 -180 -60 -150 M 60 -230 Q 30 -170 90 -140 M 140 -160 Q 100 -110 60 -100 M -150 -90 Q -90 -110 -60 -70" stroke={INK} strokeWidth={7} fill="none" opacity={0.6} />
+    {alarm > 0 ? <circle cx={-62} cy={100} r={150} fill="#ff3b30" opacity={0.35 * alarm} /> : null}
+    <path d="M-104 -22 Q -60 -40 -14 -22 L -22 70 Q -6 110 -34 130 L -40 345 L -96 345 L -96 130 Q -128 104 -100 70 Z" fill={alarm > 0.5 ? "#ff3b30" : "#ffd23f"} {...st} strokeWidth={9} />
+    <path d="M160 50 Q 210 -10 90 -170" pathLength={1} stroke="#6a6150" strokeWidth={14} strokeDasharray="0.06 0.05" fill="none" opacity={lang > 0 ? 1 : 0} strokeDashoffset={-lang} />
+    <path d="M150 62 Q 60 20 -44 88" pathLength={1} stroke={INK} strokeWidth={36} strokeDasharray={1} strokeDashoffset={1 - kurz} fill="none" opacity={kurz > 0 ? 1 : 0} /><path d="M150 62 Q 60 20 -44 88" pathLength={1} stroke="#ff3d7f" strokeWidth={20} strokeDasharray={1} strokeDashoffset={1 - kurz} fill="none" opacity={kurz > 0 ? 1 : 0} />
+    <path d="M118 96 Q 88 30 132 14 Q 184 4 180 58 Q 176 86 156 98 Q 146 128 126 118 Z" fill="#e8ad82" {...st} strokeWidth={9} /><path d="M134 40 Q 160 34 156 62" stroke={INK} strokeWidth={7} fill="none" />
+  </g>
+);
+/** Riesiges Gesicht von „du“ als ganzes Bild. `zu` 0..1 schließt die Lider, `blick` −1..1, `funke` spiegelt eine Flamme im Auge. */
+export const AugenGross: React.FC<{ zu?: number; blick?: number; funke?: boolean; t?: number }> = ({ zu = 0, blick = 0, funke, t = 0 }) => (
+  <g>
+    <rect x={-200} y={-200} width={1480} height={2320} fill="#f2c29b" /><path d="M-200 -200 L 1280 -200 L 1280 420 Q 900 220 560 330 Q 260 420 -200 330 Z" fill="#3b2a20" {...st} strokeWidth={12} />
+    <path d="M540 900 Q 610 1080 530 1110 Q 480 1116 462 1090" stroke={INK} strokeWidth={14} fill="none" strokeLinecap="round" /><ellipse cx={150} cy={1120} rx={110} ry={56} fill="#ff3d7f" opacity={0.3} /><ellipse cx={930} cy={1120} rx={110} ry={56} fill="#ff3d7f" opacity={0.3} />
+    {[285, 795].map((x, i) => (
+      <g key={x} transform={`translate(${x} 800)`}>
+        <path d={i ? "M-170 -330 Q 10 -390 180 -320" : "M-180 -320 Q -10 -390 170 -330"} transform={`translate(0 ${90 * zu})`} stroke={INK} strokeWidth={46} fill="none" strokeLinecap="round" />
+        <clipPath id={`auge${i}`}><ellipse rx={205} ry={225} /></clipPath>
+        <g clipPath={`url(#auge${i})`}><rect x={-220} y={-240} width={440} height={480} fill="#fff" /><circle cx={blick * 60} cy={10} r={98} fill="#6b4a32" {...st} strokeWidth={10} /><circle cx={blick * 60} cy={10} r={52} fill={INK} />
+          {funke ? <path d={`M${blick * 60} 44 Q -38 6 0 ${-44 - 8 * Math.sin(t * 17)} Q 38 6 ${blick * 60} 44 Z`} fill="#ff8a3d" /> : null}<circle cx={blick * 60 - 36} cy={-34} r={24} fill="#fff" />
+          <rect x={-220} y={-240} width={440} height={12 + 262 * zu} fill="#e8ad82" /><rect x={-220} y={240 - 206 * zu} width={440} height={240} fill="#e8ad82" /></g>
+        <ellipse rx={205} ry={225} fill="none" {...st} strokeWidth={14} />{zu > 0.8 ? <path d="M-196 30 Q 0 96 196 30" stroke={INK} strokeWidth={18} fill="none" strokeLinecap="round" /> : null}
+      </g>))}
+  </g>
+);
+/** Zitternder Angsthase, Fußpunkt (0,0), rund 420 hoch. */
+export const Hase: React.FC<{ t: number; s?: number }> = ({ t, s = 1 }) => (
+  <g transform={`translate(${Math.sin(t * 38) * 5} 0) scale(${s})`}>
+    {[-1, 1].map((k) => <g key={k} transform={`translate(${k * 44} -330) rotate(${k * 12})`}><ellipse cy={-80} rx={34} ry={110} fill="#f1ede4" {...st} strokeWidth={8} /><ellipse cy={-72} rx={15} ry={76} fill="#ffb3c7" /></g>)}
+    <ellipse cy={-110} rx={120} ry={115} fill="#f1ede4" {...st} strokeWidth={8} /><circle cy={-275} r={112} fill="#f1ede4" {...st} strokeWidth={8} />
+    {[-1, 1].map((k) => <g key={k}><circle cx={k * 42} cy={-292} r={33} fill="#fff" {...st} strokeWidth={6} /><circle cx={k * 42} cy={-288} r={11} fill={INK} /><ellipse cx={k * 58} cy={-14} rx={52} ry={22} fill="#fff" {...st} /><ellipse cx={k * 44} cy={-170} rx={24} ry={34} fill="#fff" {...st} strokeWidth={6} /></g>)}
+    <path d="M-12 -248 L 12 -248 L 0 -234 Z" fill="#ff3d7f" {...st} strokeWidth={5} /><path d="M-30 -206 l 12 -12 l 12 12 l 12 -12 l 12 12 l 12 -12" stroke={INK} strokeWidth={6} fill="none" />
+  </g>
+);
+/** Schutzschild um (0,0), rund 300×360. */
+export const Schutzschild: React.FC<{ s?: number; farbe?: string }> = ({ s = 1, farbe = "#00a6d6" }) => (
+  <g transform={`scale(${s})`}><path d="M0 -180 Q 80 -130 150 -140 Q 160 80 0 180 Q -160 80 -150 -140 Q -80 -130 0 -180 Z" fill={farbe} {...st} strokeWidth={12} /><path d="M0 -140 Q 60 -104 114 -106 Q 116 60 0 136 Z" fill="#fff" opacity={0.25} /><path d="M-62 0 L -16 48 L 70 -56" stroke="#fff" strokeWidth={34} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>
+);
