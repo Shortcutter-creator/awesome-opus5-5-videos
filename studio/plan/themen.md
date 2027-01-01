@@ -53,7 +53,7 @@ Formate:
 | 22 | | falle | Preise auf ,99: Linksziffer-Effekt (Thomas & Morwitz 2005) | „4,99 € fühlt sich nach 4 an. Ist es aber nicht.“ | offen |
 | 23 | Mi 30.12. A | kopf | Warum Neujahrsvorsätze scheitern und was hilft (Wenn-dann-Pläne, Gollwitzer) | „Dein Vorsatz scheitert nicht an dir. Er scheitert an einem Satz.“ | gepostet 30.12.2026 Slot A (eingeplant 18:00) |
 | 24 | Do 31.12. A | warum | Silvester: Warum man beim Böller zuckt, obwohl man es weiß (Schreckreflex) | „Du weißt, dass es knallt. Und du zuckst trotzdem.“ | gepostet 31.12.2026 Slot A (eingeplant 18:00) |
-| 25 | Fr 01.01. A | kopf | Fresh-Start-Effekt: Warum der 1. Januar wirklich hilft (Dai, Milkman & Riis 2014) | „Heute ist der beste Tag im Jahr, um etwas zu ändern.“ | offen |
+| 25 | Fr 01.01. A | kopf | Fresh-Start-Effekt: Warum der 1. Januar wirklich hilft (Dai, Milkman & Riis 2014) | „Heute ist der beste Tag im Jahr, um etwas zu ändern.“ | in Arbeit 01.01.2027 Slot A |
 | 26 | | raetsel | Geburtstagsparadoxon (23 Personen, 50 %) | „In deiner Schulklasse hatten zwei am selben Tag Geburtstag. Kein Zufall.“ | gepostet 26.12.2026 Slot A (eingeplant 18:00) |
 | 27 | | falle | Fitnessstudio-Verträge: Wir überschätzen, wie oft wir hingehen (DellaVigna & Malmendier 2006) | „Du zahlst fürs Fitnessstudio wie jemand, der nie hingeht.“ | offen |
 | 28 | | kopf | Zeigarnik-Effekt: Warum Unfertiges im Kopf bleibt | „Diesen Satz wirst du heute nicht vergessen. Weil er nicht fertig“ | offen |
