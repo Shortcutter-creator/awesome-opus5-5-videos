@@ -23,6 +23,7 @@ export const BESETZUNG: Record<string, Look> = {
   chef: { haut: "#d7a17c", haare: "#2a2a2a", frisur: "glatze", oberteil: "#3a4a6b", hose: "#22283a", schuhe: "#1b1b1b", brille: true, bart: true },
   verkaeuferin: { haut: "#f5cfae", haare: "#e0a63a", frisur: "lang", oberteil: "#ff8a3d", hose: "#2b3040", schuhe: "#1b1b1b", muster: "streifen" },
   hausmeister: { haut: "#e8b896", haare: "#8a8580", frisur: "kurz", oberteil: "#5f7d95", hose: "#3a4250", schuhe: "#3a2a20", bart: true },
+  altesich: { haut: "#d8c3b0", haare: "#57504c", frisur: "kurz", oberteil: "#9296a3", hose: "#6c6f7b", schuhe: "#45464e", bart: true },
   darwin: { haut: "#efc8a8", haare: "#ebe6da", frisur: "glatze", oberteil: "#6b4a32", hose: "#3a3330", schuhe: "#1b1b1b", bart: true },
   schatten: { haut: "#11131c", haare: "#0b0c12", frisur: "kurz", oberteil: "#0e1018", hose: "#0b0c12", schuhe: "#0b0c12" },
 };

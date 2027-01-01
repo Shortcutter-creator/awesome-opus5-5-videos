@@ -1188,3 +1188,57 @@ export const Hase: React.FC<{ t: number; s?: number }> = ({ t, s = 1 }) => (
 export const Schutzschild: React.FC<{ s?: number; farbe?: string }> = ({ s = 1, farbe = "#00a6d6" }) => (
   <g transform={`scale(${s})`}><path d="M0 -180 Q 80 -130 150 -140 Q 160 80 0 180 Q -160 80 -150 -140 Q -80 -130 0 -180 Z" fill={farbe} {...st} strokeWidth={12} /><path d="M0 -140 Q 60 -104 114 -106 Q 116 60 0 136 Z" fill="#fff" opacity={0.25} /><path d="M-62 0 L -16 48 L 70 -56" stroke="#fff" strokeWidth={34} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>
 );
+
+// ---------------------------------------------------------------------------
+// Neustart & Fitnessstudio (01.01.2027)
+// ---------------------------------------------------------------------------
+/** Großes aufgeschlagenes Buch, Mitte (0,0), 920×640. `links`/`rechts` = Kapitelüberschrift (Zeilen mit |), `blatt` 0..1 blättert eine Seite von rechts nach links, Kinder liegen auf den Seiten. */
+export const BuchGross: React.FC<{ s?: number; links?: string; rechts?: string; blatt?: number; children?: React.ReactNode }> = ({ s = 1, links = "", rechts = "", blatt = 0, children }) => {
+  const kopf = (txt: string, x: number) => txt.split("|").map((z, i) => <text key={i} x={x} y={-215 + i * 92} textAnchor="middle" fontSize={i ? 104 : 58} fontWeight={900} fontFamily={HEAD} fill={i ? INK : "#8a8fa0"}>{z}</text>);
+  const b = Math.cos(Math.PI * blatt) * 440;
+  return (
+    <g transform={`scale(${s})`}>
+      <rect x={-476} y={-312} width={952} height={650} rx={26} fill="#8e3b5e" {...st} strokeWidth={11} />
+      <path d="M0 -290 Q -220 -340 -446 -296 L -446 306 Q -220 262 0 312 Z" fill="#fffaf0" {...st} /><path d="M0 -290 Q 220 -340 446 -296 L 446 306 Q 220 262 0 312 Z" fill="#fffdf6" {...st} />
+      {[0, 1, 2, 3].map((i) => <g key={i} stroke="#d9d3c4" strokeWidth={8} strokeLinecap="round"><path d={`M-396 ${30 + i * 62} L -60 ${30 + i * 62}`} /><path d={`M60 ${30 + i * 62} L 396 ${30 + i * 62}`} /></g>)}
+      {kopf(links, -224)}{kopf(rechts, 224)}
+      {children}
+      {blatt > 0 && blatt < 1 && <path d={`M0 -290 Q ${b / 2} ${-340 - 60 * Math.sin(Math.PI * blatt)} ${b} ${-296 - 90 * Math.sin(Math.PI * blatt)} L ${b} ${306 - 90 * Math.sin(Math.PI * blatt)} Q ${b / 2} ${262 - 60 * Math.sin(Math.PI * blatt)} 0 312 Z`} fill="#f3ead6" {...st} />}
+    </g>
+  );
+};
+/** Fitnessstudio als ganzes Bild: Spiegelwand, Fenster, Hantelregal, Gummiboden. */
+export const Gym: React.FC = () => (
+  <g>
+    <rect x={-200} y={-200} width={1480} height={1500} fill="#ffd9a0" /><rect x={-200} y={-200} width={1480} height={480} fill="#ff9f5a" /><path d="M-200 280 L 1280 280" stroke={INK} strokeWidth={8} />
+    <rect x={70} y={350} width={940} height={520} rx={16} fill="#cfeefa" {...st} /><path d="M383 350 L 383 870 M 697 350 L 697 870" stroke={INK} strokeWidth={7} />
+    {[130, 440, 760].map((x) => <path key={x} d={`M${x} 620 L ${x + 150} 420 M ${x + 50} 680 L ${x + 170} 520`} stroke="#fff" strokeWidth={16} strokeLinecap="round" />)}
+    <rect x={60} y={1010} width={960} height={26} rx={8} fill="#8a8fa0" {...st} strokeWidth={6} />
+    {[130, 300, 470, 640, 810, 960].map((x, i) => <g key={x} transform={`translate(${x} 980)`}><rect x={-34} y={-8} width={68} height={16} fill="#5a5f70" {...st} strokeWidth={5} />{[-44, 44].map((q) => <rect key={q} x={q - 15} y={-30} width={30} height={60} rx={7} fill={["#ff3d7f", "#00a6d6", "#00a862"][i % 3]} {...st} strokeWidth={5} />)}</g>)}
+    <rect x={-200} y={BODEN - 110} width={1480} height={1000} fill="#5b6078" /><path d={`M-200 ${BODEN - 110} L 1280 ${BODEN - 110}`} stroke={INK} strokeWidth={8} />
+  </g>
+);
+/** Laufband, Fußpunkt (0,0), Läufer bei y = -62 draufstellen. `lauf` = zurückgelegte Strecke in px (bewegt die Bandstreifen). */
+export const Laufband: React.FC<{ s?: number; lauf?: number }> = ({ s = 1, lauf = 0 }) => (
+  <g transform={`scale(${s})`}>
+    <path d="M190 -50 L 232 -430" stroke={INK} strokeWidth={34} strokeLinecap="round" /><path d="M190 -50 L 232 -430" stroke="#aeb4c2" strokeWidth={20} strokeLinecap="round" />
+    <rect x={150} y={-490} width={140} height={84} rx={16} fill="#2b2f3a" {...st} transform="rotate(-12 220 -450)" /><path d="M176 -440 l 24 0 l 12 -24 l 14 40 l 12 -20 l 22 0" stroke="#7dffb0" strokeWidth={7} fill="none" strokeLinecap="round" />
+    <path d="M225 -380 L 110 -370" stroke={INK} strokeWidth={22} strokeLinecap="round" />
+    <rect x={-230} y={-62} width={480} height={56} rx={28} fill="#2b2f3a" {...st} />
+    {[0, 1, 2, 3, 4].map((i) => { const x = -190 + (((i * 84 - lauf) % 420) + 420) % 420; return <path key={i} d={`M${x} -48 L ${x - 14} -22`} stroke="#8a8fa0" strokeWidth={10} strokeLinecap="round" />; })}
+  </g>
+);
+/** Breites Suchfeld mit Lupe, Mitte (0,0), 820×150. */
+export const Suchfeld: React.FC<{ text: string; s?: number }> = ({ text, s = 1 }) => (
+  <g transform={`scale(${s})`}><rect x={-410} y={-75} width={820} height={150} rx={75} fill="#fff" {...st} strokeWidth={11} /><text x={-340} y={32} fontSize={92} fontWeight={900} fontFamily={HEAD} fill={INK}>{text}</text>
+    <circle cx={318} cy={-8} r={34} fill="none" stroke="#00a6d6" strokeWidth={15} /><path d="M343 18 L 372 46" stroke="#00a6d6" strokeWidth={18} strokeLinecap="round" /></g>
+);
+/** Batterie, Mitte (0,0), 260×470 hochkant, `voll` 0..1 (grün, gelb, rot). */
+export const Batterie: React.FC<{ s?: number; voll: number }> = ({ s = 1, voll }) => (
+  <g transform={`scale(${s})`}><rect x={-50} y={-262} width={100} height={50} rx={12} fill="#8a8fa0" {...st} /><rect x={-130} y={-220} width={260} height={455} rx={34} fill="#fff" {...st} strokeWidth={11} />
+    <rect x={-106} y={211 - 407 * voll} width={212} height={407 * voll} rx={18} fill={voll > 0.55 ? "#2fbf71" : voll > 0.28 ? "#ffd23f" : "#e5342b"} /></g>
+);
+/** Pizzastück, Mitte (0,0), Spitze unten. */
+export const Pizza: React.FC<{ s?: number }> = ({ s = 1 }) => (
+  <g transform={`scale(${s})`}><path d="M-90 -70 L 90 -70 L 0 110 Z" fill="#ffd23f" {...st} /><path d="M-104 -70 Q 0 -140 104 -70 Q 100 -44 84 -50 Q 0 -96 -84 -50 Q -100 -44 -104 -70 Z" fill="#c9823a" {...st} />{[[-30, -28], [34, -22], [0, 34]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={19} fill="#e5342b" {...st} strokeWidth={5} />)}</g>
+);
