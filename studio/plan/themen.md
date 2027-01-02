@@ -29,6 +29,9 @@ Formate:
 | G6 | | story | Der Fremde im Zug kennt deinen Namen (Wendung: dein alter Grundschullehrer) | „Der Fremde neben dir im Zug flüstert deinen Namen.“ | gepostet 02.01.2027 Slot B (eingeplant 12:00) |
 | G7 | | story | Zehn Sekunden vor der Tür (Wendung: Escape-Room mit Freunden) | „Du hast noch zehn Sekunden. Dann schließt sich die Tür für immer.“ | offen |
 | G8 | | dilemma | Die Nachricht, die nicht für dich war | „Auf dem Handy deines besten Freundes leuchtet dein Name auf.“ | gepostet 30.12.2026 Slot B (eingeplant 12:00) |
+| G9 | | dilemma | Zu viel Wechselgeld an der Kasse, die Kassiererin muss Fehlbeträge selbst zahlen | „Die Kassiererin gibt dir hundert Euro zu viel.“ | offen |
+| G10 | | dilemma | Du hörst im Büro, dass deine Kollegin gekündigt wird, sie will heute eine Wohnung unterschreiben | „Deine Kollegin wird morgen gefeuert. Nur du weißt es.“ | offen |
+| G11 | | dilemma | Letzter Platz im Flieger nach Hause: du oder ein Fremder mit Notfall | „Es gibt noch genau einen Platz im Flugzeug.“ | offen |
 | 1 | Mo 14.12. A | falle | Supermarkt-Psychologie: warum die Milch ganz hinten steht | „Der Supermarkt hat einen Plan für deinen Einkauf.“ | eingeplant (vorproduziert am 12.12.) |
 | 2 | | kopf | Geschenke: Warum teure Geschenke nicht mehr Freude machen (Flynn & Adams 2009) | „Dein teures Geschenk freut ihn weniger, als du denkst.“ | gepostet 14.12.2026 Slot B (eingeplant 12:00) |
 | 3 | | raetsel | Seerosen-Rätsel (CRT-Frage 3, Frederick 2005) | „Die meisten raten hier falsch. Du auch?“ | gepostet 15.12.2026 Slot A (eingeplant 18:00) |
@@ -65,7 +68,7 @@ Formate:
 | 34 | | falle | Kleingedrucktes „0 % Finanzierung“ | „Null Prozent Zinsen. Und trotzdem zahlst du drauf.“ | offen |
 | 35 | | kopf | Bystander-Effekt (Darley & Latané 1968) | „Je mehr Leute zusehen, desto weniger hilft jemand.“ | offen |
 | 36 | | raetsel | Prozent-Rätsel aus dem Alltag: Kartoffel-Paradoxon (100 kg, 99 % → 98 % Wasser) | „Du hast hundert Kilo Kartoffeln gekauft!“ | gepostet 29.12.2026 Slot A (eingeplant 18:00) |
-| 41 | | raetsel | Durchschnittstempo-Rätsel (Wertheimer/Einstein): halbe Strecke mit 30, wie schnell für Schnitt 60? | „Du kommst zu spät zu deiner eigenen Hochzeit!“ | in Arbeit 02.01.2027 Slot A |
+| 41 | | raetsel | Durchschnittstempo-Rätsel (Wertheimer/Einstein): halbe Strecke mit 30, wie schnell für Schnitt 60? | „Du kommst zu spät zu deiner eigenen Hochzeit!“ | gepostet 02.01.2027 Slot A (eingeplant 18:00) |
 | 37 | | warum | Urlaubsparadox: Warum Urlaub schnell vergeht und im Rückblick lang wirkt | „Zwei Wochen Urlaub sind vorbei wie zwei Tage. Warum?“ | offen |
 | 38 | | kopf | Mere-Exposure-Effekt: Was wir öfter sehen, mögen wir mehr (Zajonc 1968) | „Du magst dieses Lied nur, weil du es oft gehört hast.“ | offen |
 | 39 | | falle | Handyvertrag-Lockangebote: Preis im ersten Jahr vs. danach | „Monat 1: 9,99 €. Monat 13: Überraschung.“ | offen |
