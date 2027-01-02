@@ -13,7 +13,7 @@ fi
 if [ ! -d vorlage/node_modules/remotion ]; then
   (cd vorlage && npm ci --no-audit --no-fund --loglevel=error) || echo "WARN: npm ci fehlgeschlagen"
 fi
-if [ ! -f stimmen/qwen3-pytorch-base/model.safetensors ] || [ ! -x werkzeug/.venv/bin/python ]; then
+if [ ! -f stimmen/qwen3-pytorch-base/model.safetensors ] || [ ! -f stimmen/qwen3-pytorch-base/speech_tokenizer/model.safetensors ] || [ ! -x werkzeug/.venv/bin/python ]; then
   python3 werkzeug/stimme_einrichten.py --qwen || echo "WARN: Stimme einrichten fehlgeschlagen"
 fi
 [ -f vorlage/src/videos/register.ts ] || (cd werkzeug && python3 -c "import neu; neu.register_schreiben()")

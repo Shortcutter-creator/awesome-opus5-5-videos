@@ -7029,6 +7029,39 @@
     "klingel"
    ],
    "beschreibung_en": "Schulglocke, 1,8 s"
+  },
+  {
+   "id": "geschichte/traktor",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/traktor.mp3",
+   "dauer": 3.2,
+   "spitze_s": 0.438,
+   "spitze_db": -2.5,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "traktor",
+    "motor",
+    "diesel",
+    "landwirtschaft"
+   ],
+   "beschreibung_en": "Traktor tuckert, 3,2 s"
+  },
+  {
+   "id": "geschichte/hupe",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/hupe.mp3",
+   "dauer": 0.62,
+   "spitze_s": 0.056,
+   "spitze_db": -2.38,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "hupe",
+    "auto",
+    "verkehr"
+   ],
+   "beschreibung_en": "Autohupe, zweimal kurz"
   }
  ]
 }

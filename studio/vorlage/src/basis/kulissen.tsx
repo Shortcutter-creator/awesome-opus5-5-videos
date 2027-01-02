@@ -1342,3 +1342,67 @@ export const Klassenzimmer: React.FC<{ children?: React.ReactNode }> = ({ childr
 export const Hut: React.FC<{ farbe?: string }> = ({ farbe = "#2b2f45" }) => (
   <g><path d="M-112 4 Q -116 -130 -50 -132 Q 0 -112 50 -132 Q 116 -130 112 4 Z" fill={farbe} {...st} /><rect x={-113} y={-34} width={226} height={34} fill="#d9573f" {...st} strokeWidth={5} /><ellipse cy={6} rx={186} ry={26} fill={farbe} {...st} /></g>
 );
+
+// ---------------------------------------------------------------------------
+// Landstraße & Hochzeit (Traktor-Rätsel, 02.01.2027). Fahrzeuge schauen nach rechts, Räder stehen auf (0,0).
+// ---------------------------------------------------------------------------
+/** Landstraße, ganzes Bild: Hügel, Feld, Bäume und Fahrbahn ziehen mit `weg` (Pixel) nach links. */
+export const Landstrasse: React.FC<{ weg?: number }> = ({ weg = 0 }) => {
+  const zieh = (f: number, breite: number) => -((weg * f) % breite);
+  return (
+    <g><rect x={-200} y={-200} width={1480} height={1400} fill="#a9e4ff" /><circle cx={860} cy={230} r={95} fill="#ffe066" {...st} />
+      <g transform={`translate(${zieh(0.05, 760)} 0)`}>{[0, 760, 1520].map((x) => <g key={x}>{[[120, 330], [520, 480]].map(([cx, cy]) => <path key={cx} transform={`translate(${x + cx} ${cy})`} d="M-110 30 Q -120 -20 -66 -22 Q -40 -74 14 -48 Q 70 -66 80 -18 Q 124 -12 110 30 Z" fill="#fff" {...st} />)}</g>)}</g>
+      <g transform={`translate(${zieh(0.12, 900)} 0)`}>{[-900, 0, 900, 1800].map((x) => <path key={x} d={`M${x} 1000 Q ${x + 220} 640 ${x + 460} 820 Q ${x + 680} 660 ${x + 900} 1000 Z`} fill="#8fd18a" {...st} />)}</g>
+      <rect x={-200} y={960} width={1480} height={1160} fill="#6fbf6a" {...st} />
+      <g transform={`translate(${zieh(0.45, 560)} 0)`}>{[0, 560, 1120, 1680].map((x) => <g key={x} transform={`translate(${x} 1060)`}><rect x={-16} y={-120} width={32} height={120} fill="#8a5a34" {...st} /><circle cx={0} cy={-190} r={92} fill="#3fa45c" {...st} /></g>)}</g>
+      <rect x={-200} y={1060} width={1480} height={280} fill="#565c6b" {...st} />
+      <g transform={`translate(${zieh(1, 260)} 0)`}>{Array.from({ length: 7 }, (_, i) => <rect key={i} x={i * 260 - 60} y={1096} width={130} height={18} rx={6} fill="#fff" />)}</g></g>
+  );
+};
+/** Rad mit Speichen, `dreh` in Pixel Fahrweg. */
+const Rad: React.FC<{ x: number; r: number; dreh: number; nabe?: string }> = ({ x, r, dreh, nabe = "#e6ebf0" }) => (
+  <g transform={`translate(${x} ${-r}) rotate(${(dreh / r) * 57.3})`}><circle r={r} fill="#2b2f3a" {...st} /><circle r={r * 0.55} fill={nabe} {...st} strokeWidth={5} /><path d={`M${-r * 0.5} 0 L ${r * 0.5} 0 M 0 ${-r * 0.5} L 0 ${r * 0.5}`} stroke={INK} strokeWidth={7} /></g>
+);
+/** Offenes Cabrio, 640 px breit. Kinder = Insassen (Figur mit s≈0.66, y≈−70, x −90 bis 60), die Karosserie verdeckt die Beine. */
+export const Cabrio: React.FC<{ s?: number; weg?: number; farbe?: string; children?: React.ReactNode }> = ({ s = 1, weg = 0, farbe = "#ffd23f", children }) => (
+  <g transform={`scale(${s})`}><ellipse cx={0} cy={4} rx={330} ry={18} fill="rgba(0,0,0,0.2)" />
+    <path d="M-190 -215 Q -190 -330 -120 -330 Q -70 -330 -70 -215 Z" fill="#8c3b2e" {...st} />{children}
+    <path d="M150 -214 L 92 -345" stroke={INK} strokeWidth={14} strokeLinecap="round" /><path d="M150 -214 L 92 -345 L 120 -345 L 196 -214 Z" fill="#dff5ff" opacity={0.75} {...st} strokeWidth={6} />
+    <path d="M-320 -64 L -320 -170 Q -316 -214 -262 -216 L 150 -216 Q 280 -206 316 -160 Q 326 -140 322 -64 Z" fill={farbe} {...st} /><path d="M-60 -206 L -60 -76 M 110 -206 L 110 -76 M -20 -160 L 24 -160" stroke={INK} strokeWidth={7} strokeLinecap="round" opacity={0.7} />
+    <rect x={-130} y={-76} width={260} height={46} rx={10} fill={INK} /><rect x={286} y={-160} width={38} height={34} rx={12} fill="#fff4c2" {...st} strokeWidth={6} /><rect x={-332} y={-92} width={664} height={28} rx={12} fill="#c9d3dc" {...st} strokeWidth={6} />
+    <Rad x={-200} r={70} dreh={weg} /><Rad x={205} r={70} dreh={weg} /></g>
+);
+/** Traktor, 560 px breit, mit Rauchwolken. Kinder = Fahrer (Figur mit s≈0.52, x −105, y −215). */
+export const Traktor: React.FC<{ s?: number; t: number; weg?: number; children?: React.ReactNode }> = ({ s = 1, t, weg = 0, children }) => (
+  <g transform={`scale(${s}) translate(0 ${Math.sin(t * 22) * 2.5})`}><ellipse cx={20} cy={4} rx={290} ry={18} fill="rgba(0,0,0,0.2)" />
+    {[0, 1, 2, 3].map((i) => { const p = (t * 0.9 + i / 4) % 1; return <circle key={i} cx={165 - p * 150} cy={-470 - p * 230} r={18 + p * 52} fill="#8b909c" opacity={0.75 * (1 - p)} stroke={INK} strokeWidth={4} />; })}
+    <rect x={150} y={-460} width={28} height={180} rx={8} fill="#3b4058" {...st} />
+    <rect x={-212} y={-600} width={232} height={400} fill="#dff5ff" opacity={0.55} />{children}
+    <path d="M-212 -210 L -212 -600 M 20 -210 L 20 -600" stroke={INK} strokeWidth={14} /><rect x={-244} y={-636} width={296} height={44} rx={14} fill="#2e8b4f" {...st} />
+    <path d="M-230 -130 L -230 -240 L 20 -240 L 30 -310 L 236 -300 Q 262 -296 262 -260 L 262 -110 L -100 -96 Z" fill="#3fa45c" {...st} />{[0, 1, 2].map((i) => <path key={i} d={`M${120 + i * 34} -262 L ${120 + i * 34} -190`} stroke={INK} strokeWidth={9} strokeLinecap="round" />)}
+    <circle cx={262} cy={-232} r={20} fill="#fff4c2" {...st} strokeWidth={6} /><Rad x={-120} r={128} dreh={weg} nabe="#ffd23f" /><Rad x={190} r={70} dreh={weg} nabe="#ffd23f" /></g>
+);
+/** Dorfkirche mit Turmuhr, Fußpunkt (0,0), 560 × 900 px. `h`/`m` = Zeigerwinkel in Grad. */
+export const Kirche: React.FC<{ s?: number; h?: number; m?: number }> = ({ s = 1, h = 0, m = 0 }) => (
+  <g transform={`scale(${s})`}><path d="M-60 0 L -60 -330 L 110 -440 L 280 -330 L 280 0 Z" fill="#fff3dc" {...st} /><path d="M-90 -320 L 110 -456 L 310 -320" stroke="#c2503f" strokeWidth={34} fill="none" strokeLinejoin="round" />
+    <rect x={-280} y={-640} width={220} height={640} fill="#fffaf0" {...st} /><path d="M-306 -636 L -170 -880 L -34 -636 Z" fill="#c2503f" {...st} /><path d="M-170 -880 L -170 -960 M -196 -930 L -144 -930" stroke={INK} strokeWidth={12} strokeLinecap="round" />
+    <circle cx={-170} cy={-520} r={74} fill="#fff" {...st} />{[[h, 36, 13], [m, 56, 9]].map(([w, l, b]) => <path key={l} d={`M-170 -520 l 0 ${-l}`} transform={`rotate(${w} -170 -520)`} stroke={INK} strokeWidth={b} strokeLinecap="round" />)}
+    <path d="M-220 0 L -220 -150 Q -170 -230 -120 -150 L -120 0 Z" fill="#8a5a34" {...st} />{[40, 180].map((x) => <path key={x} d={`M${x - 32} -110 L ${x - 32} -220 Q ${x} -276 ${x + 32} -220 L ${x + 32} -110 Z`} fill="#7fd3ff" {...st} />)}
+    <path d="M-50 -296 Q 30 -220 110 -296 Q 190 -220 270 -296" stroke="#ff9ec1" strokeWidth={16} fill="none" strokeLinecap="round" />{[-50, 110, 270].map((x) => <circle key={x} cx={x} cy={-296} r={20} fill={C.accent} {...st} strokeWidth={5} />)}</g>
+);
+/** Comic-Rakete, liegt waagerecht, Spitze rechts, Mitte (0,0), 460 px lang. `feuer` 0..1 = Flamme. */
+export const Rakete: React.FC<{ s?: number; t: number; feuer?: number }> = ({ s = 1, t, feuer = 1 }) => (
+  <g transform={`scale(${s})`}>{feuer > 0 && <g transform={`translate(-180 0) scale(${feuer * (1 + 0.12 * Math.sin(t * 45))} 1)`}><path d="M0 -50 Q -150 -60 -290 0 Q -150 60 0 50 Z" fill="#ff8a3d" {...st} /><path d="M0 -26 Q -90 -30 -160 0 Q -90 30 0 26 Z" fill="#ffe066" /></g>}
+    <path d="M-170 -52 L -230 -120 L -90 -60 Z M -170 52 L -230 120 L -90 60 Z" fill={C.red} {...st} /><path d="M-190 -60 L 90 -60 Q 200 -50 250 0 Q 200 50 90 60 L -190 60 Z" fill="#fff" {...st} /><path d="M96 -60 Q 200 -50 250 0 Q 200 50 96 60 Z" fill={C.red} {...st} /><circle cx={10} cy={0} r={32} fill="#7fd3ff" {...st} /></g>
+);
+/** Tacho 0–120 km/h, Mitte (0,0), Radius 300. `wert` stellt die Nadel. */
+export const Tacho: React.FC<{ s?: number; wert: number; farbe?: string }> = ({ s = 1, wert, farbe = C.red }) => (
+  <g transform={`scale(${s})`}><circle r={300} fill="#232838" {...st} strokeWidth={14} />
+    {Array.from({ length: 9 }, (_, i) => { const w = ((-120 + i * 30) * Math.PI) / 180; return <g key={i}><path d={`M${Math.sin(w) * 276} ${-Math.cos(w) * 276} L ${Math.sin(w) * 244} ${-Math.cos(w) * 244}`} stroke="#fff" strokeWidth={10} strokeLinecap="round" />
+      <text x={Math.sin(w) * 196} y={-Math.cos(w) * 196 + 18} textAnchor="middle" fontSize={50} fontWeight={800} fill="#fff" fontFamily={HEAD}>{i * 15}</text></g>; })}
+    <path d="M-13 30 L 0 -228 L 13 30 Z" transform={`rotate(${-120 + 2 * Math.min(128, wert)})`} fill={farbe} stroke="#fff" strokeWidth={4} /><circle r={32} fill="#fff" {...st} /></g>
+);
+/** Briefumschlag, Mitte (0,0), 420 × 270 px. */
+export const Brief: React.FC<{ s?: number; text?: string }> = ({ s = 1, text = "" }) => (
+  <g transform={`scale(${s})`}><rect x={-210} y={-135} width={420} height={270} rx={10} fill="#fff3d0" {...st} /><path d="M-210 -130 L 0 20 L 210 -130" fill="none" {...st} /><circle cx={0} cy={16} r={34} fill={C.red} {...st} /><text y={104} textAnchor="middle" fontSize={56} fontWeight={900} fill={INK} fontFamily={HEAD}>{text}</text></g>
+);

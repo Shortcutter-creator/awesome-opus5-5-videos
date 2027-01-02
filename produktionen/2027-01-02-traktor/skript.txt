@@ -1,0 +1,20 @@
+# Traktor-Rätsel · eine Zeile je Satz · {Anzeige|Sprechform} · [pause s] = gewollte Stille
+Du kommst zu spät zu deiner eigenen Hochzeit!
+Kannst du das noch retten? Du hast {5|fünf} Sekunden!
+Bis zur Kirche sind es {60|sechzig} Kilometer.
+Die erste Hälfte tuckerst du hinter einem Traktor her, mit Tempo {30!|dreißig!}
+Dann ist die Straße endlich frei.
+Wie schnell musst du jetzt fahren, damit du im Schnitt auf Tempo {60|sechzig} kommst? [pause 5.3]
+Tempo {90,|neunzig,} oder? [pause 0.4]
+Falsch! [pause 0.7]
+Es geht gar nicht! Nicht mal mit einer Rakete!
+Glaubst du nicht? Rechnen wir nach!
+{60|Sechzig} Kilometer mit Tempo {60|sechzig} dauern genau eine Stunde.
+Aber die halbe Strecke hinter dem Traktor dauert auch schon eine Stunde!
+Deine Zeit ist weg, und du bist erst auf der Hälfte!
+Für den Rest bleiben dir null Sekunden.
+Selbst mit Tempo {90|neunzig} schaffst du im Schnitt nur {45!|fünfundvierzig!}
+So ein Rätsel bekam {1934|neunzehnhundertvierunddreißig} sogar Albert Einstein per Brief.
+Und auch er fiel zuerst darauf rein!
+Sei ehrlich: Was hast du getippt?
+Folg mir für mehr Rätsel!
