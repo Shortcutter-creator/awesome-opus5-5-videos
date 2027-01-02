@@ -65,6 +65,7 @@ Formate:
 | 34 | | falle | Kleingedrucktes „0 % Finanzierung“ | „Null Prozent Zinsen. Und trotzdem zahlst du drauf.“ | offen |
 | 35 | | kopf | Bystander-Effekt (Darley & Latané 1968) | „Je mehr Leute zusehen, desto weniger hilft jemand.“ | offen |
 | 36 | | raetsel | Prozent-Rätsel aus dem Alltag: Kartoffel-Paradoxon (100 kg, 99 % → 98 % Wasser) | „Du hast hundert Kilo Kartoffeln gekauft!“ | gepostet 29.12.2026 Slot A (eingeplant 18:00) |
+| 41 | | raetsel | Durchschnittstempo-Rätsel (Wertheimer/Einstein): halbe Strecke mit 30, wie schnell für Schnitt 60? | „Du kommst zu spät zu deiner eigenen Hochzeit!“ | in Arbeit 02.01.2027 Slot A |
 | 37 | | warum | Urlaubsparadox: Warum Urlaub schnell vergeht und im Rückblick lang wirkt | „Zwei Wochen Urlaub sind vorbei wie zwei Tage. Warum?“ | offen |
 | 38 | | kopf | Mere-Exposure-Effekt: Was wir öfter sehen, mögen wir mehr (Zajonc 1968) | „Du magst dieses Lied nur, weil du es oft gehört hast.“ | offen |
 | 39 | | falle | Handyvertrag-Lockangebote: Preis im ersten Jahr vs. danach | „Monat 1: 9,99 €. Monat 13: Überraschung.“ | offen |
