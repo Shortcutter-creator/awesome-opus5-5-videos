@@ -1,0 +1,581 @@
+{
+ "bett": {
+  "klang": "musikbett/lofi_chill",
+  "wort": "Foto",
+  "lautstaerke": 0.2
+ },
+ "cues": [
+  {
+   "klang": "geschichte/zugfahrt",
+   "t": 0,
+   "pegel": -19,
+   "ausrichtung": "start",
+   "laenge": 35.9
+  },
+  {
+   "klang": "geschichte/zugfahrt",
+   "wort": "vergessen",
+   "versatz": -0.7,
+   "pegel": -25,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "geschichte/drone",
+   "t": 0,
+   "pegel": -21,
+   "ausrichtung": "start",
+   "laenge": 36.0
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "t": 0.35,
+   "pegel": -15
+  },
+  {
+   "klang": "impacts/deep",
+   "t": 0.08,
+   "pegel": -16
+  },
+  {
+   "klang": "whooshes/breath",
+   "wort": "flüstert",
+   "pegel": -15,
+   "versatz": -0.1
+  },
+  {
+   "klang": "hits/sub",
+   "wort": "deinen",
+   "pegel": -14,
+   "n": 1
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "Namen",
+   "pegel": -14,
+   "versatz": 0.25
+  },
+  {
+   "klang": "whooshes/swell",
+   "wort": "Du",
+   "pegel": -17,
+   "n": 1,
+   "pan": -0.4
+  },
+  {
+   "klang": "hits/punch",
+   "wort": "nie",
+   "pegel": -13
+  },
+  {
+   "klang": "swishes/tight",
+   "wort": "Glaubst",
+   "pegel": -17,
+   "pan": 0.4
+  },
+  {
+   "klang": "blips/double",
+   "wort": "Glaubst",
+   "pegel": -15,
+   "versatz": 0.2
+  },
+  {
+   "klang": "blips/boop",
+   "wort": "zumindest",
+   "pegel": -16
+  },
+  {
+   "klang": "whooshes/dark",
+   "wort": "Ich",
+   "pegel": -17,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bloop",
+   "wort": "Ich",
+   "pegel": -16,
+   "versatz": 0.1
+  },
+  {
+   "klang": "hits/sub2",
+   "wort": "erkannt",
+   "pegel": -14
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "erkannt",
+   "pegel": -13,
+   "versatz": 0.35
+  },
+  {
+   "klang": "swipes/cloth",
+   "wort": "Stück",
+   "pegel": -13
+  },
+  {
+   "klang": "swishes/soft",
+   "wort": "Stück",
+   "pegel": -16,
+   "versatz": 0.1,
+   "pan": -0.5
+  },
+  {
+   "klang": "swipes/velvet",
+   "wort": "rückt",
+   "pegel": -12
+  },
+  {
+   "klang": "impacts/punch",
+   "wort": "rückt",
+   "pegel": -16,
+   "versatz": 0.15
+  },
+  {
+   "klang": "geschichte/knarren",
+   "wort": "rückt",
+   "pegel": -18,
+   "versatz": 0.1
+  },
+  {
+   "klang": "swishes/reverse",
+   "wort": "Narbe",
+   "pegel": -17,
+   "versatz": -0.3
+  },
+  {
+   "klang": "sweeps/arc",
+   "wort": "Narbe",
+   "pegel": -15,
+   "versatz": 0.15
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Knie",
+   "pegel": -16
+  },
+  {
+   "klang": "micro/crackle",
+   "wort": "Knie",
+   "pegel": -17,
+   "versatz": 0.1
+  },
+  {
+   "klang": "whooshes/tonal",
+   "wort": "Kletterbaum",
+   "pegel": -16,
+   "versatz": -0.5
+  },
+  {
+   "klang": "knocks/knock",
+   "wort": "Kletterbaum",
+   "pegel": -12,
+   "versatz": 0.15
+  },
+  {
+   "klang": "sweeps/down",
+   "wort": "Kletterbaum",
+   "pegel": -15,
+   "versatz": 0.35
+  },
+  {
+   "klang": "impacts/classic",
+   "wort": "Kletterbaum",
+   "pegel": -13,
+   "versatz": 0.57
+  },
+  {
+   "klang": "chimes/glock",
+   "wort": "eiskalt",
+   "pegel": -16
+  },
+  {
+   "klang": "whooshes/windy",
+   "wort": "eiskalt",
+   "pegel": -15,
+   "versatz": 0.1,
+   "pan": 0.4
+  },
+  {
+   "klang": "micro/glass",
+   "wort": "eiskalt",
+   "pegel": -17,
+   "versatz": 0.35
+  },
+  {
+   "klang": "swishes/whip",
+   "wort": "Woher",
+   "pegel": -16,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/drop",
+   "wort": "Woher",
+   "pegel": -14,
+   "versatz": 0.1
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "das",
+   "pegel": -14,
+   "ab": 15.67
+  },
+  {
+   "klang": "swipes/glide",
+   "wort": "Hamster",
+   "pegel": -16,
+   "versatz": -0.45
+  },
+  {
+   "klang": "chimes/marimba",
+   "wort": "Hamster",
+   "pegel": -16
+  },
+  {
+   "klang": "pops/bubble",
+   "wort": "Krümel",
+   "pegel": -13
+  },
+  {
+   "klang": "chimes/pluck",
+   "wort": "Krümel",
+   "pegel": -16,
+   "versatz": 0.1
+  },
+  {
+   "klang": "whooshes/gritty",
+   "wort": "niemand",
+   "pegel": -17,
+   "versatz": -0.65
+  },
+  {
+   "klang": "hits/punch2",
+   "wort": "niemand",
+   "pegel": -12
+  },
+  {
+   "klang": "glitch/hit",
+   "wort": "niemand",
+   "pegel": -18,
+   "versatz": 0.1
+  },
+  {
+   "klang": "sweeps/up",
+   "wort": "springst",
+   "pegel": -14
+  },
+  {
+   "klang": "swishes/heavy",
+   "wort": "springst",
+   "pegel": -16,
+   "versatz": 0.05,
+   "pan": 0.4
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "weg",
+   "pegel": -12,
+   "versatz": -0.4,
+   "ab": 20.65
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "weg",
+   "pegel": -12,
+   "versatz": -0.1,
+   "ab": 20.65
+  },
+  {
+   "klang": "geschichte/schritt",
+   "wort": "weg",
+   "pegel": -12,
+   "versatz": 0.2,
+   "ab": 20.65
+  },
+  {
+   "klang": "risers/rush",
+   "wort": "Tunnel",
+   "pegel": -18,
+   "versatz": -0.1
+  },
+  {
+   "klang": "geschichte/tunnel",
+   "wort": "Tunnel",
+   "pegel": -11
+  },
+  {
+   "klang": "whooshes/long",
+   "wort": "rast",
+   "pegel": -16,
+   "pan": -0.5
+  },
+  {
+   "klang": "switches/off",
+   "wort": "aus",
+   "pegel": -11,
+   "versatz": 0.05
+  },
+  {
+   "klang": "einzeln/sub_sink",
+   "wort": "aus",
+   "pegel": -14,
+   "versatz": 0.1
+  },
+  {
+   "klang": "geschichte/herzschlag",
+   "wort": "aus",
+   "pegel": -13,
+   "versatz": 0.5
+  },
+  {
+   "klang": "impacts/blast",
+   "wort": "Halt",
+   "pegel": -14
+  },
+  {
+   "klang": "hits/kick",
+   "wort": "Hiergeblieben",
+   "pegel": -13
+  },
+  {
+   "klang": "knocks/double",
+   "wort": "Hiergeblieben",
+   "pegel": -14,
+   "versatz": 0.1
+  },
+  {
+   "klang": "geschichte/lichtflackern",
+   "wort": "flackert",
+   "pegel": -14,
+   "versatz": -0.1,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "whooshes/ring",
+   "wort": "Hand",
+   "pegel": -18,
+   "versatz": -0.1
+  },
+  {
+   "klang": "swishes/sleeve",
+   "wort": "steckt",
+   "pegel": -15
+  },
+  {
+   "klang": "pops/drop2",
+   "wort": "Jacke",
+   "pegel": -15
+  },
+  {
+   "klang": "risers/tension",
+   "wort": "Foto",
+   "pegel": -16,
+   "versatz": -0.15
+  },
+  {
+   "klang": "swipes/paper",
+   "wort": "Langsam",
+   "pegel": -14,
+   "versatz": 0.3
+  },
+  {
+   "klang": "geschichte/rascheln",
+   "wort": "heraus",
+   "pegel": -14
+  },
+  {
+   "klang": "shutter/dslr",
+   "wort": "Foto",
+   "pegel": -12
+  },
+  {
+   "klang": "accents/soft_bloom",
+   "wort": "Foto",
+   "pegel": -14,
+   "versatz": 0.1
+  },
+  {
+   "klang": "whooshes/short",
+   "wort": "Schulklasse",
+   "pegel": -17
+  },
+  {
+   "klang": "chimes/celesta",
+   "wort": "Schulklasse",
+   "pegel": -17
+  },
+  {
+   "klang": "swishes/bright",
+   "wort": "Kind",
+   "pegel": -16,
+   "pan": 0.4
+  },
+  {
+   "klang": "shutter/quick",
+   "wort": "Zahnlücke",
+   "pegel": -14
+  },
+  {
+   "klang": "pops/plink",
+   "wort": "Zahnlücke",
+   "pegel": -14,
+   "versatz": 0.1
+  },
+  {
+   "klang": "dings/ding_1930",
+   "wort": "du",
+   "pegel": -14,
+   "ab": 39.33
+  },
+  {
+   "klang": "chimes/up4",
+   "wort": "du",
+   "pegel": -16,
+   "versatz": 0.1,
+   "ab": 39.33
+  },
+  {
+   "klang": "swishes/blade",
+   "wort": "dein",
+   "pegel": -14,
+   "ab": 41.75,
+   "pan": 0.4
+  },
+  {
+   "klang": "geschichte/konfetti",
+   "wort": "Grundschullehrer",
+   "pegel": -13
+  },
+  {
+   "klang": "chimes/flourish",
+   "wort": "Grundschullehrer",
+   "pegel": -14,
+   "versatz": 0.1
+  },
+  {
+   "klang": "whooshes/cymbal",
+   "wort": "Grundschullehrer",
+   "pegel": -18,
+   "versatz": 0.3
+  },
+  {
+   "klang": "geschichte/schulglocke",
+   "wort": "Grundschullehrer",
+   "pegel": -17,
+   "versatz": 0.35,
+   "ausrichtung": "start"
+  },
+  {
+   "klang": "swishes/zing",
+   "wort": "fährt",
+   "pegel": -17,
+   "versatz": -0.2,
+   "pan": -0.4
+  },
+  {
+   "klang": "pops/bubble2",
+   "wort": "heute",
+   "pegel": -15,
+   "n": 1
+  },
+  {
+   "klang": "pops/tiny",
+   "wort": "Klassentreffen",
+   "pegel": -15,
+   "versatz": -0.15
+  },
+  {
+   "klang": "pops/tiny2",
+   "wort": "Klassentreffen",
+   "pegel": -15,
+   "versatz": 0.05
+  },
+  {
+   "klang": "buttons/step",
+   "wort": "Klassentreffen",
+   "pegel": -15,
+   "versatz": 0.25
+  },
+  {
+   "klang": "dings/ding_2045",
+   "wort": "Klassentreffen",
+   "pegel": -15,
+   "versatz": 0.4
+  },
+  {
+   "klang": "einzeln/tape",
+   "wort": "vergessen",
+   "pegel": -15,
+   "versatz": -0.5
+  },
+  {
+   "klang": "hits/rumble",
+   "wort": "vergessen",
+   "pegel": -16
+  },
+  {
+   "klang": "foley/lip_pop",
+   "wort": "vergessen",
+   "pegel": -13,
+   "versatz": 0.15
+  },
+  {
+   "klang": "impacts/metal",
+   "wort": "Typisch",
+   "pegel": -16
+  },
+  {
+   "klang": "hits/air",
+   "wort": "Typisch",
+   "pegel": -14,
+   "versatz": 0.05
+  },
+  {
+   "klang": "foley/fingertip_book",
+   "wort": "Hausaufgaben",
+   "pegel": -13,
+   "versatz": -0.1
+  },
+  {
+   "klang": "pops/bloop2",
+   "wort": "Hausaufgaben",
+   "pegel": -15
+  },
+  {
+   "klang": "taps/deep",
+   "wort": "Hausaufgaben",
+   "pegel": -12,
+   "versatz": 0.45
+  },
+  {
+   "klang": "swishes/crisp",
+   "wort": "welchen",
+   "pegel": -17,
+   "versatz": -0.2,
+   "pan": 0.4
+  },
+  {
+   "klang": "pops/bubble3",
+   "wort": "Lehrer",
+   "pegel": -14
+  },
+  {
+   "klang": "buttons/blip",
+   "wort": "Schreib's",
+   "pegel": -15
+  },
+  {
+   "klang": "buttons/blip2",
+   "wort": "Kommentare",
+   "pegel": -14
+  },
+  {
+   "klang": "pops/plink2",
+   "wort": "Folg",
+   "pegel": -14
+  },
+  {
+   "klang": "dings/ding_2167",
+   "wort": "Geschichten",
+   "pegel": -15
+  }
+ ]
+}

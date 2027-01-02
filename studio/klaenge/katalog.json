@@ -6963,6 +6963,72 @@
     "telefon"
    ],
    "beschreibung_en": "Atmen in der Leitung, ein und aus, 2,4 s"
+  },
+  {
+   "id": "geschichte/zugfahrt",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/zugfahrt.mp3",
+   "dauer": 44.0,
+   "spitze_s": 10.652,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "zug",
+    "bahn",
+    "fahrt",
+    "schienen"
+   ],
+   "beschreibung_en": "Zug fährt: Rollen und Schienenstöße, 44 s (mit laenge kürzen)"
+  },
+  {
+   "id": "geschichte/tunnel",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/tunnel.wav",
+   "dauer": 3.2,
+   "spitze_s": 0.516,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "zug",
+    "tunnel",
+    "wind"
+   ],
+   "beschreibung_en": "Zug rast in den Tunnel: Druckwelle und Dröhnen, 3,2 s"
+  },
+  {
+   "id": "geschichte/lichtflackern",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/lichtflackern.wav",
+   "dauer": 1.3,
+   "spitze_s": 0.011,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "licht",
+    "lampe",
+    "strom",
+    "flackern"
+   ],
+   "beschreibung_en": "Neonlicht flackert an, 1,3 s"
+  },
+  {
+   "id": "geschichte/schulglocke",
+   "gruppe": "Geschichte",
+   "datei": "klaenge/geschichte/schulglocke.wav",
+   "dauer": 1.8,
+   "spitze_s": 0.006,
+   "spitze_db": -1.0,
+   "varianten": 1,
+   "art": [
+    "geschichte",
+    "schule",
+    "glocke",
+    "klingel"
+   ],
+   "beschreibung_en": "Schulglocke, 1,8 s"
   }
  ]
 }

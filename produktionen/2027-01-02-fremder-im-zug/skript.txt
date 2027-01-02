@@ -1,0 +1,18 @@
+# Der Fremde im Zug · Kurzgeschichte mit Wendung · Marken am Zeilenanfang: [spannung] [flüstern] [rufen] [freude] · [pause s] = gewollte Stille
+[spannung] Der Fremde im Zug flüstert deinen Namen.
+[spannung] Du hast diesen Mann noch nie gesehen. Glaubst du zumindest.
+[flüstern] Ich habe dich sofort erkannt. [pause 0.4]
+[spannung] Du rückst ein Stück weg. Und er rückt nach!
+[flüstern] Die Narbe an deinem Knie. Das war der Kletterbaum.
+[spannung] Dir wird eiskalt. Woher weiß er das?
+[flüstern] Und dein Hamster hieß Krümel.
+[spannung] Das weiß doch niemand! Du springst auf und willst weg.
+[spannung] Da rast der Zug in einen Tunnel. Und das Licht geht aus! [pause 0.5]
+[rufen] Halt! Hiergeblieben!
+[spannung] Das Licht flackert. Seine Hand steckt in der Jacke. Langsam zieht er etwas heraus. [pause 0.5]
+[freude] Es ist ein Foto! Deine alte Schulklasse. Und das Kind mit der Zahnlücke bist du!
+[freude] Der Fremde ist dein alter Grundschullehrer!
+[spannung] Er fährt heute zum Klassentreffen. Und du hast es vergessen!
+[rufen] Typisch! Genau wie deine Hausaufgaben!
+An welchen Lehrer denkst du heute noch? Schreib's in die Kommentare!
+[freude] Folg mir für mehr Geschichten!

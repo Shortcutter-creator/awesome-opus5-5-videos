@@ -1242,3 +1242,103 @@ export const Batterie: React.FC<{ s?: number; voll: number }> = ({ s = 1, voll }
 export const Pizza: React.FC<{ s?: number }> = ({ s = 1 }) => (
   <g transform={`scale(${s})`}><path d="M-90 -70 L 90 -70 L 0 110 Z" fill="#ffd23f" {...st} /><path d="M-104 -70 Q 0 -140 104 -70 Q 100 -44 84 -50 Q 0 -96 -84 -50 Q -100 -44 -104 -70 Z" fill="#c9823a" {...st} />{[[-30, -28], [34, -22], [0, 34]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={19} fill="#e5342b" {...st} strokeWidth={5} />)}</g>
 );
+
+// ---------------------------------------------------------------------------
+// Zug & Schule (02.01.): Abteil, Zug vor dem Tunnel, Kletterbaum, Knie, Hamster, Klassenfoto, Klassenzimmer
+// ---------------------------------------------------------------------------
+/** Zugabteil von innen, ganzes Bild. In <Szene kulisse="leer"> zuerst zeichnen, dann Figuren (Fuß ≈ y 1440), dann <ZugTisch/>. `weg` = gefahrene Strecke in px, `tunnel` 0..1 macht das Fenster schwarz. */
+export const ZugInnen: React.FC<{ weg: number; tunnel?: number }> = ({ weg, tunnel = 0 }) => (
+  <g>
+    <rect x={-300} y={-300} width={1680} height={2520} fill="#dfe6ee" />
+    <rect x={-300} y={-300} width={1680} height={520} fill="#c7d2de" /><path d="M-300 220 H 1380" stroke={INK} strokeWidth={8} />
+    <rect x={200} y={120} width={680} height={34} rx={17} fill={tunnel > 0.5 ? "#8d97a3" : "#fff9d6"} {...st} />
+    <clipPath id="zug-fenster"><rect x={70} y={300} width={940} height={520} rx={60} /></clipPath>
+    <g clipPath="url(#zug-fenster)">
+      <rect x={0} y={280} width={1080} height={560} fill="#ffb27a" /><rect x={0} y={280} width={1080} height={200} fill="#7f7fc4" opacity={0.55} />
+      <circle cx={770} cy={560} r={74} fill="#fff0b0" />
+      {Array.from({ length: 5 }, (_, i) => { const x = ((i * 420 - weg * 0.15) % 2100 + 2100) % 2100 - 420; return <path key={i} d={`M${x} 840 L ${x + 210} ${560 + (i % 2) * 50} L ${x + 420} 840 Z`} fill="#8a6aa8" stroke={INK} strokeWidth={5} />; })}
+      <rect x={0} y={720} width={1080} height={120} fill="#4f9a6a" />
+      {Array.from({ length: 7 }, (_, i) => { const x = ((i * 260 - weg * 0.6) % 1820 + 1820) % 1820 - 260; return <g key={i}><rect x={x - 9} y={690} width={18} height={80} fill="#5a3d28" /><circle cx={x} cy={660} r={54 + (i % 3) * 10} fill={i % 2 ? "#2f7d55" : "#3b9166"} stroke={INK} strokeWidth={5} /></g>; })}
+      {Array.from({ length: 2 }, (_, i) => { const x = ((i * 1100 - weg * 1.6) % 2200 + 2200) % 2200 - 200; return <rect key={i} x={x} y={280} width={34} height={560} fill="#39415a" />; })}
+      {tunnel > 0 && <g opacity={tunnel}><rect x={0} y={280} width={1080} height={560} fill="#090b14" />
+        {Array.from({ length: 3 }, (_, i) => { const x = ((i * 620 - weg * 1.8) % 1860 + 1860) % 1860 - 300; return <rect key={i} x={x} y={430} width={170} height={16} rx={8} fill="#ffcf6b" opacity={0.75} />; })}</g>}
+    </g>
+    <rect x={70} y={300} width={940} height={520} rx={60} fill="none" {...st} strokeWidth={18} />
+    <path d="M130 760 L 300 360 M 190 780 L 340 430" stroke="#fff" strokeWidth={14} opacity={0.28} strokeLinecap="round" />
+    <rect x={-300} y={870} width={1680} height={900} fill="#2f5d8a" {...st} />
+    {[[20, 490], [570, 490]].map(([x, w]) => <g key={x}><rect x={x} y={770} width={w} height={560} rx={60} fill="#3d78ad" {...st} /><rect x={x + 95} y={700} width={w - 190} height={130} rx={44} fill="#f2f5f8" {...st} /><path d={`M${x + 60} 900 V 1250 M ${x + w - 60} 900 V 1250`} stroke={INK} strokeWidth={5} opacity={0.3} /></g>)}
+  </g>
+);
+/** Klapptisch vorn im Abteil, verdeckt die Beine der Figuren. */
+export const ZugTisch: React.FC = () => (
+  <g><rect x={-300} y={1190} width={1680} height={1100} fill="#274b70" {...st} /><rect x={-320} y={1160} width={1720} height={64} rx={22} fill="#e9eef3" {...st} />
+    <path d="M90 1290 H 990 V 1700 H 90 Z" fill="#2f5d8a" stroke={INK} strokeWidth={6} opacity={0.6} /></g>
+);
+/** Zug von außen rast auf einen Tunnel zu, ganzes Bild. `k` 0..1 = wie weit der Zug drin ist. */
+export const ZugTunnel: React.FC<{ k: number; t: number }> = ({ k, t }) => (
+  <g>
+    <rect width={1080} height={1920} fill="#ffb27a" /><rect width={1080} height={520} fill="#7f7fc4" opacity={0.6} /><circle cx={220} cy={420} r={90} fill="#fff0b0" />
+    <path d="M-40 1100 L 200 820 L 420 1100 Z" fill="#8a6aa8" {...st} />
+    <rect y={1090} width={1080} height={830} fill="#4f9a6a" {...st} /><rect x={-20} y={1150} width={1120} height={60} fill="#8f8577" {...st} /><path d="M0 1150 H 1080" stroke="#dfe6ee" strokeWidth={10} />
+    <clipPath id="zug-vor-tunnel"><path d="M-900 0 H 700 V 1400 H -900 Z" /></clipPath>
+    <path d="M430 1210 L 470 700 Q 560 330 800 300 Q 1000 290 1200 420 L 1200 1210 Z" fill="#6d5a78" {...st} />
+    <path d="M540 1150 V 860 A 190 200 0 0 1 920 860 V 1150 Z" fill="#0b0d18" {...st} strokeWidth={26} stroke="#b9aebf" /><path d="M540 1150 V 860 A 190 200 0 0 1 920 860 V 1150" fill="none" {...st} />
+    <g clipPath="url(#zug-vor-tunnel)"><g transform={`translate(${-700 + 1100 * k} ${Math.sin(t * 40) * 3})`}>
+      <path d="M-500 1130 V 850 H 330 Q 470 870 560 1060 L 560 1130 Z" fill="#e5342b" {...st} /><rect x={-500} y={1040} width={1050} height={34} fill="#fff" /><path d="M350 890 Q 440 910 490 1010 H 350 Z" fill="#bfe9ff" {...st} />
+      {[-450, -290, -130, 30, 190].map((x) => <rect key={x} x={x} y={890} width={120} height={110} rx={16} fill="#fff2b8" {...st} />)}
+      {[-420, -250, -60, 110, 300, 440].map((x) => <g key={x}><circle cx={x} cy={1138} r={32} fill="#39415a" {...st} /><path d={`M${x - Math.cos(t * 22) * 26} ${1138 - Math.sin(t * 22) * 26} L ${x + Math.cos(t * 22) * 26} ${1138 + Math.sin(t * 22) * 26}`} stroke="#dfe6ee" strokeWidth={6} /></g>)}
+      <circle cx={548} cy={1085} r={18} fill="#fff7b0" {...st} strokeWidth={5} /></g></g>
+  </g>
+);
+/** Schulhof mit großem Kletterbaum, ganzes Bild. Dicker Ast bei (700, 800), Stamm x ≈ 330. */
+export const Schulhof: React.FC = () => (
+  <g>
+    <rect width={1080} height={1920} fill="#bfe9ff" /><circle cx={900} cy={250} r={76} fill="#fff7b0" />
+    <rect x={560} y={660} width={600} height={600} fill="#ffd9a0" {...st} /><path d="M530 670 L 860 500 L 1190 670 Z" fill="#d9573f" {...st} />
+    {[620, 780, 940].map((x) => [730, 930].map((y) => <rect key={`${x}${y}`} x={x} y={y} width={100} height={120} rx={8} fill="#7fd3ff" {...st} />))}
+    <rect y={1250} width={1080} height={670} fill="#8fd18a" {...st} />
+    <path d="M230 1290 Q 270 900 240 480 L 420 480 Q 410 720 440 800 L 840 740 L 850 800 L 440 900 Q 420 1100 470 1290 Z" fill="#8a5d3b" {...st} />
+    {[[330, 330, 210], [120, 420, 160], [560, 380, 170], [330, 180, 170], [850, 700, 100]].map(([x, y, r]) => <circle key={`${x}${y}`} cx={x} cy={y} r={r} fill={r > 165 ? "#3fb57a" : "#2e9e66"} {...st} />)}
+  </g>
+);
+/** Knie ganz nah, Mitte (0,0), ca. 640 px breit; `narbe` 0..1 zeichnet die Narbe. */
+export const KnieGross: React.FC<{ s?: number; narbe?: number; haut?: string }> = ({ s = 1, narbe = 1, haut = "#f2c29b" }) => (
+  <g transform={`scale(${s})`}>
+    <path d="M-520 -360 Q -200 -420 60 -330 Q 300 -250 290 20 Q 270 230 250 620 L -60 620 Q -40 300 -90 160 Q -260 110 -520 120 Z" fill={haut} {...st} strokeWidth={10} />
+    <path d="M-560 -390 Q -420 -400 -330 -392 L -300 128 Q -420 118 -560 140 Z" fill="#2f3a56" {...st} strokeWidth={10} />
+    <path d="M60 -210 Q 190 -170 190 -10 M -10 110 Q 60 130 110 100" stroke={INK} strokeWidth={9} fill="none" opacity={0.35} strokeLinecap="round" />
+    <g stroke="#c2415a" strokeLinecap="round" fill="none"><path d="M-70 -150 L 130 20" strokeWidth={22} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - narbe} opacity={narbe > 0.01 ? 1 : 0} />
+      {[0.15, 0.4, 0.65, 0.9].map((f) => narbe > f && <path key={f} d={`M${-70 + 200 * f - 26} ${-150 + 170 * f + 30} l 52 -60`} strokeWidth={13} />)}</g>
+  </g>
+);
+/** Hamster, Fußpunkt (0,0), ca. 320 px hoch bei s=1; blinzelt, Backen `voll` 0..1. */
+export const Hamster: React.FC<{ s?: number; t?: number; voll?: number }> = ({ s = 1, t = 0, voll = 0.5 }) => (
+  <g transform={`scale(${s})`}>
+    {[-1, 1].map((d) => <g key={d}><circle cx={d * 92} cy={-280} r={36} fill="#d99a55" {...st} /><circle cx={d * 92} cy={-280} r={17} fill="#f7b9b0" /></g>)}
+    <path d="M0 -310 Q 130 -310 140 -180 Q 190 0 0 0 Q -190 0 -140 -180 Q -130 -310 0 -310 Z" fill="#e8ae6a" {...st} /><ellipse cy={-80} rx={92} ry={74} fill="#fff4e0" />
+    {[-1, 1].map((d) => <g key={d}><ellipse cx={d * (74 + 12 * voll)} cy={-168} rx={40 + 16 * voll} ry={36 + 10 * voll} fill="#fff4e0" {...st} strokeWidth={5} /><ellipse cx={d * 48} cy={-222} rx={14} ry={t % 2.6 < 0.12 ? 2 : 17} fill={INK} /><circle cx={d * 48 + 5} cy={-228} r={5} fill="#fff" />
+      <ellipse cx={d * 62} cy={-4} rx={34} ry={14} fill="#f7b9b0" {...st} strokeWidth={5} /><path d={`M${d * 34} -104 q ${-d * 18} 14 ${-d * 24} -4`} stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" /></g>)}
+    <path d="M-12 -196 H 12 L 0 -182 Z" fill="#d9573f" {...st} strokeWidth={4} /><rect x={-10} y={-172} width={20} height={20} rx={3} fill="#fff" {...st} strokeWidth={4} />
+  </g>
+);
+/** Altes Klassenfoto als Abzug, Mitte (0,0), 860 × 660 px; Kinder (Figuren) hineinlegen: sichtbar ist x ±390, y −290..230. */
+export const FotoAbzug: React.FC<{ s?: number; id?: string; titel?: string; sepia?: number; children?: React.ReactNode }> = ({ s = 1, id = "foto-abzug", titel = "", sepia = 0.25, children }) => (
+  <g transform={`scale(${s})`}>
+    <rect x={-430} y={-330} width={860} height={680} rx={10} fill="#fffaf0" {...st} /><clipPath id={id}><rect x={-390} y={-290} width={780} height={520} /></clipPath>
+    <g clipPath={`url(#${id})`}><rect x={-390} y={-290} width={780} height={520} fill="#ffd9a0" /><rect x={-390} y={-290} width={780} height={230} fill="#bfe3d4" /><path d="M-390 -60 H 390" stroke={INK} strokeWidth={5} />{children}<rect x={-390} y={-290} width={780} height={520} fill="#c98a3a" opacity={sepia} /></g>
+    <rect x={-390} y={-290} width={780} height={520} fill="none" stroke={INK} strokeWidth={6} />
+    <text y={314} textAnchor="middle" fontSize={66} fontWeight={900} fill={INK} fontFamily={HEAD}>{titel}</text>
+  </g>
+);
+/** Klassenzimmer mit Tafel (x 110..970, y 300..760), ganzes Bild. Kinder = Tafelbild. */
+export const Klassenzimmer: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+  <g>
+    <rect x={-200} width={1480} height={BODEN} fill="#fff1d2" /><rect x={-200} y={BODEN - 20} width={1480} height={700} fill="#d8a873" {...st} />
+    <rect x={90} y={280} width={900} height={500} rx={12} fill="#b07a44" {...st} /><rect x={116} y={306} width={848} height={448} fill="#2c6b52" {...st} /><rect x={220} y={780} width={640} height={26} fill="#8a5d3b" {...st} />
+    {[300, 380].map((x) => <rect key={x} x={x} y={766} width={56} height={14} rx={7} fill="#fff" stroke={INK} strokeWidth={4} />)}{children}
+  </g>
+);
+/** Hut mit Krempe, um eine Figur (s=1) zu verkleiden: Mitte der Krempe (0,0), Krempe sitzt ~75 px über der Kopfmitte. */
+export const Hut: React.FC<{ farbe?: string }> = ({ farbe = "#2b2f45" }) => (
+  <g><path d="M-112 4 Q -116 -130 -50 -132 Q 0 -112 50 -132 Q 116 -130 112 4 Z" fill={farbe} {...st} /><rect x={-113} y={-34} width={226} height={34} fill="#d9573f" {...st} strokeWidth={5} /><ellipse cy={6} rx={186} ry={26} fill={farbe} {...st} /></g>
+);
